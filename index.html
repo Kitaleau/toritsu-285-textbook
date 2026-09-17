@@ -1,0 +1,241 @@
+<title>285点教科書</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f6f3ec; --surface:#ffffff; --ink:#26323f; --ink-soft:#5b6472;
+  --line:#e2ddd0; --navy:#1f3a5f; --navy-soft:#2c527f; --accent:#c0553b;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1b1f27; --surface:#242a34; --ink:#eceef2; --ink-soft:#a7afbd;
+    --line:#3a4150; --navy:#7fa8d9; --navy-soft:#9dbde6; --accent:#e18a6f;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1b1f27; --surface:#242a34; --ink:#eceef2; --ink-soft:#a7afbd;
+  --line:#3a4150; --navy:#7fa8d9; --navy-soft:#9dbde6; --accent:#e18a6f;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif;
+  padding:40px 20px 64px;
+}
+.wrap{max-width:920px;margin:0 auto}
+header{margin-bottom:36px}
+.eyebrow{font-size:12.5px;letter-spacing:.14em;color:var(--accent);font-weight:600;text-transform:uppercase}
+h1{
+  font-family:"Zen Kaku Gothic New",sans-serif; font-weight:900;
+  font-size:clamp(28px,5vw,40px); margin:8px 0 10px; color:var(--ink); text-wrap:balance;
+}
+.sub{color:var(--ink-soft);font-size:15px;line-height:1.7;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px}
+.card{
+  background:var(--surface); border:1px solid var(--line); border-radius:14px;
+  padding:22px 22px 20px; display:flex; flex-direction:column; gap:10px;
+  text-decoration:none; color:inherit; transition:border-color .15s ease, transform .15s ease;
+}
+.card:hover{border-color:var(--navy-soft);transform:translateY(-2px)}
+.card:focus-visible{outline:2px solid var(--navy-soft);outline-offset:2px}
+.card .num{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:12px;color:var(--navy);letter-spacing:.08em}
+.card h2{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:22px;margin:0;color:var(--ink)}
+.card .meta{font-size:13px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.card .open{margin-top:6px;font-size:13.5px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:6px}
+.card .open svg{width:14px;height:14px;flex:none}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:12.5px;line-height:1.8}
+.progress{margin-top:32px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.progress-title-btn{
+  font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:16px;color:var(--ink);
+  background:none;border:none;padding:0;margin:0;cursor:pointer;
+}
+.progress-title-btn:hover{color:var(--navy)}
+.progress-title-btn:focus-visible{outline:2px solid var(--navy-soft);outline-offset:2px}
+.progress-btn{
+  font-family:inherit;font-size:13.5px;font-weight:600;color:var(--navy);
+  background:var(--bg);border:1px solid var(--line);border-radius:8px;
+  padding:8px 16px;cursor:pointer;
+}
+.progress-btn:hover{border-color:var(--navy-soft)}
+.progress-btn:focus-visible{outline:2px solid var(--navy-soft);outline-offset:2px}
+.progress-auth{margin-top:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.progress-pin{
+  font-family:inherit;font-size:15px;letter-spacing:.3em;width:7em;
+  border:1px solid var(--line);border-radius:8px;padding:8px 10px;
+  background:var(--bg);color:var(--ink);
+}
+.progress-pin:focus-visible{outline:2px solid var(--navy-soft);outline-offset:1px}
+.progress-auth-error{font-size:12.5px;color:var(--accent)}
+#progressList{margin-top:14px}
+.progress-row{display:flex;align-items:center;gap:14px;padding:9px 0;border-top:1px solid var(--line);font-size:13.5px}
+.progress-row:first-of-type{border-top:none}
+.progress-row .pr-subject{font-weight:700;color:var(--navy);width:4em;flex:none}
+.progress-row .pr-when{color:var(--ink-soft);flex:1 1 auto}
+.progress-row .pr-pct{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:600;width:4.5em;flex:none;text-align:right}
+.progress-row .pr-visits{font-variant-numeric:tabular-nums;color:var(--ink-soft);width:3.5em;flex:none;text-align:right}
+.progress-empty{font-size:13.5px;color:var(--ink-soft)}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">偏差値45・285点合格ライン対応</div>
+    <h1>285点 教科書</h1>
+    <p class="sub">都立高校入試 過去12年分析にもとづく5教科の教科書。文字はページの幅に合わせて読みやすく表示され、そのままスクロールで読み進められます。</p>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="math.html">
+      <span class="num">01 / MATH</span>
+      <h2>数学</h2>
+      <span class="meta">計算・作図・円周角・角度</span>
+      <span class="open">読む <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+    </a>
+    <a class="card" href="english.html">
+      <span class="num">02 / ENGLISH</span>
+      <h2>英語</h2>
+      <span class="meta">頻出構文・単語熟語14日分</span>
+      <span class="open">読む <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+    </a>
+    <a class="card" href="kokugo.html">
+      <span class="num">03 / JAPANESE</span>
+      <h2>国語</h2>
+      <span class="meta">漢字・作文型・識別ルール</span>
+      <span class="open">読む <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+    </a>
+    <a class="card" href="science.html">
+      <span class="num">04 / SCIENCE</span>
+      <h2>理科</h2>
+      <span class="meta">公式・実験・分野別まとめ</span>
+      <span class="open">読む <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+    </a>
+    <a class="card" href="shakai.html">
+      <span class="num">05 / SOCIAL STUDIES</span>
+      <h2>社会</h2>
+      <span class="meta">年号・公民・地理・世界史</span>
+      <span class="open">読む <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+    </a>
+  </div>
+
+  <div class="progress">
+    <button type="button" id="progressToggle" class="progress-title-btn">保護者向け</button>
+    <form id="progressAuth" class="progress-auth" hidden>
+      <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4"
+             id="progressPin" class="progress-pin" placeholder="暗証番号4桁" autocomplete="off">
+      <button type="submit" class="progress-btn">決定</button>
+      <span id="progressAuthError" class="progress-auth-error" hidden>暗証番号が違います。</span>
+    </form>
+    <div id="progressList" class="progress-empty" hidden></div>
+  </div>
+
+  <footer>
+    都立高校入試 過去12年分析（令和2〜8年度）にもとづく教科書。暗記術・暗記カード・毎日ドリルは別リンクで提供。
+  </footer>
+</div>
+
+<script>
+(function(){
+  var LOG_URL = "https://script.google.com/macros/s/AKfycbzTVOOC_TXroslGK_J_5y8_L71bRIttIcukwg-eCXvEbhvPdtkEarlBZ3zIb2Z6mZ8vRg/exec";
+  var LABELS = {math:"数学", english:"英語", kokugo:"国語", science:"理科", shakai:"社会"};
+  var btn = document.getElementById("progressToggle");
+  var authForm = document.getElementById("progressAuth");
+  var pinInput = document.getElementById("progressPin");
+  var authError = document.getElementById("progressAuthError");
+  var listEl = document.getElementById("progressList");
+  var unlockedPin = null;
+
+  function showAuth(){
+    authForm.hidden = false;
+    authError.hidden = true;
+    pinInput.value = "";
+    pinInput.focus();
+  }
+  function hideAuth(){
+    authForm.hidden = true;
+  }
+  function showList(){
+    hideAuth();
+    listEl.hidden = false;
+  }
+  function hideList(){
+    listEl.hidden = true;
+    hideAuth();
+  }
+
+  authForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var pin = pinInput.value;
+    loadProgress(pin);
+  });
+
+  function loadProgress(pin){
+    listEl.className = "progress-empty";
+    listEl.textContent = "読み込み中…";
+    fetch(LOG_URL + "?pin=" + encodeURIComponent(pin))
+      .then(function(r){ return r.json(); })
+      .then(function(res){
+        if (!res.ok){
+          authError.hidden = false;
+          pinInput.value = "";
+          pinInput.focus();
+          listEl.hidden = true;
+          authForm.hidden = false;
+          return;
+        }
+        unlockedPin = pin;
+        showList();
+        var bySubject = {};
+        (res.rows || []).forEach(function(row){
+          var s = row.subject;
+          if (!s) return;
+          if (!bySubject[s]) bySubject[s] = {visits: 0, maxScrollPercent: 0, lastOpenedAt: null};
+          var agg = bySubject[s];
+          if (row.event === "open"){
+            agg.visits += 1;
+            if (!agg.lastOpenedAt || row.receivedAt > agg.lastOpenedAt) agg.lastOpenedAt = row.receivedAt;
+          }
+          if (row.maxScrollPercent != null && row.maxScrollPercent !== ""){
+            agg.maxScrollPercent = Math.max(agg.maxScrollPercent, Number(row.maxScrollPercent));
+          }
+        });
+        var subjects = Object.keys(bySubject);
+        if (subjects.length === 0){
+          listEl.className = "progress-empty";
+          listEl.textContent = "まだどの教科も開かれていません。";
+          return;
+        }
+        subjects.sort(function(a, b){
+          return (LABELS[a] || a).localeCompare(LABELS[b] || b, "ja");
+        });
+        listEl.className = "";
+        listEl.innerHTML = subjects.map(function(s){
+          var v = bySubject[s];
+          var label = LABELS[s] || s;
+          var when = v.lastOpenedAt ? new Date(v.lastOpenedAt).toLocaleString("ja-JP") : "-";
+          var pct = v.maxScrollPercent + "%";
+          return '<div class="progress-row">' +
+            '<span class="pr-subject">' + label + '</span>' +
+            '<span class="pr-when">最終閲覧：' + when + '</span>' +
+            '<span class="pr-pct">到達 ' + pct + '</span>' +
+            '<span class="pr-visits">' + v.visits + '回</span>' +
+            '</div>';
+        }).join("");
+      })
+      .catch(function(){
+        listEl.className = "progress-empty";
+        listEl.textContent = "学習状況の取得に失敗しました。";
+      });
+  }
+
+  btn.addEventListener("click", function(){
+    if (!listEl.hidden){
+      hideList();
+    } else if (unlockedPin){
+      showList();
+      loadProgress(unlockedPin);
+    } else if (authForm.hidden){
+      showAuth();
+    } else {
+      hideAuth();
+    }
+  });
+})();
+</script>
