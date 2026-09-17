@@ -70,8 +70,7 @@ footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:v
 }
 .progress-pin:focus-visible{outline:2px solid var(--navy-soft);outline-offset:1px}
 .progress-auth-error{font-size:12.5px;color:var(--accent)}
-.preview-links{margin-top:14px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
-.preview-links .desc{font-size:12.5px;color:var(--ink-soft);margin:0 0 2px}
+.preview-links{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
 .preview-link{
   font-size:13.5px;font-weight:600;color:var(--navy);text-decoration:none;
   border:1px solid var(--line);border-radius:8px;padding:7px 14px;background:var(--bg);
@@ -142,12 +141,11 @@ footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:v
       <span id="progressAuthError" class="progress-auth-error" hidden>暗証番号が違います。</span>
     </form>
     <div id="previewLinks" class="preview-links" hidden>
-      <p class="desc">記録を残さずに教科書の内容を確認できます。</p>
-      <a href="math.html?preview=1" class="preview-link">数学を確認する</a>
-      <a href="english.html?preview=1" class="preview-link">英語を確認する</a>
-      <a href="kokugo.html?preview=1" class="preview-link">国語を確認する</a>
-      <a href="science.html?preview=1" class="preview-link">理科を確認する</a>
-      <a href="shakai.html?preview=1" class="preview-link">社会を確認する</a>
+      <a href="math.html?preview=1" class="preview-link">数学</a>
+      <a href="english.html?preview=1" class="preview-link">英語</a>
+      <a href="kokugo.html?preview=1" class="preview-link">国語</a>
+      <a href="science.html?preview=1" class="preview-link">理科</a>
+      <a href="shakai.html?preview=1" class="preview-link">社会</a>
     </div>
     <div id="progressList" class="progress-empty" hidden></div>
   </div>
