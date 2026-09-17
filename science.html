@@ -292,11 +292,13 @@ body{
   var SUBJECT_KEY = "science";
   var SUBJECT_LABEL = "理科";
   var LOG_URL = "https://script.google.com/macros/s/AKfycbzTVOOC_TXroslGK_J_5y8_L71bRIttIcukwg-eCXvEbhvPdtkEarlBZ3zIb2Z6mZ8vRg/exec";
+  var NO_LOG = /[?&]preview=1(&|$)/.test(window.location.search);
   function calcPct(){
     var h = document.documentElement.scrollHeight - window.innerHeight;
     return h > 0 ? Math.min(100, Math.round((window.scrollY / h) * 100)) : 100;
   }
   function send(event, extra){
+    if (NO_LOG) return;
     var payload = {subject: SUBJECT_KEY, subjectLabel: SUBJECT_LABEL, event: event};
     for (var k in (extra || {})) payload[k] = extra[k];
     try {
