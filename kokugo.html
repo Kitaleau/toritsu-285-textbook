@@ -46,6 +46,52 @@ body{
 .tb-eq{display:block; margin:10px 0; max-width:100%; height:auto}
 .tb-table{width:100%; border-collapse:collapse; margin:10px 0; font-size:13px}
 .tb-table td{border:1px solid var(--line); padding:6px 8px; color:var(--ink)}
+.sticky-fab{
+  position:fixed; right:18px; bottom:18px; z-index:20;
+  width:52px; height:52px; border-radius:50%; border:none;
+  background:var(--accent); color:#fff; font-size:22px; cursor:pointer;
+  box-shadow:0 4px 14px rgba(0,0,0,.25); display:flex; align-items:center; justify-content:center;
+}
+.sticky-badge{
+  position:absolute; top:-4px; right:-4px; background:var(--navy); color:#fff;
+  font-size:11px; font-weight:700; border-radius:10px; min-width:18px; height:18px;
+  display:flex; align-items:center; justify-content:center; padding:0 4px;
+}
+.sticky-panel{
+  position:fixed; right:18px; bottom:80px; z-index:20; width:min(320px, calc(100vw - 36px));
+  max-height:min(70vh, 520px); background:var(--surface); border:1px solid var(--line);
+  border-radius:14px; box-shadow:0 8px 28px rgba(0,0,0,.28);
+  display:flex; flex-direction:column; overflow:hidden;
+}
+.sticky-panel-header{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:12px 14px; border-bottom:1px solid var(--line);
+  font-family:"Zen Kaku Gothic New",sans-serif; font-weight:700; font-size:14px; color:var(--ink);
+}
+.sticky-panel-close{background:none;border:none;font-size:18px;color:var(--ink-soft);cursor:pointer;line-height:1;padding:2px 4px}
+.sticky-form{display:flex; flex-direction:column; gap:8px; padding:12px 14px; border-bottom:1px solid var(--line)}
+.sticky-form textarea{
+  font-family:inherit; font-size:13.5px; resize:vertical; min-height:52px;
+  border:1px solid var(--line); border-radius:8px; padding:8px 10px; background:var(--bg); color:var(--ink);
+}
+.sticky-form button{
+  align-self:flex-end; font-family:inherit; font-size:13px; font-weight:600; color:#fff;
+  background:var(--navy); border:none; border-radius:8px; padding:7px 16px; cursor:pointer;
+}
+.sticky-list{overflow-y:auto; padding:10px 14px 14px; display:flex; flex-direction:column; gap:10px}
+.sticky-item{
+  background:#fff6d8; border:1px solid #e8d8a0; border-radius:8px; padding:9px 11px;
+  font-size:13px; line-height:1.6; color:#3a3320; position:relative;
+}
+:root:not([data-theme="light"]) .sticky-item{background:#3a3420; border-color:#584f30; color:#f0e6c4}
+:root[data-theme="dark"] .sticky-item{background:#3a3420; border-color:#584f30; color:#f0e6c4}
+.sticky-item .sticky-text{white-space:pre-wrap; word-break:break-word}
+.sticky-item .sticky-meta{
+  display:flex; align-items:center; justify-content:space-between; margin-top:6px;
+  font-size:11px; opacity:.7;
+}
+.sticky-item .sticky-del{background:none;border:none;color:inherit;opacity:.7;cursor:pointer;font-size:12px;text-decoration:underline;padding:0}
+.sticky-empty{font-size:12.5px;color:var(--ink-soft);padding:2px 0 4px}
 </style>
 
 <div class="topbar">
@@ -173,6 +219,21 @@ body{
 <section class="tb-slide"><p class="tb-title">漢字10個の見直し</p><p class="tb-p">1　1〜11日目・13日目の答案を見返す。</p><p class="tb-p">2　自分が書けなかった10個を選ぶ。</p><p class="tb-p">3　問題の文を読み、意味と漢字を結び付けて書く。</p><p class="tb-p">選ぶ漢字は本人の結果によるため、固定しません。</p></section>
 </div>
 
+<button type="button" id="stickyFab" class="sticky-fab" aria-label="付箋">
+  📌<span id="stickyBadge" class="sticky-badge" hidden>0</span>
+</button>
+<div id="stickyPanel" class="sticky-panel" hidden>
+  <div class="sticky-panel-header">
+    <span>付箋</span>
+    <button type="button" id="stickyClose" class="sticky-panel-close" aria-label="閉じる">&times;</button>
+  </div>
+  <form id="stickyForm" class="sticky-form">
+    <textarea id="stickyInput" placeholder="メモを入力して貼る" rows="2"></textarea>
+    <button type="submit">貼る</button>
+  </form>
+  <div id="stickyList" class="sticky-list"></div>
+</div>
+
 <script>
 (function(){
   var SUBJECT_KEY = "kokugo";
@@ -213,5 +274,73 @@ body{
   });
   window.addEventListener("pagehide", flush);
   setInterval(flush, 30000);
+})();
+
+(function(){
+  var STORAGE_KEY = "sticky_kokugo";
+  var fab = document.getElementById("stickyFab");
+  var badge = document.getElementById("stickyBadge");
+  var panel = document.getElementById("stickyPanel");
+  var closeBtn = document.getElementById("stickyClose");
+  var form = document.getElementById("stickyForm");
+  var input = document.getElementById("stickyInput");
+  var listEl = document.getElementById("stickyList");
+
+  function load(){
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : [];
+    } catch (e) { return []; }
+  }
+  function save(items){
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(items)); } catch (e) {}
+  }
+  function render(){
+    var items = load();
+    badge.textContent = items.length;
+    badge.hidden = items.length === 0;
+    if (items.length === 0){
+      listEl.innerHTML = '<div class="sticky-empty">まだ付箋はありません。</div>';
+      return;
+    }
+    listEl.innerHTML = items.map(function(it, i){
+      var when = new Date(it.at).toLocaleString("ja-JP");
+      var esc = String(it.text).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+      return '<div class="sticky-item">' +
+        '<div class="sticky-text">' + esc + '</div>' +
+        '<div class="sticky-meta"><span>' + when + '</span>' +
+        '<button type="button" class="sticky-del" data-i="' + i + '">削除</button></div>' +
+        '</div>';
+    }).join("");
+  }
+
+  fab.addEventListener("click", function(){
+    panel.hidden = !panel.hidden;
+    if (!panel.hidden) input.focus();
+  });
+  closeBtn.addEventListener("click", function(){ panel.hidden = true; });
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var text = input.value.trim();
+    if (!text) return;
+    var items = load();
+    items.unshift({text: text, at: new Date().toISOString()});
+    save(items);
+    input.value = "";
+    render();
+  });
+
+  listEl.addEventListener("click", function(e){
+    var btn = e.target.closest(".sticky-del");
+    if (!btn) return;
+    var i = Number(btn.getAttribute("data-i"));
+    var items = load();
+    items.splice(i, 1);
+    save(items);
+    render();
+  });
+
+  render();
 })();
 </script>
