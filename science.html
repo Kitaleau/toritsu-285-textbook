@@ -85,7 +85,8 @@ body{
 }
 :root:not([data-theme="light"]) .sticky-item{background:#3a3420; border-color:#584f30; color:#f0e6c4}
 :root[data-theme="dark"] .sticky-item{background:#3a3420; border-color:#584f30; color:#f0e6c4}
-.sticky-item .sticky-text{white-space:pre-wrap; word-break:break-word}
+.sticky-item .sticky-text{white-space:pre-wrap; word-break:break-word; cursor:pointer}
+.sticky-item .sticky-text:hover{text-decoration:underline}
 .sticky-item .sticky-meta{
   display:flex; align-items:center; justify-content:space-between; margin-top:6px;
   font-size:11px; opacity:.7;
@@ -362,7 +363,7 @@ body{
       var when = new Date(it.at).toLocaleString("ja-JP");
       var esc = String(it.text).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
       return '<div class="sticky-item">' +
-        '<div class="sticky-text">' + esc + '</div>' +
+        '<div class="sticky-text" data-i="' + i + '" title="タップした位置に戻る">' + esc + '</div>' +
         '<div class="sticky-meta"><span>' + when + '</span>' +
         '<button type="button" class="sticky-del" data-i="' + i + '">削除</button></div>' +
         '</div>';
@@ -380,20 +381,32 @@ body{
     var text = input.value.trim();
     if (!text) return;
     var items = load();
-    items.unshift({text: text, at: new Date().toISOString()});
+    items.unshift({text: text, at: new Date().toISOString(), scrollY: window.scrollY});
     save(items);
     input.value = "";
     render();
   });
 
   listEl.addEventListener("click", function(e){
-    var btn = e.target.closest(".sticky-del");
-    if (!btn) return;
-    var i = Number(btn.getAttribute("data-i"));
-    var items = load();
-    items.splice(i, 1);
-    save(items);
-    render();
+    var delBtn = e.target.closest(".sticky-del");
+    if (delBtn){
+      var i = Number(delBtn.getAttribute("data-i"));
+      var items = load();
+      items.splice(i, 1);
+      save(items);
+      render();
+      return;
+    }
+    var textEl = e.target.closest(".sticky-text");
+    if (textEl){
+      var i2 = Number(textEl.getAttribute("data-i"));
+      var items2 = load();
+      var it = items2[i2];
+      if (it && it.scrollY != null){
+        panel.hidden = true;
+        window.scrollTo({top: it.scrollY, behavior: "smooth"});
+      }
+    }
   });
 
   render();
