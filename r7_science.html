@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>令和7年度 都立高校入試 理科 解説</title>
+<style>
+:root{--bg:#f6f3ec;--surface:#fff;--ink:#26323f;--soft:#5b6472;--line:#e2ddd0;--navy:#1f3a5f;--accent:#c0553b;--f1:rgba(70,140,210,.22);--f2:rgba(225,140,60,.3)}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1f27;--surface:#242a34;--ink:#eceef2;--soft:#a7afbd;--line:#3a4150;--navy:#9dbde6;--accent:#e18a6f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;line-height:1.85;padding-bottom:60px;overflow-wrap:anywhere}
+.wrap{max-width:660px;margin:0 auto;padding:16px}
+a{color:var(--navy)}
+h1{font-size:22px;line-height:1.45;margin:8px 0} h2{font-size:19px;color:var(--navy);border-bottom:2px solid var(--line);margin:32px 0 12px;padding-bottom:4px}
+h3{font-size:16.5px;margin:0 0 6px} h4{font-size:14px;margin:6px 0 0;color:var(--navy)}
+.box,.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.note{border-color:var(--accent);font-size:14.5px}
+.tag{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:10px;padding:0 8px;margin-left:8px;color:var(--soft);vertical-align:middle;font-weight:400}
+.lvA{color:var(--accent);border-color:var(--accent);font-weight:700}
+.cond{margin:4px 0;font-size:14.5px}
+summary{cursor:pointer;color:var(--accent);font-weight:700;padding:8px 0}
+ol,ul{padding-left:22px;margin:8px 0}
+.m{background:var(--bg);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:15px}
+.m div{padding-left:1em;text-indent:-1em}
+.ans{font-weight:700;border:2px solid var(--accent);border-radius:10px;padding:8px 12px}
+.learn{border-left:4px solid var(--navy);padding:2px 0 2px 12px;margin:12px 0;font-size:14.5px}
+.learn p{margin:6px 0}
+.care{font-size:14px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0;line-height:1.6} td,th{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+figure{margin:10px 0;text-align:center} figcaption{font-size:12.5px;color:var(--soft)}
+svg{width:100%;height:auto;overflow:visible}
+.s{stroke:var(--ink);stroke-width:1.6;fill:none} .aux{stroke:var(--soft);stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+.grid{stroke:var(--line);stroke-width:1;fill:none} .thick{stroke:var(--ink);stroke-width:4;fill:none}
+.curve{stroke:var(--navy);stroke-width:1.8;fill:none} .hlline{stroke:var(--accent);stroke-width:2.6;fill:none}
+.d{fill:var(--ink)} .hlfill{fill:var(--accent)} text{fill:var(--ink);font-size:14px} text.sm{font-size:12px} text.hl{fill:var(--accent);font-weight:700}
+.f1{fill:var(--f1)} .f1s{fill:var(--f1);stroke:var(--ink);stroke-width:1.6} .f2s{fill:var(--f2);stroke:var(--ink);stroke-width:1.6}
+</style></head><body><div class="wrap">
+<p><a href="r7.html">← 教科書一覧</a></p>
+<h1>令和7年度 都立高校入試<br>理科 全問解説</h1>
+<div class="box">
+<p>第一次募集・分割前期募集の理科（共通問題）の全 25 問を「考え方 → 答え → まとめて覚えること → 間違えやすい点」で解説します。問題文と図は東京都などの著作物のため、ここには解くのに必要な条件だけをまとめ、図は自分で描いています。<b>問題は<a href="https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/ability_test/problem_and_answer/">東京都教育委員会の公開ページ</a>で見てください。</b></p>
+<p>答えは都の令和7年度の正答表と照らし合わせています。解説は家庭学習用に独自に書いたもので、都の公式の解説ではありません。</p>
+<table><tr><th>大問</th><th>内容</th><th>配点</th></tr><tr><td><a href="#d1">1</a></td><td>小問集合（神経・惑星・光・密度・圧力・遺伝）</td><td>24</td></tr><tr><td><a href="#d2">2</a></td><td>自由研究（植物の分類・中和・湿度・力）</td><td>16</td></tr><tr><td><a href="#d3">3</a></td><td>地層と岩石</td><td>16</td></tr><tr><td><a href="#d4">4</a></td><td>細胞分裂と成長</td><td>12</td></tr><tr><td><a href="#d5">5</a></td><td>物質の分解（酸化銀・炭酸水素ナトリウム）</td><td>16</td></tr><tr><td><a href="#d6">6</a></td><td>電流と磁界</td><td>16</td></tr></table>
+</div>
+<div class="box"><b>点の取り方の目安</b>
+<p>「最優先」の印の問題だけで <b>60点</b> あります。覚えた知識や、短い計算・記述で解ける問題です。次に「次に取りたい」（32点）、最後に「余裕があれば」（8点）の順で取り組みます。印と点数の合計はこの解説の作り手の目安で、都が示したものではありません。</p>
+<p>配点はどの問も 4 点、合計 100 点です。正答表の注記により、大問2の問1・問3、大問3の問2・問4、大問4の問3、大問5の問3・問4、大問6の問1は、<b>全部合って</b>点になります。</p></div>
+<h2 id="d1">大問1　小問集合（24点）</h2>
+<section class="q" id="q11">
+<h3>問1　刺激が伝わる道順<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">手を握られたことを感じ、意識して握り返すまでに、信号がどの順で伝わるかを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>刺激を最初に受け取るのは<b>感覚器官</b>（ここでは皮膚）です。中枢神経から始まるエは違います。</li><li>信号は<b>感覚神経</b>で<b>中枢神経</b>（脳・せきずい）へ届き、判断されてから<b>運動神経</b>で<b>運動器官</b>（筋肉）へ向かいます。</li><li>アは運動神経が中枢神経より前、ウは中枢神経が感覚神経より前なので違います。</li></ol>
+<p class="ans">答え　イ（感覚器官 → 感覚神経 → 中枢神経 → 運動神経 → 運動器官）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>中枢神経：脳とせきずい。末しょう神経：感覚神経と運動神経など。</li><li>意識して行う反応は脳を通る。反射は、せきずいなどから直接命令が出るので速い。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「感覚」は入ってくる道、「運動」は出ていく道。順番は 感覚 → 中枢 → 運動 です。</p>
+</details></section>
+<section class="q" id="q12">
+<h3>問2　地球型惑星と木星型惑星<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">太陽系の惑星を「小型で密度が大きい組」と「大型で密度が小さい組」に分ける名前と、前の組のうち地球より外側を回る惑星を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>小型で密度が大きいのは、岩石や金属でできた<b>地球型惑星</b>。大型で密度が小さいのが<b>木星型惑星</b>です。イ・エは逆です。</li><li>地球型は水星・金星・地球・<b>火星</b>。地球より遠いのは火星だけです。土星は木星型なので、ウは違います。</li></ol>
+<p class="ans">答え　ア（① 地球型惑星　② 木星型惑星　③ 火星）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th></th><th>惑星（太陽に近い順）</th><th>特徴</th></tr><tr><td>地球型</td><td>水星・金星・地球・火星</td><td>小型、密度が大きい</td></tr><tr><td>木星型</td><td>木星・土星・天王星・海王星</td><td>大型、密度が小さい</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　土星は大きいのに密度がとても小さい惑星です。「地球より外側」だけで選ばず、どちらの組かを確かめます。</p>
+</details></section>
+<section class="q" id="q13">
+<h3>問3　光の屈折と入射角<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">台形ガラスの斜めの面に垂直に光を入れると、光は直進して下の面 R に届き、空気中へ出る。面 R での入射角（面との間の角 b か、垂直な線との間の角 c か）と、出た光の道すじ（s か t か）を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>入射角は、光と<b>境界面に垂直な線（法線）</b>との間の角です。面との間の角 b ではないので、ア・イは違います。</li><li>ガラスから空気へ出るときは、<b>屈折角が入射角より大きく</b>なります。光は法線から離れる向きに曲がるので s です。t は法線に近づいているので、エは違います。</li></ol><figure><svg viewBox="0 0 340 204" role="img" aria-label="入射角 c は法線とのあいだの角。空気へ出ると法線から遠ざかる" style="max-width:340px"><path class="f1s" d="M30 130 L150 60 H310 V130 Z"/><line class="aux" x1="197" y1="70" x2="197" y2="185"/><line class="hlline" x1="125" y1="5" x2="161" y2="68"/><polygon class="hlfill" points="161,68 154.2,63.8 160.8,60.0"/><line class="hlline" x1="161" y1="68" x2="197" y2="130"/><line class="hlline" x1="197" y1="130" x2="250" y2="172"/><polygon class="hlfill" points="250,172 242.1,170.6 246.9,164.6"/><text class="hl" x="258" y="180" text-anchor="start">s</text><path class="s" d="M197 100 Q188 100 182 104"/><text class="hl" x="186" y="94" text-anchor="middle">c</text><text class="" x="250" y="100" text-anchor="middle">ガラス</text><text class="" x="70" y="165" text-anchor="middle">空気</text><text class="sm" x="202" y="198" text-anchor="middle">法線（境界面に垂直な線）</text></svg><figcaption>入射角 c は法線とのあいだの角。空気へ出ると法線から遠ざかる</figcaption></figure>
+<p class="ans">答え　ウ（入射角は c、道すじは s）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>空気 → ガラス・水：入射角 ＞ 屈折角。</li><li>ガラス・水 → 空気：入射角 ＜ 屈折角。入射角が大きくなると全反射する。</li><li>面に垂直に入った光は、曲がらず直進する。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　角度はいつも「法線」から測ります。面との角を答えにしないこと。</p>
+</details></section>
+<section class="q" id="q14">
+<h3>問4　密度と磁石<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">物体 X（12.0 cm³、107.52 g）と Y（15.0 cm³、118.05 g）は、一方が鉄、もう一方が銅。密度は鉄 7.87、銅 8.96 g/cm³。X の金属名と、磁石を近づけたときの様子を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>密度を計算して表と比べます。</li></ol><div class="m"><div>X：107.52 ÷ 12.0 ＝ 8.96（g/cm³）→ 銅</div><div>Y：118.05 ÷ 15.0 ＝ 7.87（g/cm³）→ 鉄</div></div><p>磁石に引き付けられるのは<b>鉄</b>（Y）で、銅（X）は引き付けられません。X を鉄とするア・ウは違い、X が引き付けられるとするイも違います。</p>
+<p class="ans">答え　エ（X は銅。Y は磁石に引き付けられ、X は引き付けられない）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>密度（g/cm³）＝ 質量（g）÷ 体積（cm³）</div></div><p>金属に共通の性質：電流が流れる・熱を伝える・光沢がある・たたくと広がる・引くと延びる。<b>磁石につくことは金属に共通ではありません。</b></p></div>
+<p class="care"><b>間違えやすい点</b>　質量が大きい Y の方が重い金属だと早合点しないこと。比べるのは 1 cm³ あたりの質量です。</p>
+</details></section>
+<section class="q" id="q15">
+<h3>問5　圧力の大きさ<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">直方体を木の板にのせる。ア 5 kg・底面 10 cm×5 cm、イ 10 kg・底面 10 cm×5 cm、ウ 3 kg・底面 20 cm×5 cm、エ 10 kg・底面 20 cm×5 cm（高さはどれも 10 cm）。圧力が一番大きいものを選ぶ。100 g の重力は 1 N。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>圧力は「力 ÷ 面積」です。板にふれる<b>底面</b>の面積を使います。</li></ol><table><tr><th></th><th>力（N）</th><th>底面積（cm²）</th><th>1 cm² あたり（N）</th></tr><tr><td>ア</td><td>50</td><td>50</td><td>1.0</td></tr><tr><td><b>イ</b></td><td><b>100</b></td><td><b>50</b></td><td><b>2.0</b></td></tr><tr><td>ウ</td><td>30</td><td>100</td><td>0.3</td></tr><tr><td>エ</td><td>100</td><td>100</td><td>1.0</td></tr></table><p>重くて、底面がせまいイが最大です（20000 Pa）。</p>
+<p class="ans">答え　イ</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>圧力（Pa）＝ 面を垂直に押す力（N）÷ 面積（m²）</div><div>1 Pa ＝ 1 N/m²</div></div><p>大小を比べるだけなら、cm² のまま割って比べてもかまいません。</p></div>
+<p class="care"><b>間違えやすい点</b>　高さの 10 cm は面積に使いません。どの 2 辺が板にふれているかを確かめます。</p>
+</details></section>
+<section class="q" id="q16">
+<h3>問6　エンドウの遺伝（孫の代）<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">丸い種子の純系（AA）と、しわの種子の純系（aa）をかけ合わせた子はすべて丸。子を自家受粉させてできる孫の代の遺伝子の組み合わせを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>子は親から A と a を 1 つずつ受け継ぐので、すべて <b>Aa</b> です。</li><li>Aa の自家受粉は Aa × Aa です。表にします。</li></ol><table><tr><th></th><th>A</th><th>a</th></tr><tr><td><b>A</b></td><td>AA</td><td>Aa</td></tr><tr><td><b>a</b></td><td>Aa</td><td>aa</td></tr></table><p>AA・Aa・aa の 3 種類ができます（数の比は 1：2：1）。ほかの選択肢は、どれか 1 種類が足りません。</p>
+<p class="ans">答え　エ（AA と Aa と aa）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>分離の法則：対になる遺伝子は、生殖細胞に 1 つずつ分かれて入る。</li><li>孫の代の形は、丸：しわ ＝ 3：1。</li><li>顕性の形質（丸）になるのは AA と Aa。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　聞かれているのは「形」ではなく「遺伝子の組み合わせ」です。AA と aa だけ、としないこと。</p>
+</details></section>
+<h2 id="d2">大問2　植物の自由研究（16点）</h2>
+<section class="q" id="q21">
+<h3>問1　コマツナとゼンマイの分類<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">コマツナは主根と側根があり、子葉は 2 枚、胚珠が子房の中にある。ゼンマイは胞子でふえ、根・茎・葉がある。分類図の A（双子葉類）・B（単子葉類）・C（コケ植物）・D（シダ植物）のどれか。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>コマツナは子房の中に胚珠があるので<b>被子植物</b>。子葉が 2 枚、主根と側根があるので<b>双子葉類</b>（A）です。</li><li>ゼンマイは胞子でふえる植物のうち、根・茎・葉の区別がある<b>シダ植物</b>（D）です。コケ植物にはその区別がありません。</li></ol>
+<p class="ans">答え　① ア（A 双子葉類）　② エ（D シダ植物）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th></th><th>双子葉類</th><th>単子葉類</th></tr><tr><td>子葉</td><td>2 枚</td><td>1 枚</td></tr><tr><td>根</td><td>主根と側根</td><td>ひげ根</td></tr><tr><td>葉脈</td><td>網目状</td><td>平行</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　この問は、答える番号が<b>全部合って 4 点</b>です（正答表の注記）。</p>
+</details></section>
+<section class="q" id="q22">
+<h3>問2　酸・アルカリとイオン<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">緑色の BTB 溶液を加えると、試験管 A（うすい塩酸）は黄色、B（うすい水酸化ナトリウム水溶液）は青色。A に多いのは水素イオンか水酸化物イオンか。B に塩酸を緑色になるまで加えるとき、イオンはどう変わるかを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>黄色は酸性です。酸性のもとは<b>水素イオン H⁺</b> なので、ウ・エは違います。</li><li>B には水酸化物イオン OH⁻ があります。塩酸を加えると H⁺ と結びついて水になる（中和）ので、OH⁻ は<b>減ります</b>。アの「増える」は逆です。</li></ol><div class="m"><div>H⁺ ＋ OH⁻ → H₂O</div></div>
+<p class="ans">答え　イ（A に多いのは水素イオン。B では水酸化物イオンが減っていく）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th>性質</th><th>BTB 溶液</th><th>多いイオン</th></tr><tr><td>酸性</td><td>黄色</td><td>H⁺</td></tr><tr><td>中性</td><td>緑色</td><td>どちらもほぼない</td></tr><tr><td>アルカリ性</td><td>青色</td><td>OH⁻</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　ナトリウムイオンや塩化物イオンは水溶液中に残ります。色を変えるもとは H⁺ と OH⁻ です。</p>
+</details></section>
+<section class="q" id="q23">
+<h3>問3　湿度と水蒸気量<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">家庭用ビニールハウスの中は 20 ℃・湿度 60 %。① 飽和水蒸気量から実際の水蒸気量を引いた値（約 7 か約 10 g/m³）。② この値を 3〜6 g/m³ に近づけるには、20 ℃のまま湿度を下げるか上げるか。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>グラフから、20 ℃の飽和水蒸気量は約 17.3 g/m³ です。</li></ol><div class="m"><div>含まれる水蒸気量 ＝ 17.3 × 0.60 ≒ 10.4（g/m³）</div><div>差 ＝ 17.3 − 10.4 ＝ 6.9 → 約 7（g/m³）</div></div><p>約 10 は「含まれる水蒸気量」の方なので、① のイは違います。</p><p>7 を 3〜6 に<b>小さく</b>するには、含まれる水蒸気を増やす、つまり湿度を<b>上げます</b>。下げると差はさらに大きくなります。</p><figure><svg viewBox="0 0 340 242" role="img" aria-label="飽和水蒸気量のグラフ（解説用の概略）" style="max-width:340px"><line class="grid" x1="50.0" y1="205.0" x2="310.0" y2="205.0"/><text class="sm" x="44.0" y="209.0" text-anchor="end">0</text><line class="grid" x1="50.0" y1="167.0" x2="310.0" y2="167.0"/><text class="sm" x="44.0" y="171.0" text-anchor="end">5</text><line class="grid" x1="50.0" y1="129.0" x2="310.0" y2="129.0"/><text class="sm" x="44.0" y="133.0" text-anchor="end">10</text><line class="grid" x1="50.0" y1="91.0" x2="310.0" y2="91.0"/><text class="sm" x="44.0" y="95.0" text-anchor="end">15</text><line class="grid" x1="50.0" y1="53.0" x2="310.0" y2="53.0"/><text class="sm" x="44.0" y="57.0" text-anchor="end">20</text><line class="grid" x1="50.0" y1="15.0" x2="310.0" y2="15.0"/><text class="sm" x="44.0" y="19.0" text-anchor="end">25</text><text class="sm" x="50.0" y="221.0" text-anchor="middle">0</text><text class="sm" x="102.0" y="221.0" text-anchor="middle">5</text><text class="sm" x="154.0" y="221.0" text-anchor="middle">10</text><text class="sm" x="206.0" y="221.0" text-anchor="middle">15</text><text class="sm" x="258.0" y="221.0" text-anchor="middle">20</text><text class="sm" x="310.0" y="221.0" text-anchor="middle">25</text><polyline class="curve" points="50.0,168.5 102.0,153.3 154.0,133.6 206.0,107.7 258.0,73.5 310.0,29.4"/><line class="aux" x1="258.0" y1="205.0" x2="258.0" y2="73.52000000000001"/><line class="hlline" x1="258.0" y1="205.0" x2="258.0" y2="125.96000000000001"/><line class="s" x1="258.0" y1="125.96000000000001" x2="258.0" y2="73.52000000000001"/><circle class="hlfill" cx="258.0" cy="73.5" r="4"/><circle class="d" cx="258.0" cy="126.0" r="4"/><text class="sm" x="250.0" y="69.52000000000001" text-anchor="end">飽和 約17.3</text><text class="sm" x="266.0" y="129.96" text-anchor="start">今 約10.4</text><text class="hl sm" x="266.0" y="102.60000000000001" text-anchor="start">差 約7</text><text class="sm" x="44.0" y="5.0" text-anchor="middle">g/m³</text><text class="sm" x="310.0" y="237.0" text-anchor="end">温度（℃）</text></svg><figcaption>飽和水蒸気量のグラフ（解説用の概略）</figcaption></figure>
+<p class="ans">答え　① ア（約 7 g/m³）　② イ（湿度を上げる）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>湿度（%）＝ 1 m³ 中の水蒸気量 ÷ その温度の飽和水蒸気量 × 100</div></div><p>温度が同じなら飽和水蒸気量は変わらないので、湿度が上がる ＝ 水蒸気が増える。</p></div>
+<p class="care"><b>間違えやすい点</b>　聞かれているのは「引いた値」です。60 % をかけた値をそのまま答えないこと。近道は、残りの 40 % をかけて 17.3 × 0.40 ≒ 7。この問は、答える番号が<b>全部合って 4 点</b>です（正答表の注記）。</p>
+</details></section>
+<section class="q" id="q24">
+<h3>問4　力の合成と分解<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">おもりを 2 本のばねばかりで引いて静止させる。角が左右等しい状態で 7.1 N ずつ、角を小さくすると 5.8 N ずつになった。それぞれの合力 H と I の大小と、長さがちがうひも C・D でつるした図で大きい力がかかる方を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>どちらも同じおもりが<b>静止</b>しています。2 本の力の合力は、おもりにはたらく重力とつり合うので、H ＝ I です。ア・イは違います。</li><li>ばねばかりの値は 7.1 → 5.8 と減りましたが、これは 1 本ずつの力（分力）で、合力は変わりません。</li></ol><figure><svg viewBox="0 0 340 200" role="img" aria-label="赤い矢印が合力。どちらも重力と同じ大きさで向きが反対" style="max-width:340px"><line class="s" x1="90" y1="120" x2="55.00000000000001" y2="85.0"/><polygon class="d" points="55.00000000000001,85.0 62.7,87.3 57.3,92.7"/><line class="s" x1="90" y1="120" x2="125.0" y2="85.0"/><polygon class="d" points="125.0,85.0 122.7,92.7 117.3,87.3"/><line class="aux" x1="55.00000000000001" y1="85.0" x2="90" y2="50"/><line class="aux" x1="125.0" y1="85.0" x2="90" y2="50"/><line class="hlline" x1="90" y1="120" x2="90" y2="50"/><polygon class="hlfill" points="90,50 93.8,57.0 86.2,57.0"/><line class="s" x1="90" y1="120" x2="90" y2="190"/><polygon class="d" points="90,190 86.2,183.0 93.8,183.0"/><text class="sm" x="90" y="30" text-anchor="middle">角が大きい</text><text class="sm" x="51.00000000000001" y="89.0" text-anchor="end">7.1 N</text><text class="sm" x="129.0" y="89.0" text-anchor="start">7.1 N</text><text class="sm" x="98" y="184" text-anchor="start">重力</text><line class="s" x1="250" y1="120" x2="229.7927405783631" y2="85.0"/><polygon class="d" points="229.7927405783631,85.0 236.6,89.2 230.0,93.0"/><line class="s" x1="250" y1="120" x2="270.2072594216369" y2="85.0"/><polygon class="d" points="270.2072594216369,85.0 270.0,93.0 263.4,89.2"/><line class="aux" x1="229.7927405783631" y1="85.0" x2="250" y2="50"/><line class="aux" x1="270.2072594216369" y1="85.0" x2="250" y2="50"/><line class="hlline" x1="250" y1="120" x2="250" y2="50"/><polygon class="hlfill" points="250,50 253.8,57.0 246.2,57.0"/><line class="s" x1="250" y1="120" x2="250" y2="190"/><polygon class="d" points="250,190 246.2,183.0 253.8,183.0"/><text class="sm" x="250" y="30" text-anchor="middle">角が小さい</text><text class="sm" x="225.7927405783631" y="89.0" text-anchor="end">5.8 N</text><text class="sm" x="274.2072594216369" y="89.0" text-anchor="start">5.8 N</text><text class="sm" x="258" y="184" text-anchor="start">重力</text></svg><figcaption>赤い矢印が合力。どちらも重力と同じ大きさで向きが反対</figcaption></figure><p>後半は、合力（上向き）を対角線にして平行四辺形をかき、2 本のひもの向きに分けます。問題の図の方眼で数えると、C は横 1・縦 2、D は横 1・縦 1 の向きです。横向きの力は左右で打ち消し合うので、合力を 3 とすると C の分力は（横 1、縦 2）、D は（横 1、縦 1）。<b>真上に近い C の方が大きい</b>力です。エは違います。</p><figure><svg viewBox="0 0 340 214" role="img" aria-label="重力とつり合う力（赤）を、2 本のひもの向きに分ける" style="max-width:340px"><line class="thick" x1="40" y1="20" x2="300" y2="20"/><line class="s" x1="150" y1="170" x2="75" y2="20"/><line class="s" x1="150" y1="170" x2="300" y2="20"/><line class="hlline" x1="150" y1="170" x2="150" y2="80"/><polygon class="hlfill" points="150,80 153.8,87.0 146.2,87.0"/><line class="s" x1="150" y1="170" x2="120" y2="110"/><polygon class="d" points="120,110 126.6,114.6 119.7,118.0"/><line class="s" x1="150" y1="170" x2="180" y2="140"/><polygon class="d" points="180,140 177.7,147.7 172.3,142.3"/><line class="aux" x1="120" y1="110" x2="150" y2="80"/><line class="aux" x1="180" y1="140" x2="150" y2="80"/><text class="sm" x="112" y="114" text-anchor="end">C の力</text><text class="sm" x="188" y="146" text-anchor="start">D の力</text><line class="s" x1="150" y1="170" x2="150" y2="190"/><circle class="f2s" cx="150" cy="200" r="10"/><text class="sm" x="166" y="204" text-anchor="start">おもり</text></svg><figcaption>重力とつり合う力（赤）を、2 本のひもの向きに分ける</figcaption></figure>
+<p class="ans">答え　ウ（H と I は等しい。大きいのはひも C が引く力）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>静止している物体にはたらく力はつり合う。</li><li>同じ合力でも、2 力の間の角が大きいほど、1 本ずつの力は大きくなる。</li><li>左右の角がちがうときは、合力の向きに近い（角が小さい）ひもの方が力が大きい。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　ひもの長さで判断しないこと。矢印（平行四辺形）の長さで比べます。</p>
+</details></section>
+<h2 id="d3">大問3　地層と岩石（16点）</h2>
+<section class="q" id="q31">
+<h3>問1　凝灰岩と堆積岩<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">凝灰岩は何が固まってできるか、また花こう岩とチャートのどちらが堆積岩かを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>凝灰岩は<b>火山灰</b>などの火山の噴出物が堆積して固まった岩石です。生物の死がいからとするア・イは違います。</li><li><b>チャート</b>は堆積岩です。花こう岩はマグマが固まった火成岩（深成岩）なので、ウは違います。</li></ol>
+<p class="ans">答え　エ（火山灰などが固まってできる。堆積岩はチャート）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th>堆積岩</th><th>もとになるもの</th></tr><tr><td>れき岩・砂岩・泥岩</td><td>れき・砂・泥（粒の大きさで分ける）</td></tr><tr><td>凝灰岩</td><td>火山灰など</td></tr><tr><td>石灰岩</td><td>生物の死がいなど。うすい塩酸で二酸化炭素が出る</td></tr><tr><td>チャート</td><td>生物の死がいなど。非常にかたく、塩酸で気体が出ない</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　花こう岩と石灰岩を混同しないこと。花こう岩はマグマからできる火成岩、石灰岩は堆積岩です。</p>
+</details></section>
+<section class="q" id="q32">
+<h3>問2　安山岩と斑状組織<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">安山岩 P は、石基と斑晶からなる斑状組織をもつ。深成岩か火山岩か、どう冷えたか、大きな結晶の名前を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>斑状組織は<b>火山岩</b>の特徴です。深成岩は等粒状組織です。</li><li>火山岩は、マグマが<b>地表や地表近くで急に冷えて</b>固まります。</li><li>細かい部分が石基、散らばる大きな結晶が<b>斑晶</b>です。</li></ol>
+<p class="ans">答え　① イ（火山岩）　② ア（地表付近で急に冷えて）　③ イ（斑晶）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th></th><th>火山岩（斑状組織）</th><th>深成岩（等粒状組織）</th></tr><tr><td>冷え方</td><td>急に冷える</td><td>ゆっくり冷える</td></tr><tr><td>例</td><td>流紋岩・安山岩・玄武岩</td><td>花こう岩・せん緑岩・斑れい岩</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　石基と斑晶を逆にしないこと。この問は、答える番号が<b>全部合って 4 点</b>です（正答表の注記）。</p>
+</details></section>
+<section class="q" id="q33">
+<h3>問3　柱状図と標高<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">地点の標高は B 68.4 m、C 42.9 m、D 39.6 m。凝灰岩の層の下の面の深さは、柱状図から B 16 m、C 4 m、D 12 m。その標高 r・s・t の大小と、地点 D で s と同じ標高にある層（深さ 0〜2 m の①か、2〜5 m の②か）を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>深さではなく<b>標高</b>に直します。標高 ＝ 地表の標高 − 深さ。</li></ol><div class="m"><div>r ＝ 68.4 − 16 ＝ 52.4（m）</div><div>s ＝ 42.9 − 4 ＝ 38.9（m）</div><div>t ＝ 39.6 − 12 ＝ 27.6（m）</div><div>D で 38.9 m の深さ ＝ 39.6 − 38.9 ＝ 0.7（m）→ ①</div></div><p>t ＜ s ＜ r なので、r ＜ t ＜ s とするイ・エは違います。深さ 0.7 m は①の中なので、ウも違います。</p><figure><svg viewBox="0 0 350 217" role="img" aria-label="標高でそろえた柱状図。太い線の層は凝灰岩、色つきは砂岩、無地は泥岩" style="max-width:350px"><rect class="s" x="50" y="25.8" width="40" height="72.0" rx="0"/><rect class="f2s" x="50" y="51.0" width="40" height="10.8" rx="0"/><rect class="d" x="50" y="79.8" width="40" height="3.6" rx="0"/><text class="sm" x="70" y="19.75999999999998" text-anchor="middle">B（68.4 m）</text><text class="hl sm" x="94" y="93.35999999999999" text-anchor="start">52.4 m</text><rect class="s" x="150" y="117.6" width="40" height="72.0" rx="0"/><rect class="d" x="150" y="128.4" width="40" height="3.6" rx="0"/><text class="sm" x="170" y="111.56" text-anchor="middle">C（42.9 m）</text><text class="hl sm" x="194" y="141.96" text-anchor="start">38.9 m</text><rect class="s" x="272" y="129.4" width="40" height="54.0" rx="0"/><rect class="f2s" x="272" y="136.6" width="40" height="10.8" rx="0"/><rect class="d" x="272" y="169.0" width="40" height="3.6" rx="0"/><text class="sm" x="292" y="123.44" text-anchor="middle">D（39.6 m）</text><text class="hl sm" x="316" y="182.64" text-anchor="start">27.6 m</text><line class="aux" x1="130" y1="131.96" x2="325" y2="131.96"/><text class="sm" x="268" y="135.04" text-anchor="end">①</text><text class="sm" x="268" y="146.04" text-anchor="end">②</text></svg><figcaption>標高でそろえた柱状図。太い線の層は凝灰岩、色つきは砂岩、無地は泥岩</figcaption></figure>
+<p class="ans">答え　ア（t ＜ s ＜ r、地層①）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>柱状図を比べるときは、まず標高にそろえる。</li><li>火山灰の層（凝灰岩）は、同じ時期にできた目印（かぎ層）になる。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　図は地表をそろえて並べてあるので、見た目の高さでは比べられません。</p>
+</details></section>
+<section class="q" id="q34">
+<h3>問4　地層から環境を推測する<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">地点 A では、上から泥岩の層 W、砂岩の層 X、凝灰岩の層 Y、泥岩の層 Z が重なる（上下の逆転はない）。傾けたトレーに土砂を流すと、大きい粒は手前、小さい粒は遠くまで運ばれた。W と X の堆積当時の環境を、古い順に説明する。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>上下の逆転がなければ、<b>下の層ほど古い</b>です。先にできたのは X、後が W です。</li><li>実験から、大きい粒は近くにしずみ、小さい粒は遠くまで運ばれます。</li><li>X は砂（泥より大きい粒）なので、河口や海岸に<b>近くて浅い海</b>。W は泥なので、<b>遠くて深い海</b>です。</li></ol><figure><svg viewBox="0 0 340 176" role="img" aria-label="大きい粒は岸の近く、小さい粒は沖まで運ばれてしずむ" style="max-width:340px"><path class="s" d="M10 40 H60 Q160 70 330 150 V170 H10 Z"/><path class="curve" d="M60 40 H330"/><text class="sm" x="300" y="34" text-anchor="middle">海面</text><circle class="d" cx="78" cy="56" r="7"/><circle class="d" cx="95" cy="63" r="6"/><circle class="d" cx="112" cy="70" r="6"/><circle class="d" cx="129" cy="77" r="5"/><circle class="d" cx="160" cy="86" r="2.2"/><circle class="d" cx="173" cy="91" r="2.2"/><circle class="d" cx="186" cy="96" r="2.2"/><circle class="d" cx="199" cy="101" r="2.2"/><circle class="d" cx="212" cy="106" r="2.2"/><circle class="d" cx="225" cy="111" r="2.2"/><circle class="d" cx="238" cy="116" r="2.2"/><circle class="d" cx="251" cy="121" r="2.2"/><circle class="d" cx="264" cy="126" r="2.2"/><circle class="d" cx="277" cy="131" r="2.2"/><circle class="d" cx="290" cy="136" r="2.2"/><circle class="d" cx="303" cy="141" r="2.2"/><text class="sm" x="35" y="34" text-anchor="middle">河口</text><text class="sm" x="108" y="100" text-anchor="middle">大きい粒（砂）</text><text class="sm" x="235" y="150" text-anchor="middle">小さい粒（泥）</text></svg><figcaption>大きい粒は岸の近く、小さい粒は沖まで運ばれてしずむ</figcaption></figure>
+<p class="ans">答え　① イ（地層X）　② ア（近くて浅い海）　③ ア（地層W）　④ イ（遠くて深い海）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>粒の大きさ：れき（2 mm 以上）＞ 砂 ＞ 泥（約 0.06 mm 以下）。</li><li>下から上へ砂 → 泥と変わる：海がだんだん深くなった（岸から遠くなった）。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「その後」とあるので、前半は下の層 X です。上から順に書かないこと。この問は、答える番号が<b>全部合って 4 点</b>です（正答表の注記）。</p>
+</details></section>
+<h2 id="d4">大問4　細胞分裂と成長（12点）</h2>
+<section class="q" id="q41">
+<h3>問1　塩酸と酢酸カーミン溶液の役目<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">タマネギの根の細胞分裂を観察するときの、5 % の塩酸の役目と、酢酸カーミン溶液の役目を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>塩酸で温めると、細胞どうしを結びつけている部分がゆるみ、<b>離れやすく</b>なります。分裂を促すはたらきはないので、ア・イは違います。</li><li>酢酸カーミン溶液は<b>核や染色体</b>を赤く染めます。細胞膜を染めるとするエは違います。</li></ol>
+<p class="ans">答え　ウ（塩酸は細胞どうしを離れやすくする。酢酸カーミン溶液は核や染色体を染める）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>順番：塩酸で処理 → 染色液 → カバーガラス → 押しつぶす（細胞の重なりをなくす）。</li><li>染色液：酢酸カーミン、酢酸オルセイン。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「押しつぶす」のは細胞を 1 層に広げるためで、細胞を壊すためではありません。</p>
+</details></section>
+<section class="q" id="q42">
+<h3>問2　分裂の順と染色体の数<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">観察した細胞①〜⑥を、核の状態⑥から始めて 2 つに分かれた③まで並べる。4 番目の細胞と、その細胞全体の染色体の本数を選ぶ。分裂後の③では 1 つの細胞に 16 本。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>順番は <b>⑥ → ⑤ → ① → ④ → ② → ③</b>。4 番目は④（分かれた染色体が両端へ移動中）です。②は両端に着いた後なので、ア・ウは違います。</li><li>分裂の前に染色体は<b>複製されて 2 倍</b>になります。④はまだ 1 つの細胞なので、16 × 2 ＝ <b>32 本</b>です。イの 16 本は分かれた後の 1 つ分です。</li></ol><figure><svg viewBox="0 0 340 214" role="img" aria-label="左上から右へ、次に下の段の順に進む（模式図）" style="max-width:340px"><rect class="s" x="28" y="8" width="56" height="76" rx="16"/><circle class="f2s" cx="56" cy="46" r="15"/><text class="sm" x="56" y="100" text-anchor="middle">⑥ 核がある</text><rect class="s" x="140" y="8" width="56" height="76" rx="16"/><path class="hlline" d="M156 38 q6 6 0 14"/><path class="hlline" d="M168 52 q6 6 0 14"/><path class="hlline" d="M178 36 q6 6 0 14"/><path class="hlline" d="M164 32 q6 6 0 14"/><text class="sm" x="168" y="100" text-anchor="middle">⑤ 染色体が出る</text><rect class="s" x="252" y="8" width="56" height="76" rx="16"/><path class="hlline" d="M264 40 q6 6 0 14"/><path class="hlline" d="M274 40 q6 6 0 14"/><path class="hlline" d="M284 40 q6 6 0 14"/><path class="hlline" d="M294 40 q6 6 0 14"/><text class="sm" x="280" y="100" text-anchor="middle">① 中央に並ぶ</text><rect class="s" x="28" y="116" width="56" height="76" rx="16"/><path class="hlline" d="M46 146 l-4 -14"/><path class="hlline" d="M46 162 l-4 14"/><path class="hlline" d="M56 146 l-4 -14"/><path class="hlline" d="M56 162 l-4 14"/><path class="hlline" d="M66 146 l-4 -14"/><path class="hlline" d="M66 162 l-4 14"/><text class="sm" x="56" y="208" text-anchor="middle">④ 両端へ移動</text><rect class="s" x="140" y="116" width="56" height="76" rx="16"/><line class="thick" x1="154" y1="130" x2="182" y2="130"/><line class="thick" x1="154" y1="178" x2="182" y2="178"/><text class="sm" x="168" y="208" text-anchor="middle">② 両端に集まる</text><rect class="s" x="252" y="116" width="56" height="76" rx="16"/><line class="s" x1="252" y1="154" x2="308" y2="154"/><circle class="f2s" cx="280" cy="135" r="10"/><circle class="f2s" cx="280" cy="173" r="10"/><text class="sm" x="280" y="208" text-anchor="middle">③ 2つの細胞</text></svg><figcaption>左上から右へ、次に下の段の順に進む（模式図）</figcaption></figure>
+<p class="ans">答え　エ（④、32 本）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>体細胞分裂：染色体が複製される → 現れる → 中央に並ぶ → 両端へ分かれる → 仕切りができる。</li><li>分裂後の 2 つの細胞の染色体の数は、もとの細胞と同じ。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「16 本の細胞を観察した」から 16、としないこと。分かれる前の細胞には 2 つ分あります。</p>
+</details></section>
+<section class="q" id="q43">
+<h3>問3　根が成長するしくみ<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">根の先端近くの部位 A は、ひも状の染色体が見える細胞が 13.2 %、根もと側の部位 B は 0 %。根が伸びる方向の細胞の長さは、B が A よりずっと長い。分裂している細胞の多さ、B の細胞の大きさ、根の伸び方を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>ひも状の染色体は分裂中の細胞で見えます。13.2 % の A は、0 % の B より<b>分裂している細胞が多い</b>です。</li><li>グラフで、伸びる方向の長さ M は B が A の数倍、横の長さ N はほぼ同じ。B の細胞は<b>大きい</b>です。</li><li>先端近くで<b>分裂して数が増え</b>、その細胞が<b>それぞれ大きくなる</b>ことで伸びます。細胞のすき間が広がるのではありません。</li></ol>
+<p class="ans">答え　① ア（A は分裂している細胞が多い）　② イ（B の細胞は大きい）　③ ア（増えた細胞が大きくなって成長する）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>生物の成長 ＝ 細胞分裂で数が増える ＋ 1 つ 1 つが大きくなる。</li><li>根では、先端に近い部分（根の先より少し内側）で分裂がさかん。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　根がよく伸びる先端近くでは、細胞の分裂と、増えた細胞が大きくなることの両方が起こっています。この問は、答える番号が<b>全部合って 4 点</b>です（正答表の注記）。</p>
+</details></section>
+<h2 id="d5">大問5　物質の分解（16点）</h2>
+<section class="q" id="q51">
+<h3>問1　1本目の気体を使わない理由（記述）<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">酸化銀を入れた試験管 A を加熱して出る気体を、順に 3 本の試験管に集めた。1 本目を使わない理由を「試験管A」という語を使って書く。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>加熱を始める前、装置の中には<b>空気</b>が入っています。</li><li>最初に出てくるのは、その空気が押し出されたものです。調べたい気体の性質が正しく分かりません。</li><li>書く要素は、指定の語「試験管A」と「空気」。理由なので「〜から。」で終えます。</li></ol>
+<p class="ans">答え　（例）1本目の気体には、はじめに<b>試験管A</b>やゴム管、ガラス管の中にあった<b>空気が多くふくまれる</b>から。</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>水上置換法：水にとけにくい気体を集める方法。はじめの気体は集めない。</li><li>試験管の口を少し下げるのは、発生した液体が加熱部分に流れて試験管が割れるのを防ぐため。</li><li>火を消す前にガラス管を水から出すのは、水の逆流を防ぐため。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「危ないから」では理由になりません。指定の語を必ず入れます。</p>
+</details></section>
+<section class="q" id="q52">
+<h3>問2　加熱後に残る固体の性質<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">酸化銀を熱した後の固体は、こすると金属光沢が出た。炭酸水素ナトリウムを熱した後の固体は、水溶液にフェノールフタレイン溶液を加えると、もとより濃い赤色になった。それぞれの固体の性質を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>A に残るのは<b>銀</b>（金属）。電流が流れやすく、たたくと薄く広がります。粉々にくだけるとするイ・エは違います。</li><li>B に残るのは<b>炭酸ナトリウム</b>。フェノールフタレイン溶液が濃い赤色になるのは、<b>アルカリ性が強い</b>しるしです。酸性とするアは違います。</li></ol>
+<p class="ans">答え　ウ（A の固体は電流が流れ、たたくと広がる。B の固体の水溶液はアルカリ性が強い）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>2Ag₂O → 4Ag ＋ O₂</div><div>2NaHCO₃ → Na₂CO₃ ＋ H₂O ＋ CO₂</div></div></div>
+<p class="care"><b>間違えやすい点</b>　フェノールフタレイン溶液は、赤色が濃いほどアルカリ性が強いと判断します。</p>
+</details></section>
+<section class="q" id="q53">
+<h3>問3　溶け残りの質量と溶解度<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">20 ℃の水 5 g に、炭酸水素ナトリウム 0.80 g を入れると溶け残った（飽和水溶液になっている）。同じ量の加熱後の固体はすべて溶けた。水 100 g には炭酸水素ナトリウムが 9.60 g まで溶ける。溶け残りの質量と、溶解度の大小を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>水 5 g は 100 g の 20 分の 1 なので、溶ける量も 20 分の 1 です。</li></ol><div class="m"><div>溶ける量 ＝ 9.60 × 5 ÷ 100 ＝ 0.48（g）</div><div>溶け残り ＝ 0.80 − 0.48 ＝ 0.32（g）</div></div><p>ウの 0.48 g は<b>溶けた</b>量です。同じ水の量で加熱後の固体は 0.80 g 全部溶けたので、溶解度は加熱後の固体の方が大きいです。</p>
+<p class="ans">答え　① イ（0.32 g）　② ア（加熱後の固体の方が溶解度が大きい）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>溶解度：水 100 g に溶ける物質の限度の質量。温度と物質で決まる。</li><li>炭酸ナトリウムは炭酸水素ナトリウムより水に溶けやすい。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　聞かれているのは「溶け残った」質量です。この問は、答える番号が<b>全部合って 4 点</b>です（正答表の注記）。</p>
+</details></section>
+<section class="q" id="q54">
+<h3>問4　原子のモデルと化学式<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">炭酸水素ナトリウムの分解でできる 3 つの物質が、記号で C（△△■）、D（◎■■）、E（○○◎■■■）と表される。酸化銀を熱して出る気体のモデルと、酸化銀の中の銀原子と酸素原子の数の比を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>できる 3 つは水・二酸化炭素・炭酸ナトリウムです。形から当てはめます。</li></ol><table><tr><th>モデル</th><th>物質</th><th>分かること</th></tr><tr><td>C △△■</td><td>水 H₂O</td><td>△＝水素、■＝酸素</td></tr><tr><td>D ◎■■</td><td>二酸化炭素 CO₂</td><td>◎＝炭素</td></tr><tr><td>E ○○◎■■■</td><td>炭酸ナトリウム Na₂CO₃</td><td>○＝ナトリウム</td></tr></table><p>酸化銀から出る気体は<b>酸素 O₂</b> なので ■■ です。酸化銀は <b>Ag₂O</b> なので、Q（銀）：R（酸素）＝ 2：1 です。</p>
+<p class="ans">答え　① エ（■■）　② イ（2：1）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>Ag₂O：銀 2 個と酸素 1 個</div><div>H₂O・CO₂・Na₂CO₃・NaHCO₃ の化学式は書けるようにする</div></div></div>
+<p class="care"><b>間違えやすい点</b>　化学反応式の係数（4Ag と O₂）の比ではなく、<b>酸化銀の化学式の中</b>の比を聞いています。この問は、答える番号が<b>全部合って 4 点</b>です（正答表の注記）。</p>
+</details></section>
+<h2 id="d6">大問6　電流と磁界（16点）</h2>
+<section class="q" id="q61">
+<h3>問1　電力量とその比<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">抵抗器 X（20 Ω）には 2.0 V で 100 mA、Y（10 Ω）には 2.0 V で 200 mA が流れた。3 分間の X の電力量 C と、Y の電力量 D との比を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>mA は A に、分は秒に直します。</li></ol><div class="m"><div>100 mA ＝ 0.1 A、3 分 ＝ 180 秒</div><div>C ＝ 2.0 × 0.1 × 180 ＝ 36（J）</div><div>D ＝ 2.0 × 0.2 × 180 ＝ 72（J）</div><div>C：D ＝ 36：72 ＝ 1：2</div></div><p>アの 0.2 は電力（W）の値、エの 36000 は mA のまま計算した値です。</p>
+<p class="ans">答え　① イ（36 J）　② ウ（C：D ＝ 1：2）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>電力（W）＝ 電圧（V）× 電流（A）</div><div>電力量（J）＝ 電力（W）× 時間（秒）</div></div><p>電圧と時間が同じなら、電力量の比は電流の比と同じ。</p></div>
+<p class="care"><b>間違えやすい点</b>　mA を A に、分を秒に直し忘れないようにします。この問は、答える番号が<b>全部合って 4 点</b>です（正答表の注記）。</p>
+</details></section>
+<section class="q" id="q62">
+<h3>問2　コイルのまわりの磁界の向き<span class="tag">4点</span><span class="tag lvC">余裕があれば</span></h3>
+<p class="cond">たてに置いた長方形のコイルに電流を流すと、下の辺の真下の方位磁針の N 極は、コイルの面の手前側（問題の図4で右下の向き）に動いた。4 辺のまわりの磁界を矢印で表した図を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>方位磁針の N 極が指す向きが磁界の向きです。<b>下の辺の下側では、手前向き</b>です。</li><li>磁界は導線を中心に輪になります。下側が手前向きなら、下の辺の上側（コイルの内側）は<b>奥向き</b>です。</li><li>1 つのコイルでは、どの辺のそばでも内側をつらぬく磁界の向きは<b>そろいます</b>。内側が奥向き、外側が手前向きです。</li><li>アとウは下の辺の矢印が方位磁針と逆。エは下の辺は合いますが、上の辺の矢印が内側で手前向きになり、そろいません。残るのはイです。</li></ol><figure><svg viewBox="0 0 340 228" role="img" aria-label="コイルを a の側の真横から見た断面。●は手前へ、×は奥へ向かう電流" style="max-width:340px"><circle class="s" cx="170" cy="55" r="36"/><circle class="s" cx="170" cy="55" r="10"/><text class="" x="170" y="60" text-anchor="middle">×</text><line class="hlline" x1="162" y1="19" x2="178" y2="19"/><polygon class="hlfill" points="178,19 171.0,22.8 171.0,15.2"/><line class="hlline" x1="178" y1="91" x2="162" y2="91"/><polygon class="hlfill" points="162,91 169.0,87.2 169.0,94.8"/><text class="sm" x="218" y="60" text-anchor="start">上の辺</text><circle class="s" cx="170" cy="165" r="36"/><circle class="s" cx="170" cy="165" r="10"/><text class="" x="170" y="170" text-anchor="middle">●</text><line class="hlline" x1="178" y1="129" x2="162" y2="129"/><polygon class="hlfill" points="162,129 169.0,125.2 169.0,132.8"/><line class="hlline" x1="162" y1="201" x2="178" y2="201"/><polygon class="hlfill" points="178,201 171.0,204.8 171.0,197.2"/><text class="sm" x="218" y="170" text-anchor="start">下の辺</text><line class="s" x1="205" y1="118" x2="135" y2="118"/><polygon class="d" points="135,118 142.0,114.2 142.0,121.8"/><text class="sm" x="170" y="108" text-anchor="middle">コイルの内側は奥向き</text><text class="sm" x="40" y="114" text-anchor="middle">← 奥</text><text class="sm" x="300" y="114" text-anchor="middle">手前 →</text><text class="hl sm" x="170" y="222" text-anchor="middle">下の辺の真下（方位磁針）は手前向き</text></svg><figcaption>コイルを a の側の真横から見た断面。●は手前へ、×は奥へ向かう電流</figcaption></figure>
+<p class="ans">答え　イ</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>右ねじの法則：右手の親指を電流の向きにすると、残りの指の向きが磁界の向き。</li><li>コイルの内側の磁界は、どの辺のつくるものも同じ向きに重なる。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　4 つの図をいきなり全部比べず、方位磁針がある下の辺から確かめます。</p>
+</details></section>
+<section class="q" id="q63">
+<h3>問3　モーターと整流子<span class="tag">4点</span><span class="tag lvC">余裕があれば</span></h3>
+<p class="cond">モーターの図で、はじめコイルの ef の部分は下側にあり、電流は e→f、力は矢印 J の向き。半回転して ef が上側に来たとき（磁界の向きは同じ）の、電流の向き、力の向き（P か Q か。Q は J と同じ向き）、整流子のはたらきを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>整流子とブラシは、半回転ごとにコイルを流れる電流の向きを<b>入れかえます</b>。ef では <b>f→e</b> になります。</li><li>磁界の向きは同じで、上側に来た ef を流れる電流は、空間で見るとはじめと<b>逆向き</b>です。力も J と逆の <b>P</b> です。</li><li>このように電流の向きを<b>変えて</b>、同じ向きに回り続けます。「変えず」のウ・エは違い、Q とするイは力の向きが違います。</li></ol><figure><svg viewBox="0 0 350 218" role="img" aria-label="真横から見た図（右が手前）。空間での電流の向きが逆になるので、力の向きも逆" style="max-width:350px"><rect class="f2s" x="55" y="10" width="60" height="18" rx="0"/><text class="sm" x="85" y="24" text-anchor="middle">N</text><rect class="f1s" x="55" y="160" width="60" height="18" rx="0"/><text class="sm" x="85" y="174" text-anchor="middle">S</text><line class="s" x1="30" y1="40" x2="30" y2="150"/><polygon class="d" points="30,150 26.2,143.0 33.8,143.0"/><text class="sm" x="25" y="98" text-anchor="end">磁界</text><circle class="s" cx="85" cy="130" r="9"/><text class="sm" x="85" y="134" text-anchor="middle">ef</text><line class="hlline" x1="95" y1="130" x2="137" y2="130"/><polygon class="hlfill" points="137,130 130.0,133.8 130.0,126.2"/><text class="hl sm" x="107" y="114" text-anchor="middle">力 J（手前）</text><text class="sm" x="85" y="196" text-anchor="middle">図5（ef が下）</text><text class="sm" x="85" y="212" text-anchor="middle">電流 e→f</text><rect class="f2s" x="225" y="10" width="60" height="18" rx="0"/><text class="sm" x="255" y="24" text-anchor="middle">N</text><rect class="f1s" x="225" y="160" width="60" height="18" rx="0"/><text class="sm" x="255" y="174" text-anchor="middle">S</text><line class="s" x1="200" y1="40" x2="200" y2="150"/><polygon class="d" points="200,150 196.2,143.0 203.8,143.0"/><text class="sm" x="195" y="98" text-anchor="end">磁界</text><circle class="s" cx="255" cy="55" r="9"/><text class="sm" x="255" y="59" text-anchor="middle">ef</text><line class="hlline" x1="245" y1="55" x2="203" y2="55"/><polygon class="hlfill" points="203,55 210.0,51.2 210.0,58.8"/><text class="hl sm" x="233" y="81" text-anchor="middle">力 P（奥）</text><text class="sm" x="255" y="196" text-anchor="middle">図6（ef が上）</text><text class="sm" x="255" y="212" text-anchor="middle">電流 f→e</text></svg><figcaption>真横から見た図（右が手前）。空間での電流の向きが逆になるので、力の向きも逆</figcaption></figure>
+<p class="ans">答え　ア（① f→e　② 矢印P　③ 変えて）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>磁界の中の電流は力を受ける。電流か磁界の一方を逆にすると力は逆、両方逆にすると力は同じ。</li><li>力を大きくする方法：電流を大きくする、磁界を強くする。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　上にある辺と下にある辺は、逆向きの力を受けるので回ります。半回転後も「上は奥へ、下は手前へ」が続きます。</p>
+</details></section>
+<section class="q" id="q64">
+<h3>問4　抵抗器を並列につなぐと力は（記述）<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">はじめの回路の抵抗器 X に、抵抗器 Y を並列につなぎ、電圧計を同じ 2.0 V にする。モーターのコイルが磁界から受ける力がどう変わるかを、コイルの電流の大きさに注目して書く。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>並列にすると、電流の通り道が 2 本になります。モーターには 2 本分の合計が流れます。</li></ol><div class="m"><div>100 ＋ 200 ＝ 300（mA）＞ 100（mA）</div></div><p>実験2では、抵抗を小さくして電流を大きくすると、コイルは大きく動きました。だから力も大きくなります。書く要素は ① 電流が大きくなる、② 力が大きくなる、の 2 つです（都の採点のポイントも同じ）。</p><figure><svg viewBox="0 0 340 180" role="img" aria-label="どちらの抵抗器にも 2.0 V。モーターには 2 本の道の電流の和が流れる" style="max-width:340px"><path class="s" d="M30 100 H90 M250 100 H310 M90 100 V60 H135 M205 60 H250 V100 M90 100 V140 H135 M205 140 H250 V100"/><rect class="s" x="135" y="50" width="70" height="20" rx="0"/><rect class="s" x="135" y="130" width="70" height="20" rx="0"/><text class="sm" x="170" y="42" text-anchor="middle">X 20 Ω：100 mA</text><text class="sm" x="170" y="170" text-anchor="middle">Y 10 Ω：200 mA</text><line class="hlline" x1="30" y1="100" x2="70" y2="100"/><polygon class="hlfill" points="70,100 63.0,103.8 63.0,96.2"/><text class="hl sm" x="55" y="90" text-anchor="middle">300 mA</text><text class="sm" x="32" y="122" text-anchor="start">モーターから</text><circle class="d" cx="90" cy="100" r="3"/><circle class="d" cx="250" cy="100" r="3"/></svg><figcaption>どちらの抵抗器にも 2.0 V。モーターには 2 本の道の電流の和が流れる</figcaption></figure>
+<p class="ans">答え　（例）コイルに流れる<b>電流が大きくなる</b>ので、コイルが磁界から受ける<b>力は大きくなる</b>。</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>並列回路の全体の電流 ＝ 各道の電流の和。全体の抵抗は、1 本のときより小さくなる。</li><li>電流が大きいほど、磁界から受ける力は大きい。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「回転が速くなる」だけでは、問われた「力」と「電流」が抜けます。</p>
+</details></section>
+<p><a href="r7.html">← 教科書一覧</a></p>
+</div></body></html>

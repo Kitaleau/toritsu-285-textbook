@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>令和7年度 都立高校入試 数学 解説</title>
+<style>
+:root{--bg:#f6f3ec;--surface:#fff;--ink:#26323f;--soft:#5b6472;--line:#e2ddd0;--navy:#1f3a5f;--accent:#c0553b;--f1:rgba(70,140,210,.22);--f2:rgba(225,140,60,.3)}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1f27;--surface:#242a34;--ink:#eceef2;--soft:#a7afbd;--line:#3a4150;--navy:#9dbde6;--accent:#e18a6f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;line-height:1.85;padding-bottom:60px;overflow-wrap:anywhere}
+.wrap{max-width:660px;margin:0 auto;padding:16px}
+a{color:var(--navy)}
+h1{font-size:22px;line-height:1.45;margin:8px 0} h2{font-size:19px;color:var(--navy);border-bottom:2px solid var(--line);margin:32px 0 12px;padding-bottom:4px}
+h3{font-size:16.5px;margin:0 0 6px}
+.box,.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+ol,ul{padding-left:1.4em}
+.tag{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:10px;padding:0 8px;margin-left:8px;color:var(--soft);vertical-align:middle;white-space:nowrap}
+.lvA{color:var(--accent);border-color:var(--accent);font-weight:700}
+.cond{margin:4px 0;font-size:14.5px}
+summary{cursor:pointer;color:var(--accent);font-weight:700;padding:8px 0}
+.m{background:var(--bg);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:15px;overflow-x:auto;white-space:nowrap}
+.ans{font-weight:700;border:2px solid var(--accent);border-radius:10px;padding:8px 12px}
+.memo{font-size:14.5px;border-left:4px solid var(--navy);padding-left:10px}
+.care{font-size:14px;color:var(--soft)}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.35}
+.fr>span:first-child{border-bottom:1px solid currentColor;padding:0 4px}
+table{width:100%;border-collapse:collapse;font-size:14px} td,th{border:1px solid var(--line);padding:4px 8px;text-align:left}
+figure{margin:10px 0;text-align:center} figcaption{font-size:12.5px;color:var(--soft)}
+svg{width:100%;max-width:380px;height:auto;overflow:visible}
+.s{stroke:var(--ink);stroke-width:1.6;fill:none} .aux{stroke:var(--soft);stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+.curve{stroke:var(--navy);stroke-width:1.8;fill:none} .hlline{stroke:var(--accent);stroke-width:3;fill:none}
+.d{fill:var(--ink)} text{fill:var(--ink);font-size:14px} text.hl{fill:var(--accent);font-weight:700}
+.f1{fill:var(--f1)} .f2{fill:var(--f2)}
+</style></head><body><div class="wrap">
+<p><a href="r7.html">← 教科書一覧</a></p>
+<h1>令和7年度 都立高校入試<br>数学 全問解説</h1>
+<div class="box">
+<p>第一次募集・分割前期募集の数学を、全問「考え方 → 答え → 覚えること → 間違えやすい点」で解説します。問題文と図は東京都の著作物のため、ここには解くのに必要な条件だけをまとめ、図は描き直しています。<b>問題は<a href="https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/ability_test/problem_and_answer/">東京都教育委員会の公式ページ</a>で見てください。</b></p>
+<p>答えは都の正答表と照らし合わせています。解説と証明の解答例は家庭学習用に独自に書いたもので、都の公式の解説ではありません。</p>
+<table><tr><th>大問</th><th>内容</th><th>配点</th></tr>
+<tr><td><a href="#d1">1</a></td><td>小問集合（計算・方程式・関数・確率・作図）</td><td>46</td></tr>
+<tr><td><a href="#d2">2</a></td><td>円周上の番号と文字式の証明</td><td>12</td></tr>
+<tr><td><a href="#d3">3</a></td><td>一次関数とグラフ・面積</td><td>15</td></tr>
+<tr><td><a href="#d4">4</a></td><td>半円と三角形（角・合同・面積比）</td><td>17</td></tr>
+<tr><td><a href="#d5">5</a></td><td>直方体（体積・面積）</td><td>10</td></tr></table>
+</div>
+<div class="box"><b>点の取り方の目安</b>
+<p>取りやすい順は「最優先」→「次に取りたい」→「余裕があれば」です。</p>
+<table><tr><th>印</th><th>問題</th><th>点数の合計</th></tr>
+<tr><td>最優先</td><td>大問1の全部、大問2の全部、大問3の問1・2、大問4の問1、大問5の問1</td><td><b>78点</b></td></tr>
+<tr><td>次に取りたい</td><td>大問3の問3、大問4の問2①（証明）、大問5の問2</td><td>17点</td></tr>
+<tr><td>余裕があれば</td><td>大問4の問2②</td><td>5点</td></tr></table>
+<p class="care">印はこの解説の作り手の目安で、東京都が示したものではありません。</p></div>
+<h2 id="d1">大問1　小問集合（46点）</h2>
+<section class="q" id="q11">
+<h3>問1　正負の数の計算<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">3 − 6² ÷ 4 を計算する。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>累乗を先に計算します。6² ＝ 36。</li><li>次にわり算。</li><li>最後にひき算。</li></ol><div class="m"><div>3 − 36 ÷ 4</div><div>＝ 3 − 9</div><div>＝ −6</div></div>
+<p class="ans">答え　−6</p>
+<p class="memo"><b>覚えること</b>　計算の順番は「累乗・かっこ → かけ算・わり算 → たし算・ひき算」。</p>
+<p class="care"><b>間違えやすい点</b>　左から順に 3 − 36 を先に計算してはいけません。</p>
+</details></section>
+<section class="q" id="q12">
+<h3>問2　分数の式の計算<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond"><span class="fr"><span>9a−b</span><span>5</span></span> − a ＋ 2b を計算する。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>後ろの −a ＋ 2b も、分母 5 の分数にそろえます（通分）。</li><li>分子をまとめ、同じ文字どうしを計算します。</li></ol><div class="m"><div><span class="fr"><span>9a−b</span><span>5</span></span> ＋ <span class="fr"><span>5(−a＋2b)</span><span>5</span></span></div><div>＝ <span class="fr"><span>9a−b−5a＋10b</span><span>5</span></span></div><div>＝ <span class="fr"><span>4a＋9b</span><span>5</span></span></div></div>
+<p class="ans">答え　<span class="fr"><span>4a＋9b</span><span>5</span></span></p>
+<p class="memo"><b>覚えること</b>　分数でない項は「分母と同じ数をかけて」分子に入れます。</p>
+<p class="care"><b>間違えやすい点</b>　方程式ではないので、全体を 5 倍して分母を消してはいけません。2b にも 5 をかけて 10b にします。</p>
+</details></section>
+<section class="q" id="q13">
+<h3>問3　平方根の計算<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">(3√7 ＋ 8)(3√7 − 8) を計算する。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>(x＋y)(x−y) の形なので、乗法公式が使えます。</li><li>(3√7)² ＝ 9×7 ＝ 63 です。</li></ol><div class="m"><div>(3√7)² − 8²</div><div>＝ 63 − 64</div><div>＝ −1</div></div>
+<p class="ans">答え　−1</p>
+<p class="memo"><b>覚えること</b>　(x＋y)(x−y) ＝ x² − y²。</p>
+<p class="care"><b>間違えやすい点</b>　(3√7)² は 3×7＝21 ではありません。3 も 2 乗して 9×7 です。</p>
+</details></section>
+<section class="q" id="q14">
+<h3>問4　一次方程式<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond"><span class="fr"><span>9x−6</span><span>2</span></span> ＝ 4x ＋ 1 を解く。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>両辺に 2 をかけて分母を消します。</li><li>x の項を左へ、数を右へ移項します。</li></ol><div class="m"><div>9x − 6 ＝ 8x ＋ 2</div><div>9x − 8x ＝ 2 ＋ 6</div><div>x ＝ 8</div></div>
+<p class="ans">答え　x ＝ 8</p>
+<p class="memo"><b>覚えること</b>　方程式では、両辺に同じ数をかけて分母を消せます（問2の「式の計算」との違いです）。</p>
+<p class="care"><b>間違えやすい点</b>　右辺は 4x にも 1 にも 2 をかけます。確かめ：x＝8 なら左辺 66÷2＝33、右辺 33。</p>
+</details></section>
+<section class="q" id="q15">
+<h3>問5　連立方程式<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">8x − 5y ＝ −3、y ＝ 2x − 1 を解く。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>2 つ目の式が「y ＝ …」の形なので、1 つ目の式の y に代入します。</li><li>出た x を y ＝ 2x − 1 に入れます。</li></ol><div class="m"><div>8x − 5(2x − 1) ＝ −3</div><div>8x − 10x ＋ 5 ＝ −3</div><div>−2x ＝ −8　→　x ＝ 4</div><div>y ＝ 2×4 − 1 ＝ 7</div></div>
+<p class="ans">答え　x ＝ 4、y ＝ 7</p>
+<p class="memo"><b>覚えること</b>　「y ＝」の式があるときは代入法が速い。代入するときは必ずかっこをつけます。</p>
+<p class="care"><b>間違えやすい点</b>　−5×(−1) は ＋5 です。</p>
+</details></section>
+<section class="q" id="q16">
+<h3>問6　二次方程式<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">x² − 9x ＋ 7 ＝ 0 を解く。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>かけて 7、たして −9 になる整数の組はないので、解の公式を使います。</li><li>x² の係数 1、x の係数 −9、定数項 7 を公式に入れます。</li></ol><div class="m"><div>x ＝ <span class="fr"><span>−(−9)±√((−9)²−4×1×7)</span><span>2×1</span></span></div><div>＝ <span class="fr"><span>9±√(81−28)</span><span>2</span></span></div><div>＝ <span class="fr"><span>9±√53</span><span>2</span></span></div></div>
+<p class="ans">答え　x ＝ <span class="fr"><span>9±√53</span><span>2</span></span></p>
+<p class="memo"><b>覚えること</b>　解の公式　ax²＋bx＋c＝0 のとき x ＝ <span class="fr"><span>−b±√(b²−4ac)</span><span>2a</span></span></p>
+<p class="care"><b>間違えやすい点</b>　−b は −(−9)＝＋9 です。分母の 2a は、分子全体の下にあります。</p>
+</details></section>
+<section class="q" id="q17">
+<h3>問7　関数 y＝−x² の y の変域<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">関数 y ＝ −x² で、x の変域が −2 ≦ x ≦ 3 のとき、① ≦ y ≦ ② に入る数を選ぶ。（ア −9　イ −6　ウ −4　エ −2　オ 0　カ 4　キ 6　ク 9）</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>グラフは下に開く放物線で、頂点が原点です。</li><li>x の変域に 0 が入っているので、y の一番大きい値は 0。</li><li>一番小さい値は、0 から遠い方の端 x＝3 のときです。</li></ol><div class="m"><div>x ＝ 3 のとき y ＝ −9</div><div>−9 ≦ y ≦ 0</div></div><p><b>ほかの選択肢が違う理由</b></p><ul><li>ウ（−4）は x＝−2 のときの値です。これを最大や最小にすると、原点を通ることを見落とします。</li><li>ク（9）やカ（4）は符号の間違いです。y＝−x² は正の値になりません。</li><li>イ・エ・キは、x に端の値を入れて 2 乗しても出てこない数です。</li></ul><p class="care">正答表には、この問いに「全て「正答」で、点を与える」という注記があります。① と ② の両方が正しいときに点になる、という意味です。</p><figure><svg viewBox="0 0 320 235" role="img" aria-label="太い部分が −2 ≦ x ≦ 3。一番高いのは原点"><line class="s" x1="40.0" y1="40.0" x2="292.0" y2="40.0"/><line class="s" x1="160.0" y1="14.8" x2="160.0" y2="225.4"/><polyline class="curve" points="65.5,218.6 67.0,213.0 68.5,207.4 70.0,202.0 71.5,196.6 73.0,191.4 74.5,186.2 76.0,181.1 77.5,176.1 79.0,171.2 80.5,166.4 82.0,161.7 83.5,157.0 85.0,152.5 86.5,148.0 88.0,143.7 89.5,139.4 91.0,135.2 92.5,131.1 94.0,127.1 95.5,123.2 97.0,119.4 98.5,115.6 100.0,112.0 101.5,108.4 103.0,105.0 104.5,101.6 106.0,98.3 107.5,95.1 109.0,92.0 110.5,89.0 112.0,86.1 113.5,83.2 115.0,80.5 116.5,77.8 118.0,75.3 119.5,72.8 121.0,70.4 122.5,68.1 124.0,65.9 125.5,63.8 127.0,61.8 128.5,59.8 130.0,58.0 131.5,56.2 133.0,54.6 134.5,53.0 136.0,51.5 137.5,50.1 139.0,48.8 140.5,47.6 142.0,46.5 143.5,45.4 145.0,44.5 146.5,43.6 148.0,42.9 149.5,42.2 151.0,41.6 152.5,41.1 154.0,40.7 155.5,40.4 157.0,40.2 158.5,40.0 160.0,40.0 161.5,40.0 163.0,40.2 164.5,40.4 166.0,40.7 167.5,41.1 169.0,41.6 170.5,42.2 172.0,42.9 173.5,43.6 175.0,44.5 176.5,45.4 178.0,46.5 179.5,47.6 181.0,48.8 182.5,50.1 184.0,51.5 185.5,53.0 187.0,54.6 188.5,56.2 190.0,58.0 191.5,59.8 193.0,61.8 194.5,63.8 196.0,65.9 197.5,68.1 199.0,70.4 200.5,72.8 202.0,75.3 203.5,77.8 205.0,80.5 206.5,83.2 208.0,86.1 209.5,89.0 211.0,92.0 212.5,95.1 214.0,98.3 215.5,101.6 217.0,105.0 218.5,108.4 220.0,112.0 221.5,115.6 223.0,119.4 224.5,123.2 226.0,127.1 227.5,131.1 229.0,135.2 230.5,139.4 232.0,143.7 233.5,148.0 235.0,152.5 236.5,157.0 238.0,161.7 239.5,166.4 241.0,171.2 242.5,176.1 244.0,181.1 245.5,186.2 247.0,191.4 248.5,196.6 250.0,202.0 251.5,207.4 253.0,213.0 254.5,218.6"/><polyline class="hlline" points="100.0,112.0 101.5,108.4 103.0,105.0 104.5,101.6 106.0,98.3 107.5,95.1 109.0,92.0 110.5,89.0 112.0,86.1 113.5,83.2 115.0,80.5 116.5,77.8 118.0,75.3 119.5,72.8 121.0,70.4 122.5,68.1 124.0,65.9 125.5,63.8 127.0,61.8 128.5,59.8 130.0,58.0 131.5,56.2 133.0,54.6 134.5,53.0 136.0,51.5 137.5,50.1 139.0,48.8 140.5,47.6 142.0,46.5 143.5,45.4 145.0,44.5 146.5,43.6 148.0,42.9 149.5,42.2 151.0,41.6 152.5,41.1 154.0,40.7 155.5,40.4 157.0,40.2 158.5,40.0 160.0,40.0 161.5,40.0 163.0,40.2 164.5,40.4 166.0,40.7 167.5,41.1 169.0,41.6 170.5,42.2 172.0,42.9 173.5,43.6 175.0,44.5 176.5,45.4 178.0,46.5 179.5,47.6 181.0,48.8 182.5,50.1 184.0,51.5 185.5,53.0 187.0,54.6 188.5,56.2 190.0,58.0 191.5,59.8 193.0,61.8 194.5,63.8 196.0,65.9 197.5,68.1 199.0,70.4 200.5,72.8 202.0,75.3 203.5,77.8 205.0,80.5 206.5,83.2 208.0,86.1 209.5,89.0 211.0,92.0 212.5,95.1 214.0,98.3 215.5,101.6 217.0,105.0 218.5,108.4 220.0,112.0 221.5,115.6 223.0,119.4 224.5,123.2 226.0,127.1 227.5,131.1 229.0,135.2 230.5,139.4 232.0,143.7 233.5,148.0 235.0,152.5 236.5,157.0 238.0,161.7 239.5,166.4 241.0,171.2 242.5,176.1 244.0,181.1 245.5,186.2 247.0,191.4 248.5,196.6 250.0,202.0"/><line class="aux" x1="100.0" y1="112.0" x2="160.0" y2="112.0"/><line class="aux" x1="250.0" y1="202.0" x2="160.0" y2="202.0"/><circle class="d" cx="100.0" cy="112.0" r="3"/><text x="32.0" y="114.0">(−2, −4)</text><circle class="d" cx="250.0" cy="202.0" r="3"/><text x="258.0" y="206.0">(3, −9)</text><text x="286.0" y="56">x</text><text x="168" y="20.8">y</text><text x="165" y="35">O</text></svg><figcaption>太い部分が −2 ≦ x ≦ 3。一番高いのは原点</figcaption></figure>
+<p class="ans">答え　① ア（−9）　② オ（0）</p>
+<p class="memo"><b>覚えること</b>　x の変域が 0 をまたぐときは、y の最大か最小のどちらかが 0 になります。</p>
+<p class="care"><b>間違えやすい点</b>　両端の値をそのまま並べて −4 と −9 を答えにしないこと。</p>
+</details></section>
+<section class="q" id="q18">
+<h3>問8　確率（カードを3枚取り出す）<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">1 から 5 の数を 1 つずつ書いた 5 枚のカードから、同時に 3 枚を取り出す。3 つの数の和が 10 以上になる確率を求める。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>同時に取り出すので、順番は区別しません。組を小さい順に書き出すと 10 通りです。</li><li>和が 10 以上の組は 4 通りです。</li></ol><table><tr><th>3 枚の組</th><th>和</th><th>3 枚の組</th><th>和</th></tr><tr><td>1・2・3</td><td>6</td><td>1・4・5</td><td><b>10 ○</b></td></tr><tr><td>1・2・4</td><td>7</td><td>2・3・4</td><td>9</td></tr><tr><td>1・2・5</td><td>8</td><td>2・3・5</td><td><b>10 ○</b></td></tr><tr><td>1・3・4</td><td>8</td><td>2・4・5</td><td><b>11 ○</b></td></tr><tr><td>1・3・5</td><td>9</td><td>3・4・5</td><td><b>12 ○</b></td></tr></table><div class="m"><div>確率 ＝ <span class="fr"><span>4</span><span>10</span></span> ＝ <span class="fr"><span>2</span><span>5</span></span></div></div><p>別の考え方：5 枚から 3 枚を選ぶのは、「残す 2 枚」を選ぶのと同じです。5 つの和は 15 なので、残す 2 枚の和が 5 以下なら条件に合います（1・2、1・3、1・4、2・3 の 4 通り）。</p>
+<p class="ans">答え　<span class="fr"><span>2</span><span>5</span></span>（あ＝2、い＝5）</p>
+<p class="memo"><b>覚えること</b>　確率 ＝ あてはまる場合の数 ÷ すべての場合の数。書き出しは小さい順にすると、もれや重なりが防げます。</p>
+<p class="care"><b>間違えやすい点</b>　1・4・5 と 5・4・1 は同じ組です。「10 以上」は 10 をふくみます。答えは約分します。</p>
+</details></section>
+<section class="q" id="q19">
+<h3>問9　作図（B、C から等しい距離の点）<span class="tag">6点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">平行四辺形 ABCD の辺 AD 上にあって、頂点 B と C からの距離が等しい点 P を作図する。作図に使った線は消さない。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<p>2 点 B、C から等しい距離にある点は、線分 BC の<b>垂直二等分線</b>の上にあります。</p><ol><li>B を中心に、BC の長さの半分より大きい半径の弧を、BC の上側と下側にかきます。</li><li>コンパスの開きを変えずに、C を中心に同じように弧をかき、交わる点を 2 つ作ります。</li><li>2 つの交点を通る直線を引きます。</li><li>この直線と辺 AD が交わる点に P と書きます。</li></ol><figure><svg viewBox="0 0 350 290" role="img" aria-label="辺 BC の垂直二等分線（太線）と辺 AD の交点が P"><polygon class="s" points="100.0,75.0 55.0,185.0 255.0,185.0 300.0,75.0"/><path class="aux" d="M171.1 126.6 A130 130 0 0 0 133.8 81.6"/><path class="aux" d="M133.8 288.4 A130 130 0 0 0 171.1 243.4"/><path class="aux" d="M176.2 81.6 A130 130 0 0 0 138.9 126.6"/><path class="aux" d="M138.9 243.4 A130 130 0 0 0 176.2 288.4"/><line class="hlline" x1="155.0" y1="40.0" x2="155.0" y2="280.0"/><circle class="d" cx="100.0" cy="75.0" r="3"/><text x="82.0" y="71.0">A</text><circle class="d" cx="55.0" cy="185.0" r="3"/><text x="37.0" y="193.0">B</text><circle class="d" cx="255.0" cy="185.0" r="3"/><text x="263.0" y="193.0">C</text><circle class="d" cx="300.0" cy="75.0" r="3"/><text x="308.0" y="71.0">D</text><circle class="d" cx="155.0" cy="75.0" r="3"/><text x="163.0" y="67.0">P</text></svg><figcaption>辺 BC の垂直二等分線（太線）と辺 AD の交点が P</figcaption></figure>
+<p class="ans">答え　下の手順でできた点 P（文字 P を必ず書く）</p>
+<p class="memo"><b>覚えること</b>　「2 点から等しい距離」は垂直二等分線、「2 辺から等しい距離」は角の二等分線。</p>
+<p class="care"><b>間違えやすい点</b>　弧の跡を消さないこと。AD の中点ではありません。平行四辺形はななめなので、P は AD のまん中からずれます。都の採点のポイントは、垂直二等分線が正確なことと、AD との交点 P が正確に示されていることです。</p>
+</details></section>
+<h2 id="d2">大問2　円周上の番号と文字式（12点）</h2>
+<section class="q" id="q21">
+<h3>問1　B は A の何倍か<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">円周を 12 等分する点に 1 から 12 の番号を時計回りに付ける。直径の両端になる 2 点の番号を、小さい方 a、大きい方 b とする。A を a と b の平均、B を b² − a² とするとき、B は A の何倍か。（ア 3　イ 4　ウ 6　エ 12）</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>直径の両端は、円周の半分（12 ÷ 2 ＝ 6 目盛り）はなれています。だから b ＝ a ＋ 6。</li><li>B は因数分解すると楽です。</li></ol><div class="m"><div>A ＝ <span class="fr"><span>a＋b</span><span>2</span></span></div><div>B ＝ (b＋a)(b−a) ＝ 6(a＋b)</div><div>6(a＋b) ＝ 12 × <span class="fr"><span>a＋b</span><span>2</span></span> ＝ 12A</div></div><p><b>ほかの選択肢が違う理由</b></p><ul><li>ウ（6）は b−a の値そのものです。A は a＋b を 2 でわった値なので、もう 2 倍が必要です。</li><li>ア（3）、イ（4）は、実際の数で確かめると合いません。たとえば a＝1、b＝7 なら A＝4、B＝48 で 12 倍です。</li></ul><figure><svg viewBox="0 0 340 300" role="img" aria-label="向かい合う点（例：1 と 7）の番号の差は 6"><circle class="s" cx="170" cy="150" r="110"/><line class="hlline" x1="225.0" y1="54.7" x2="115.0" y2="245.3"/><circle class="d" cx="225.0" cy="54.7" r="2.6"/><text class="" x="233.5" y="45.0" text-anchor="middle">1</text><circle class="d" cx="265.3" cy="95.0" r="2.6"/><text class="" x="280.0" y="91.5" text-anchor="middle">2</text><circle class="d" cx="280.0" cy="150.0" r="2.6"/><text class="" x="297.0" y="155.0" text-anchor="middle">3</text><circle class="d" cx="265.3" cy="205.0" r="2.6"/><text class="" x="280.0" y="218.5" text-anchor="middle">4</text><circle class="d" cx="225.0" cy="245.3" r="2.6"/><text class="" x="233.5" y="265.0" text-anchor="middle">5</text><circle class="d" cx="170.0" cy="260.0" r="2.6"/><text class="" x="170.0" y="282.0" text-anchor="middle">6</text><circle class="d" cx="115.0" cy="245.3" r="2.6"/><text class="" x="106.5" y="265.0" text-anchor="middle">7</text><circle class="d" cx="74.7" cy="205.0" r="2.6"/><text class="" x="60.0" y="218.5" text-anchor="middle">8</text><circle class="d" cx="60.0" cy="150.0" r="2.6"/><text class="" x="43.0" y="155.0" text-anchor="middle">9</text><circle class="d" cx="74.7" cy="95.0" r="2.6"/><text class="" x="60.0" y="91.5" text-anchor="middle">10</text><circle class="d" cx="115.0" cy="54.7" r="2.6"/><text class="" x="106.5" y="45.0" text-anchor="middle">11</text><circle class="d" cx="170.0" cy="40.0" r="2.6"/><text class="" x="170.0" y="28.0" text-anchor="middle">12</text><circle class="d" cx="170" cy="150" r="3"/><text x="176" y="167">O</text></svg><figcaption>向かい合う点（例：1 と 7）の番号の差は 6</figcaption></figure>
+<p class="ans">答え　エ（12 倍）</p>
+<p class="memo"><b>覚えること</b>　b² − a² ＝ (b＋a)(b−a)。向かい合う番号の差は「全体の個数の半分」。</p>
+<p class="care"><b>間違えやすい点</b>　時間がないときは、a＝1、b＝7 のように 1 組を選んで計算すれば答えが出ます。</p>
+</details></section>
+<section class="q" id="q22">
+<h3>問2　Q＝24P の証明<span class="tag">7点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">円周を 24 等分する点に 1 から 24 の番号を付ける。向かい合う 2 点の組を 2 組選び、1 組目を小さい順に a、b、2 組目を c、d とする。a、b、c、d の平均を P、bd − ac を Q とするとき、Q ＝ 24P を証明する。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<div class="proof"><p>向かい合う点の番号の差は 12 だから、b＝a＋12、d＝c＋12 と表せる。</p><div class="m"><div>P ＝ <span class="fr"><span>a＋(a＋12)＋c＋(c＋12)</span><span>4</span></span></div><div>　＝ <span class="fr"><span>a＋c＋12</span><span>2</span></span></div><div>24P ＝ 12a ＋ 12c ＋ 144　…(1)</div></div><p>また、</p><div class="m"><div>Q ＝ bd − ac ＝ (a＋12)(c＋12) − ac</div><div>　＝ 12a ＋ 12c ＋ 144　…(2)</div></div><p>(1)、(2) より、Q ＝ 24P</p></div><p>書く順番は「① b と d を a と c で表す → ② P を計算する → ③ Q を計算する → ④ 2 つが同じ式になると示す」です。確かめの例：a＝1、c＝2 なら b＝13、d＝14。P＝7.5、Q＝182−2＝180＝24×7.5。</p><figure><svg viewBox="0 0 340 300" role="img" aria-label="例：2 組の向かい合う点（差はどちらも 12）"><circle class="s" cx="170" cy="150" r="110"/><line class="hlline" x1="225.0" y1="54.7" x2="115.0" y2="245.3"/><line class="s" x1="265.3" y1="205.0" x2="74.7" y2="95.0"/><circle class="d" cx="198.5" cy="43.7" r="2.6"/><text class="" x="202.9" y="32.3" text-anchor="middle">1</text><circle class="d" cx="225.0" cy="54.7" r="2.6"/><text class="" x="233.5" y="45.0" text-anchor="middle">2</text><circle class="d" cx="247.8" cy="72.2" r="2.6"/><text class="" x="259.8" y="65.2" text-anchor="middle">3</text><circle class="d" cx="265.3" cy="95.0" r="2.6"/><text class="" x="280.0" y="91.5" text-anchor="middle">4</text><circle class="d" cx="276.3" cy="121.5" r="2.6"/><text class="" x="292.7" y="122.1" text-anchor="middle">5</text><circle class="d" cx="280.0" cy="150.0" r="2.6"/><text class="" x="297.0" y="155.0" text-anchor="middle">6</text><circle class="d" cx="276.3" cy="178.5" r="2.6"/><text class="" x="292.7" y="187.9" text-anchor="middle">7</text><circle class="d" cx="265.3" cy="205.0" r="2.6"/><text class="" x="280.0" y="218.5" text-anchor="middle">8</text><circle class="d" cx="247.8" cy="227.8" r="2.6"/><text class="" x="259.8" y="244.8" text-anchor="middle">9</text><circle class="d" cx="225.0" cy="245.3" r="2.6"/><text class="" x="233.5" y="265.0" text-anchor="middle">10</text><circle class="d" cx="198.5" cy="256.3" r="2.6"/><text class="" x="202.9" y="277.7" text-anchor="middle">11</text><circle class="d" cx="170.0" cy="260.0" r="2.6"/><text class="" x="170.0" y="282.0" text-anchor="middle">12</text><circle class="d" cx="141.5" cy="256.3" r="2.6"/><text class="" x="137.1" y="277.7" text-anchor="middle">13</text><circle class="d" cx="115.0" cy="245.3" r="2.6"/><text class="" x="106.5" y="265.0" text-anchor="middle">14</text><circle class="d" cx="92.2" cy="227.8" r="2.6"/><text class="" x="80.2" y="244.8" text-anchor="middle">15</text><circle class="d" cx="74.7" cy="205.0" r="2.6"/><text class="" x="60.0" y="218.5" text-anchor="middle">16</text><circle class="d" cx="63.7" cy="178.5" r="2.6"/><text class="" x="47.3" y="187.9" text-anchor="middle">17</text><circle class="d" cx="60.0" cy="150.0" r="2.6"/><text class="" x="43.0" y="155.0" text-anchor="middle">18</text><circle class="d" cx="63.7" cy="121.5" r="2.6"/><text class="" x="47.3" y="122.1" text-anchor="middle">19</text><circle class="d" cx="74.7" cy="95.0" r="2.6"/><text class="" x="60.0" y="91.5" text-anchor="middle">20</text><circle class="d" cx="92.2" cy="72.2" r="2.6"/><text class="" x="80.2" y="65.2" text-anchor="middle">21</text><circle class="d" cx="115.0" cy="54.7" r="2.6"/><text class="" x="106.5" y="45.0" text-anchor="middle">22</text><circle class="d" cx="141.5" cy="43.7" r="2.6"/><text class="" x="137.1" y="32.3" text-anchor="middle">23</text><circle class="d" cx="170.0" cy="40.0" r="2.6"/><text class="" x="170.0" y="28.0" text-anchor="middle">24</text><circle class="d" cx="170" cy="150" r="3"/><text x="176" y="167">O</text></svg><figcaption>例：2 組の向かい合う点（差はどちらも 12）</figcaption></figure>
+<p class="ans">答え　下の証明（自作の解答例）</p>
+<p class="memo"><b>覚えること</b>　両方の辺を別々に計算して、同じ式になることを示すのが証明の型です。文字は 4 つのままにせず、条件を使って 2 つに減らします。</p>
+<p class="care"><b>間違えやすい点</b>　数の例を 1 つ計算しただけでは証明になりません。最初から「Q＝24P」と置いて変形を始めないこと。都の採点のポイントは、番号の関係を文字の式で適切に表すことと、推論の過程を示すことです。部分点の基準は学校ごとに決まるので、途中まででも書きます。</p>
+</details></section>
+<h2 id="d3">大問3　一次関数とグラフ（15点）</h2>
+<div class="box"><p class="cond">大問3の共通の条件：原点を O、点 A を (0, −4) とする。直線 ℓ は y＝½x＋3 のグラフ、B は ℓ と x 軸の交点。P は ℓ 上の点で、直線 m は A と P を通る。</p></div>
+<section class="q" id="q31">
+<h3>問1　点 P の x 座標<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">P の y 座標が −1 のときの x 座標を選ぶ。（ア −8　イ −<span class="fr"><span>9</span><span>2</span></span>　ウ −2　エ <span class="fr"><span>5</span><span>2</span></span>）</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>P は ℓ の上にあるので、ℓ の式に y＝−1 を入れて解きます。</li></ol><div class="m"><div>−1 ＝ <span class="fr"><span>1</span><span>2</span></span>x ＋ 3</div><div><span class="fr"><span>1</span><span>2</span></span>x ＝ −4</div><div>x ＝ −8</div></div><p><b>ほかの選択肢が違う理由</b></p><ul><li>イ（−<span class="fr"><span>9</span><span>2</span></span>）：x＝−<span class="fr"><span>9</span><span>2</span></span> だと y＝<span class="fr"><span>3</span><span>4</span></span> になり合いません。</li><li>ウ（−2）：y＝2 になります。</li><li>エ（<span class="fr"><span>5</span><span>2</span></span>）：x に −1 を入れて y を求めた形の間違いです。</li></ul>
+<p class="ans">答え　ア（−8）</p>
+<p class="memo"><b>覚えること</b>　直線上の点は、直線の式に座標を代入できます。</p>
+<p class="care"><b>間違えやすい点</b>　x と y のどちらに −1 を入れるかを確かめます。</p>
+</details></section>
+<section class="q" id="q32">
+<h3>問2　直線 m の式<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">P が B に重なるときの直線 m の式を選ぶ。（ア y＝−<span class="fr"><span>3</span><span>2</span></span>x−4　イ y＝−<span class="fr"><span>3</span><span>2</span></span>x−6　ウ y＝−<span class="fr"><span>2</span><span>3</span></span>x−4　エ y＝−<span class="fr"><span>2</span><span>3</span></span>x−6）</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>B は y＝0 の点なので、0＝½x＋3 より B(−6, 0)。</li><li>m は A(0, −4) を通るので、切片は −4。</li><li>傾きは「y の増えた量 ÷ x の増えた量」です。</li></ol><div class="m"><div>傾き ＝ <span class="fr"><span>0−(−4)</span><span>−6−0</span></span> ＝ −<span class="fr"><span>2</span><span>3</span></span></div></div><p><b>ほかの選択肢が違う理由</b></p><ul><li>ア：傾きが逆数です（x の増えた量を y の増えた量でわってしまった形）。切片は合っています。</li><li>イ、エ：切片が −6 になっています。−6 は B の x 座標で、切片ではありません。</li></ul><figure><svg viewBox="0 0 360 310" role="img" aria-label="太線は、P が B に重なったときの直線 m"><line class="s" x1="26.0" y1="170.0" x2="334.0" y2="170.0"/><line class="s" x1="180.0" y1="296.0" x2="180.0" y2="16.0"/><line class="s" x1="26.0" y1="205.0" x2="334.0" y2="51.0"/><line class="hlline" x1="26.0" y1="123.3" x2="278.0" y2="291.3"/><circle class="d" cx="68.0" cy="184.0" r="3"/><text x="42.0" y="204.0">(−8, −1)</text><circle class="d" cx="96.0" cy="170.0" r="3"/><text x="72.0" y="152.0">B(−6, 0)</text><circle class="d" cx="180.0" cy="226.0" r="3"/><text x="188.0" y="228.0">A(0, −4)</text><text x="320" y="48.0">ℓ</text><text class="hl" x="264" y="274.0">m</text><text x="330" y="187">x</text><text x="187" y="26">y</text><text x="185" y="186">O</text></svg><figcaption>太線は、P が B に重なったときの直線 m</figcaption></figure>
+<p class="ans">答え　ウ（y ＝ −<span class="fr"><span>2</span><span>3</span></span>x − 4）</p>
+<p class="memo"><b>覚えること</b>　y 軸上の点がわかれば、それが切片。傾き ＝ y の増加量 ÷ x の増加量。</p>
+<p class="care"><b>間違えやすい点</b>　選択肢を見ると、切片 −4 はアとウだけです。まず切片でしぼれます。</p>
+</details></section>
+<section class="q" id="q33">
+<h3>問3　面積が 2 倍になる点 P<span class="tag">5点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">P の x 座標は正。Q は x 軸上の点で、x 座標が P と同じ。△APB の面積が △AQP の面積の 2 倍になるときの、P の x 座標を求める。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>P の x 座標を t とすると、P(t, ½t＋3)、Q(t, 0)。</li><li>△AQP は、y 軸に平行な辺 QP を底辺にします。高さは A から直線 PQ までの t。</li><li>△APB は y 軸で 2 つに分けます。ℓ と y 軸の交点を C(0, 3) とすると、AC＝7 が共通の底辺で、高さは左が 6、右が t。</li></ol><div class="m"><div>△AQP ＝ <span class="fr"><span>1</span><span>2</span></span> × (<span class="fr"><span>1</span><span>2</span></span>t＋3) × t ＝ <span class="fr"><span>t(t＋6)</span><span>4</span></span></div><div>△APB ＝ <span class="fr"><span>1</span><span>2</span></span> × 7 × (6＋t) ＝ <span class="fr"><span>7(t＋6)</span><span>2</span></span></div><div><span class="fr"><span>7(t＋6)</span><span>2</span></span> ＝ 2 × <span class="fr"><span>t(t＋6)</span><span>4</span></span></div><div>7(t＋6) ＝ t(t＋6)</div><div>t ＋ 6 は 0 でないので　t ＝ 7</div></div><figure><svg viewBox="0 0 360 310" role="img" aria-label="△APB を y 軸（太線 AC）で左右 2 つに分ける"><line class="s" x1="26.0" y1="170.0" x2="334.0" y2="170.0"/><line class="s" x1="180.0" y1="296.0" x2="180.0" y2="16.0"/><polygon class="f1" points="180.0,226.0 278.0,79.0 96.0,170.0"/><line class="s" x1="26.0" y1="205.0" x2="334.0" y2="51.0"/><line class="s" x1="180.0" y1="226.0" x2="96.0" y2="170.0"/><line class="s" x1="180.0" y1="226.0" x2="278.0" y2="79.0"/><line class="hlline" x1="180.0" y1="226.0" x2="180.0" y2="128.0"/><circle class="d" cx="180.0" cy="226.0" r="3"/><text x="188.0" y="238.0">A</text><circle class="d" cx="96.0" cy="170.0" r="3"/><text x="88.0" y="160.0">B</text><circle class="d" cx="278.0" cy="79.0" r="3"/><text x="274.0" y="69.0">P</text><circle class="d" cx="180.0" cy="128.0" r="3"/><text x="126.0" y="120.0">C(0, 3)</text><text x="330" y="187">x</text><text x="187" y="26">y</text><text x="185" y="186">O</text></svg><figcaption>△APB を y 軸（太線 AC）で左右 2 つに分ける</figcaption></figure><figure><svg viewBox="0 0 360 310" role="img" aria-label="水色が △APB。橙色が △AQP（△APB と一部が重なる）"><line class="s" x1="26.0" y1="170.0" x2="334.0" y2="170.0"/><line class="s" x1="180.0" y1="296.0" x2="180.0" y2="16.0"/><polygon class="f1" points="180.0,226.0 278.0,79.0 96.0,170.0"/><polygon class="f2" points="180.0,226.0 278.0,170.0 278.0,79.0"/><line class="s" x1="26.0" y1="205.0" x2="334.0" y2="51.0"/><line class="s" x1="180.0" y1="226.0" x2="96.0" y2="170.0"/><line class="s" x1="180.0" y1="226.0" x2="278.0" y2="79.0"/><line class="s" x1="180.0" y1="226.0" x2="278.0" y2="170.0"/><line class="s" x1="278.0" y1="79.0" x2="278.0" y2="170.0"/><circle class="d" cx="180.0" cy="226.0" r="3"/><text x="114.0" y="240.0">A(0, −4)</text><circle class="d" cx="96.0" cy="170.0" r="3"/><text x="48.0" y="160.0">B(−6, 0)</text><circle class="d" cx="278.0" cy="79.0" r="3"/><text x="274.0" y="69.0">P</text><circle class="d" cx="278.0" cy="170.0" r="3"/><text x="284.0" y="187.0">Q</text><text x="330" y="187">x</text><text x="187" y="26">y</text><text x="185" y="186">O</text></svg><figcaption>水色が △APB。橙色が △AQP（△APB と一部が重なる）</figcaption></figure>
+<p class="ans">答え　7</p>
+<p class="memo"><b>覚えること</b>　座標平面の三角形は、x 軸や y 軸に平行な線を底辺にします。斜めの三角形は y 軸で分けます。</p>
+<p class="care"><b>間違えやすい点</b>　「△APB ＝ 2×△AQP」の向きを逆にしないこと。確かめ：t＝7 なら △APB＝45.5、△AQP＝22.75。</p>
+</details></section>
+<h2 id="d4">大問4　半円と三角形（17点）</h2>
+<div class="box"><p class="cond">大問4の共通の条件：AB を直径とする半円の中心を O とする。P は線分 OA 上の点、Q は弧 AB 上の点、R は弧 BQ 上の点（どれも端の点とは重ならない）。A と Q、A と R、B と Q、P と R を結ぶ。</p></div>
+<section class="q" id="q41">
+<h3>問1　角を文字で表す<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">AQ＝BQ、∠QAR＝20°、∠ARP＝a° のとき、∠BPR を表す式を選ぶ。（ア a＋20　イ a＋25　ウ 155−a　エ 160−a、単位は度）</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>AB は直径なので ∠AQB＝90°。AQ＝BQ だから △AQB は直角二等辺三角形で、∠QAB＝45°。</li><li>∠PAR ＝ 45° − 20° ＝ 25°。</li><li>∠BPR は △APR の外角なので、となり合わない 2 つの内角の和です。</li></ol><div class="m"><div>∠BPR ＝ ∠PAR ＋ ∠ARP ＝ 25 ＋ a</div></div><p><b>ほかの選択肢が違う理由</b></p><ul><li>ア（a＋20）：20° は ∠QAR で、△APR の角ではありません。</li><li>ウ（155−a）：これは ∠APR（＝180−25−a）で、求める角のとなりの角です。</li><li>エ（160−a）：180−20−a と計算した形の間違いです。</li></ul><figure><svg viewBox="0 0 360 210" role="img" aria-label="x が求める ∠BPR。三角形 APR の外角になっている"><path class="s" d="M30.0 180.0 A150 150 0 0 1 330.0 180.0"/><line class="s" x1="30.0" y1="180.0" x2="330.0" y2="180.0"/><line class="s" x1="30.0" y1="180.0" x2="180.0" y2="30.0"/><line class="s" x1="30.0" y1="180.0" x2="276.4" y2="65.1"/><line class="s" x1="330.0" y1="180.0" x2="180.0" y2="30.0"/><line class="s" x1="140.0" y1="180.0" x2="276.4" y2="65.1"/><circle class="d" cx="30.0" cy="180.0" r="3"/><text x="12.0" y="186.0">A</text><circle class="d" cx="330.0" cy="180.0" r="3"/><text x="338.0" y="186.0">B</text><circle class="d" cx="180.0" cy="30.0" r="3"/><text x="175.0" y="21.0">Q</text><circle class="d" cx="276.4" cy="65.1" r="3"/><text x="284.4" y="61.1">R</text><circle class="d" cx="140.0" cy="180.0" r="3"/><text x="135.0" y="199.0">P</text><circle class="d" cx="180.0" cy="180.0" r="3"/><text x="175.0" y="199.0">O</text><text class="" x="106.0" y="133.0" text-anchor="middle">20°</text><text class="" x="212.4" y="111.1" text-anchor="middle">a°</text><text class="hl" x="162.0" y="174.0" text-anchor="middle">x</text></svg><figcaption>x が求める ∠BPR。三角形 APR の外角になっている</figcaption></figure>
+<p class="ans">答え　イ（a＋25）度</p>
+<p class="memo"><b>覚えること</b>　直径に対する円周角は 90°。三角形の外角は、となり合わない 2 つの内角の和。</p>
+<p class="care"><b>間違えやすい点</b>　式の答えは、a に数を入れて図と合うか確かめると間違いを防げます。</p>
+</details></section>
+<section class="q" id="q42">
+<h3>問2①　合同の証明<span class="tag">7点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">AP＝AQ で、弧 BR と弧 QR の長さが等しい（Q と R も結ぶ）。△APR ≡ △AQR を証明する。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<div class="proof"><p>△APR と △AQR において、<br>仮定より、AP＝AQ　…(1)<br>共通な辺だから、AR＝AR　…(2)<br>仮定より弧 BR＝弧 QR で、等しい弧に対する円周角は等しいから、<br>∠PAR＝∠QAR　…(3)<br>(1)、(2)、(3) より、2 組の辺とその間の角がそれぞれ等しいから、<br>△APR ≡ △AQR</p></div><figure><svg viewBox="0 0 360 210" role="img" aria-label="合同を示す 2 つの三角形（水色と橙色）"><path class="s" d="M30.0 180.0 A150 150 0 0 1 330.0 180.0"/><line class="s" x1="30.0" y1="180.0" x2="330.0" y2="180.0"/><polygon class="f1" points="30.0,180.0 130.0,180.0 230.0,38.6"/><polygon class="f2" points="30.0,180.0 63.3,85.7 230.0,38.6"/><line class="s" x1="30.0" y1="180.0" x2="63.3" y2="85.7"/><line class="s" x1="30.0" y1="180.0" x2="230.0" y2="38.6"/><line class="s" x1="330.0" y1="180.0" x2="63.3" y2="85.7"/><line class="s" x1="130.0" y1="180.0" x2="230.0" y2="38.6"/><line class="s" x1="63.3" y1="85.7" x2="230.0" y2="38.6"/><circle class="d" cx="30.0" cy="180.0" r="3"/><text x="12.0" y="186.0">A</text><circle class="d" cx="330.0" cy="180.0" r="3"/><text x="338.0" y="186.0">B</text><circle class="d" cx="63.3" cy="85.7" r="3"/><text x="47.3" y="80.7">Q</text><circle class="d" cx="230.0" cy="38.6" r="3"/><text x="234.0" y="30.6">R</text><circle class="d" cx="130.0" cy="180.0" r="3"/><text x="125.0" y="199.0">P</text><circle class="d" cx="180.0" cy="180.0" r="3"/><text x="175.0" y="199.0">O</text></svg><figcaption>合同を示す 2 つの三角形（水色と橙色）</figcaption></figure>
+<p class="ans">答え　下の証明（自作の解答例）</p>
+<p class="memo"><b>覚えること</b>　「弧が等しい」と書いてあったら「円周角が等しい」に言いかえます。合同条件は「3 組の辺」「2 組の辺とその間の角」「1 組の辺とその両端の角」の 3 つ。</p>
+<p class="care"><b>間違えやすい点</b>　「等しい弧に対する円周角」という理由を書きます。PR＝QR は結論の後でわかることなので、根拠に使えません。都の採点のポイントは、根拠をはっきり書き、仮定から結論まで筋道を示すことです。部分点の基準は学校ごとに決まります。</p>
+</details></section>
+<section class="q" id="q43">
+<h3>問2②　面積の比<span class="tag">5点</span><span class="tag lvC">余裕があれば</span></h3>
+<p class="cond">①の図で、AR と BQ の交点を S、O と R を結んで BQ との交点を T とする。AP＝2OP のとき、△RST の面積は四角形 AORQ の面積の何倍か。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>OP＝1 とします。AP＝2、半径 AO＝3、AQ＝AP＝2 です。</li><li>弧 BR＝弧 QR なので ∠BOR＝∠QOR。△OBQ は二等辺三角形だから、OR は BQ を垂直に 2 等分します。つまり T は BQ の中点です。</li><li>∠AQB＝90° なので AQ も BQ に垂直。よって AQ ∥ OR。</li><li>O は AB の中点、T は BQ の中点だから、中点連結定理で OT＝½AQ＝1。RT＝3−1＝2。</li><li>AQ ∥ RT で AQ＝RT＝2 なので △AQS ≡ △RTS。だから ST は QT の半分です。</li></ol><div class="m"><div>△RST ＝ <span class="fr"><span>1</span><span>2</span></span> × RT × ST</div><div>　＝ <span class="fr"><span>1</span><span>2</span></span> × 2 × ST ＝ ST</div><div>台形 AORQ ＝ <span class="fr"><span>1</span><span>2</span></span> × (AQ＋OR) × QT</div><div>　＝ <span class="fr"><span>1</span><span>2</span></span> × 5 × 2ST ＝ 5ST</div><div>△RST ÷ 台形 AORQ ＝ <span class="fr"><span>1</span><span>5</span></span></div></div><figure><svg viewBox="0 0 360 210" role="img" aria-label="水色の台形 AORQ と、橙色の △RST（台形の一部）"><path class="s" d="M30.0 180.0 A150 150 0 0 1 330.0 180.0"/><line class="s" x1="30.0" y1="180.0" x2="330.0" y2="180.0"/><polygon class="f1" points="30.0,180.0 180.0,180.0 230.0,38.6 63.3,85.7"/><polygon class="f2" points="230.0,38.6 130.0,109.3 196.7,132.9"/><line class="s" x1="30.0" y1="180.0" x2="63.3" y2="85.7"/><line class="s" x1="30.0" y1="180.0" x2="230.0" y2="38.6"/><line class="s" x1="330.0" y1="180.0" x2="63.3" y2="85.7"/><line class="s" x1="63.3" y1="85.7" x2="230.0" y2="38.6"/><line class="s" x1="180.0" y1="180.0" x2="230.0" y2="38.6"/><circle class="d" cx="30.0" cy="180.0" r="3"/><text x="12.0" y="186.0">A</text><circle class="d" cx="330.0" cy="180.0" r="3"/><text x="338.0" y="186.0">B</text><circle class="d" cx="63.3" cy="85.7" r="3"/><text x="47.3" y="80.7">Q</text><circle class="d" cx="230.0" cy="38.6" r="3"/><text x="234.0" y="30.6">R</text><circle class="d" cx="180.0" cy="180.0" r="3"/><text x="175.0" y="199.0">O</text><circle class="d" cx="130.0" cy="109.3" r="3"/><text x="124.0" y="129.3">S</text><circle class="d" cx="196.7" cy="132.9" r="3"/><text x="199.7" y="151.9">T</text></svg><figcaption>水色の台形 AORQ と、橙色の △RST（台形の一部）</figcaption></figure>
+<p class="ans">答え　<span class="fr"><span>1</span><span>5</span></span> 倍（う＝1、え＝5）</p>
+<p class="memo"><b>覚えること</b>　弧が等しい → 中心角が等しい → 二等辺三角形の性質で「垂直に 2 等分」。比を聞かれたら、長さを 1 とおいて、同じ長さ（ST）でそろえます。</p>
+<p class="care"><b>間違えやすい点</b>　BQ の長さは、√ で求めなくても比は出せます。AP＝2OP は「OA を 3 つに分けて、A から 2 つ分が AP」です。</p>
+</details></section>
+<h2 id="d5">大問5　直方体（10点）</h2>
+<div class="box"><p class="cond">大問5の共通の条件：直方体 ABCD−EFGH で、AB＝AD＝6 cm、AE＝4 cm。P は面 ABCD の対角線 AC 上の点。</p></div>
+<section class="q" id="q51">
+<h3>問1　四角すいの体積<span class="tag">5点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">P が AC の中点のとき、P を頂点、四角形 AEHD を底面とする立体の体積を求める。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>底面は側面の長方形 AEHD で、AD×AE ＝ 6×4 ＝ 24 cm²。</li><li>高さは P から面 AEHD までの距離です。P は正方形 ABCD のまん中なので、AB の半分の 3 cm。</li></ol><div class="m"><div>体積 ＝ <span class="fr"><span>1</span><span>3</span></span> × 24 × 3 ＝ 24（cm³）</div></div><figure><svg viewBox="0 0 410 260" role="img" aria-label="水色が底面 AEHD。太線（3 cm）が高さ"><polygon class="f1" points="30.0,107.0 30.0,215.0 144.0,155.0 144.0,47.0"/><line class="s" x1="177.0" y1="92.0" x2="30.0" y2="107.0"/><line class="s" x1="177.0" y1="92.0" x2="144.0" y2="47.0"/><line class="s" x1="177.0" y1="92.0" x2="30.0" y2="215.0"/><line class="aux" x1="177.0" y1="92.0" x2="144.0" y2="155.0"/><line class="hlline" x1="177.0" y1="92.0" x2="87.0" y2="77.0"/><circle class="d" cx="177.0" cy="92.0" r="3"/><text x="175.0" y="82.0">P</text><circle class="d" cx="87.0" cy="77.0" r="3"/><text x="87.0" y="77.0"></text><line class="s" x1="30.0" y1="107.0" x2="210.0" y2="137.0"/><line class="s" x1="210.0" y1="137.0" x2="324.0" y2="77.0"/><line class="s" x1="324.0" y1="77.0" x2="144.0" y2="47.0"/><line class="s" x1="144.0" y1="47.0" x2="30.0" y2="107.0"/><line class="s" x1="30.0" y1="215.0" x2="210.0" y2="245.0"/><line class="s" x1="210.0" y1="245.0" x2="324.0" y2="185.0"/><line class="s" x1="30.0" y1="107.0" x2="30.0" y2="215.0"/><line class="s" x1="210.0" y1="137.0" x2="210.0" y2="245.0"/><line class="s" x1="324.0" y1="77.0" x2="324.0" y2="185.0"/><line class="s" x1="30.0" y1="107.0" x2="324.0" y2="77.0"/><line class="aux" x1="144.0" y1="155.0" x2="30.0" y2="215.0"/><line class="aux" x1="144.0" y1="155.0" x2="324.0" y2="185.0"/><line class="aux" x1="144.0" y1="155.0" x2="144.0" y2="47.0"/><circle class="d" cx="30.0" cy="107.0" r="3"/><text x="12.0" y="109.0">A</text><circle class="d" cx="210.0" cy="137.0" r="3"/><text x="218.0" y="135.0">B</text><circle class="d" cx="324.0" cy="77.0" r="3"/><text x="332.0" y="77.0">C</text><circle class="d" cx="144.0" cy="47.0" r="3"/><text x="139.0" y="38.0">D</text><circle class="d" cx="30.0" cy="215.0" r="3"/><text x="12.0" y="223.0">E</text><circle class="d" cx="210.0" cy="245.0" r="3"/><text x="206.0" y="265.0">F</text><circle class="d" cx="324.0" cy="185.0" r="3"/><text x="332.0" y="191.0">G</text><circle class="d" cx="144.0" cy="155.0" r="3"/><text x="136.0" y="147.0">H</text></svg><figcaption>水色が底面 AEHD。太線（3 cm）が高さ</figcaption></figure>
+<p class="ans">答え　24 cm³（お＝2、か＝4）</p>
+<p class="memo"><b>覚えること</b>　角すいの体積 ＝ ⅓ × 底面積 × 高さ。</p>
+<p class="care"><b>間違えやすい点</b>　⅓ を忘れると 72 になります。高さは斜めの線 PA などではなく、面に垂直な距離です。</p>
+</details></section>
+<section class="q" id="q52">
+<h3>問2　△FPH の面積<span class="tag">5点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">AP：PC＝5：1 のとき、△FPH の面積を求める。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<p><b>考え方</b></p>
+<ol><li>底辺を FH にします。FH は 1 辺 6 の正方形の対角線なので 6√2。</li><li>FH の中点を M とします。M は正方形 EFGH の中心で、EG の上にあります。</li><li>P の真下の点を K とします。PK＝4。EK：KG＝5：1 で、EG＝6√2、EM＝3√2 だから、MK＝5√2−3√2＝2√2。</li><li>P は面 ACGE の上にあり、この面は FH に垂直なので、PM が高さです。三平方の定理で求めます。</li></ol><div class="m"><div>PM² ＝ PK² ＋ MK² ＝ 16 ＋ 8 ＝ 24</div><div>PM ＝ 2√6</div><div>面積 ＝ <span class="fr"><span>1</span><span>2</span></span> × 6√2 × 2√6 ＝ 6√12 ＝ 12√3</div></div><figure><svg viewBox="0 0 410 260" role="img" aria-label="太線 PM が、底辺を FH としたときの高さ"><polygon class="f2" points="210.0,245.0 275.0,82.0 144.0,155.0"/><line class="s" x1="210.0" y1="245.0" x2="144.0" y2="155.0"/><line class="s" x1="210.0" y1="245.0" x2="275.0" y2="82.0"/><line class="s" x1="144.0" y1="155.0" x2="275.0" y2="82.0"/><line class="aux" x1="30.0" y1="215.0" x2="324.0" y2="185.0"/><line class="aux" x1="275.0" y1="82.0" x2="275.0" y2="190.0"/><line class="aux" x1="177.0" y1="200.0" x2="275.0" y2="190.0"/><line class="hlline" x1="275.0" y1="82.0" x2="177.0" y2="200.0"/><circle class="d" cx="275.0" cy="82.0" r="3"/><text x="269.0" y="72.0">P</text><circle class="d" cx="177.0" cy="200.0" r="3"/><text x="159.0" y="214.0">M</text><circle class="d" cx="275.0" cy="190.0" r="3"/><text x="283.0" y="194.0">K</text><line class="s" x1="30.0" y1="107.0" x2="210.0" y2="137.0"/><line class="s" x1="210.0" y1="137.0" x2="324.0" y2="77.0"/><line class="s" x1="324.0" y1="77.0" x2="144.0" y2="47.0"/><line class="s" x1="144.0" y1="47.0" x2="30.0" y2="107.0"/><line class="s" x1="30.0" y1="215.0" x2="210.0" y2="245.0"/><line class="s" x1="210.0" y1="245.0" x2="324.0" y2="185.0"/><line class="s" x1="30.0" y1="107.0" x2="30.0" y2="215.0"/><line class="s" x1="210.0" y1="137.0" x2="210.0" y2="245.0"/><line class="s" x1="324.0" y1="77.0" x2="324.0" y2="185.0"/><line class="s" x1="30.0" y1="107.0" x2="324.0" y2="77.0"/><line class="aux" x1="144.0" y1="155.0" x2="30.0" y2="215.0"/><line class="aux" x1="144.0" y1="155.0" x2="324.0" y2="185.0"/><line class="aux" x1="144.0" y1="155.0" x2="144.0" y2="47.0"/><circle class="d" cx="30.0" cy="107.0" r="3"/><text x="12.0" y="109.0">A</text><circle class="d" cx="210.0" cy="137.0" r="3"/><text x="218.0" y="135.0">B</text><circle class="d" cx="324.0" cy="77.0" r="3"/><text x="332.0" y="77.0">C</text><circle class="d" cx="144.0" cy="47.0" r="3"/><text x="139.0" y="38.0">D</text><circle class="d" cx="30.0" cy="215.0" r="3"/><text x="12.0" y="223.0">E</text><circle class="d" cx="210.0" cy="245.0" r="3"/><text x="206.0" y="265.0">F</text><circle class="d" cx="324.0" cy="185.0" r="3"/><text x="332.0" y="191.0">G</text><circle class="d" cx="144.0" cy="155.0" r="3"/><text x="136.0" y="147.0">H</text></svg><figcaption>太線 PM が、底辺を FH としたときの高さ</figcaption></figure>
+<p class="ans">答え　12√3 cm²（き＝1、く＝2、け＝3）</p>
+<p class="memo"><b>覚えること</b>　空間の中の三角形は、まず二等辺三角形かを調べます（ここでは PF＝PH）。高さは、まん中の点と頂点を結び、直角三角形を作って三平方の定理で求めます。</p>
+<p class="care"><b>間違えやすい点</b>　AP：PC＝5：1 の P は、AC を 6 等分して C から 1 つ目の点です。根号の中は最も小さい自然数にします（6√12 のままにしない）。</p>
+</details></section>
+<p><a href="r7.html">← 教科書一覧</a></p>
+</div></body></html>
