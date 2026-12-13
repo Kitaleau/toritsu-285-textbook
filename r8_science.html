@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>令和8年度 都立高校入試 理科 解説</title>
+<style>
+:root{--bg:#f6f3ec;--surface:#fff;--ink:#26323f;--soft:#5b6472;--line:#e2ddd0;--navy:#1f3a5f;--accent:#c0553b;--f1:rgba(70,140,210,.22);--f2:rgba(225,140,60,.3)}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1f27;--surface:#242a34;--ink:#eceef2;--soft:#a7afbd;--line:#3a4150;--navy:#9dbde6;--accent:#e18a6f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;line-height:1.85;padding-bottom:60px;overflow-wrap:anywhere}
+.wrap{max-width:660px;margin:0 auto;padding:16px}
+a{color:var(--navy)}
+h1{font-size:22px;line-height:1.45;margin:8px 0} h2{font-size:19px;color:var(--navy);border-bottom:2px solid var(--line);margin:32px 0 12px;padding-bottom:4px}
+h3{font-size:16.5px;margin:0 0 6px} h4{font-size:14px;margin:6px 0 0;color:var(--navy)}
+.box,.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.note{border-color:var(--accent);font-size:14.5px}
+.tag{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:10px;padding:0 8px;margin-left:8px;color:var(--soft);vertical-align:middle;font-weight:400}
+.lvA{color:var(--accent);border-color:var(--accent);font-weight:700}
+.cond{margin:4px 0;font-size:14.5px}
+summary{cursor:pointer;color:var(--accent);font-weight:700;padding:8px 0}
+ol,ul{padding-left:22px;margin:8px 0}
+.m{background:var(--bg);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:15px}
+.m div{padding-left:1em;text-indent:-1em}
+.ans{font-weight:700;border:2px solid var(--accent);border-radius:10px;padding:8px 12px}
+.learn{border-left:4px solid var(--navy);padding:2px 0 2px 12px;margin:12px 0;font-size:14.5px}
+.learn p{margin:6px 0}
+.care{font-size:14px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0;line-height:1.6} td,th{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+figure{margin:10px 0;text-align:center} figcaption{font-size:12.5px;color:var(--soft)}
+svg{width:100%;height:auto;overflow:visible}
+.s{stroke:var(--ink);stroke-width:1.6;fill:none} .aux{stroke:var(--soft);stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+.grid{stroke:var(--line);stroke-width:1;fill:none} .thick{stroke:var(--ink);stroke-width:4;fill:none}
+.curve{stroke:var(--navy);stroke-width:1.8;fill:none} .hlline{stroke:var(--accent);stroke-width:2.6;fill:none}
+.d{fill:var(--ink)} .hlfill{fill:var(--accent)} text{fill:var(--ink);font-size:14px} text.sm{font-size:12px} text.hl{fill:var(--accent);font-weight:700}
+.f1{fill:var(--f1)} .f1s{fill:var(--f1);stroke:var(--ink);stroke-width:1.6} .f2s{fill:var(--f2);stroke:var(--ink);stroke-width:1.6}
+</style></head><body><div class="wrap">
+<p><a href="index.html">← 教科書一覧</a></p>
+<h1>令和8年度 都立高校入試<br>理科 全問解説</h1>
+<div class="box">
+<p>第一次募集の理科（共通問題）の全 25 問を「考え方 → 答え → まとめて覚えること → 間違えやすい点」で解説します。問題文と図は東京都の著作物のため、ここには解くのに必要な条件だけをまとめ、図は描き直しています。<b>問題は<a href="https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/ability_test/problem_and_answer/release20260221_n01">東京都教育委員会の公開ページ</a>で見てください。</b></p>
+<p>答えは都の正答表と照らし合わせています。解説は家庭学習用に独自に書いたもので、都の公式の解説ではありません。大問6は、2026 年 2 月 25 日に差し替えられた版で解説しています。</p>
+<table><tr><th>大問</th><th>内容</th><th>配点</th></tr><tr><td><a href="#d1">1</a></td><td>小問集合（植物・状態変化・音・熱・太陽・菌類）</td><td>24</td></tr><tr><td><a href="#d2">2</a></td><td>自由研究（濃度・岩石・回路・動物）</td><td>16</td></tr><tr><td><a href="#d3">3</a></td><td>天気（露点・低気圧・前線・高気圧）</td><td>16</td></tr><tr><td><a href="#d4">4</a></td><td>消化・吸収・呼吸と血液</td><td>12</td></tr><tr><td><a href="#d5">5</a></td><td>イオン（電気分解・電池）</td><td>16</td></tr><tr><td><a href="#d6">6</a></td><td>力・仕事・浮力・水圧</td><td>16</td></tr></table>
+</div>
+<div class="box"><b>点の取り方の目安</b>
+<p>「最優先」の印の問題だけで <b>72点</b> あります。ほとんどが覚えた知識か、短い計算・記述で解ける問題です。次に「次に取りたい」（16点）、最後に「余裕があれば」（8点）の順で取り組みます。大問6の問3（4点）は全員に加点された問題です。印と点数の合計はこの解説の作り手の目安で、都が示したものではありません。</p>
+<p>記号を 2 つ以上答える問題は、<b>全部合って 4 点</b>です。配点はどの問も 4 点、合計 100 点です。</p></div>
+<h2 id="d1">大問1　小問集合（24点）</h2>
+<section class="q" id="q11">
+<h3>問1　花のつくりと受粉・受精<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">被子植物の有性生殖で、①花粉がつくめしべの先端の名前、②花粉管の中を移動するもの、③胚珠の中で②と合体する相手、の組み合わせを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>花粉がつくのは、めしべの先の<b>柱頭</b>です。「やく」はおしべの先の、花粉が<b>つくられる</b>袋なので、ア・イは違います。</li><li>花粉から花粉管が胚珠へ伸び、その中を<b>精細胞</b>が運ばれます。</li><li>胚珠の中で待っているのは<b>卵細胞</b>です。精細胞の核と卵細胞の核が合体して受精卵になります。ウは②と③が逆です。</li></ol>
+<p class="ans">答え　エ（① 柱頭　② 精細胞　③ 卵細胞）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>受粉：花粉が柱頭につくこと。受精：精細胞の核と卵細胞の核が合体すること。</li><li>受精のあと、受精卵→胚、胚珠→種子、子房→果実。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「受粉」と「受精」は別のことです。「やく（花粉をつくる側）」と「柱頭（花粉を受ける側）」も入れかえないように。</p>
+</details></section>
+<section class="q" id="q12">
+<h3>問2　状態変化と体積・質量<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">ロウが液体から固体になるとき、体積と質量はそれぞれどうなるかを選ぶ（増える・減る・変わらない の組み合わせ）。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>状態変化では粒子の<b>数は変わらない</b>ので、質量は変わりません。これで「質量が減る」イ・エが消えます。</li><li>ロウは固体になると粒子がぎっしり並ぶので、体積は<b>減ります</b>。固まったロウの中央がくぼむ実験を思い出しましょう。アは体積が逆です。</li></ol>
+<p class="ans">答え　ウ（体積は減少し、質量は変化しない）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>多くの物質：固体 ＜ 液体 ＜＜ 気体 の順に体積が大きい。質量はいつも同じ。</li><li>体積が減って質量が同じなら、密度（質量÷体積）は大きくなる。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　水は例外で、氷になると体積が<b>増えます</b>。水の印象でロウを考えないこと。</p>
+</details></section>
+<section class="q" id="q13">
+<h3>問3　音の波形<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">おんさ A の音が図1。おんさ B は A より低い音、C は A より高い音を出す。図2は「A を図1のときより（強く・弱く）たたいた音」、図3は「（B・C）を同じ強さでたたいた音」。① と ② の組み合わせを選ぶ。</p><figure><svg viewBox="0 0 350 134" role="img" aria-label="縦が振幅、横が時間。1 マスの大きさは 3 つとも同じ" style="max-width:350px"><line class="grid" x1="8" y1="6" x2="8" y2="110"/><line class="grid" x1="8" y1="6" x2="112" y2="6"/><line class="grid" x1="21" y1="6" x2="21" y2="110"/><line class="grid" x1="8" y1="19" x2="112" y2="19"/><line class="grid" x1="34" y1="6" x2="34" y2="110"/><line class="grid" x1="8" y1="32" x2="112" y2="32"/><line class="grid" x1="47" y1="6" x2="47" y2="110"/><line class="grid" x1="8" y1="45" x2="112" y2="45"/><line class="grid" x1="60" y1="6" x2="60" y2="110"/><line class="grid" x1="8" y1="58" x2="112" y2="58"/><line class="grid" x1="73" y1="6" x2="73" y2="110"/><line class="grid" x1="8" y1="71" x2="112" y2="71"/><line class="grid" x1="86" y1="6" x2="86" y2="110"/><line class="grid" x1="8" y1="84" x2="112" y2="84"/><line class="grid" x1="99" y1="6" x2="99" y2="110"/><line class="grid" x1="8" y1="97" x2="112" y2="97"/><line class="grid" x1="112" y1="6" x2="112" y2="110"/><line class="grid" x1="8" y1="110" x2="112" y2="110"/><line class="s" x1="8" y1="58" x2="112" y2="58"/><polyline class="curve" points="8.0,58.0 9.3,53.9 10.6,50.0 11.9,46.2 13.2,42.7 14.5,39.6 15.8,37.0 17.1,34.8 18.4,33.3 19.7,32.3 21.0,32.0 22.3,32.3 23.6,33.3 24.9,34.8 26.2,37.0 27.5,39.6 28.8,42.7 30.1,46.2 31.4,50.0 32.7,53.9 34.0,58.0 35.3,62.1 36.6,66.0 37.9,69.8 39.2,73.3 40.5,76.4 41.8,79.0 43.1,81.2 44.4,82.7 45.7,83.7 47.0,84.0 48.3,83.7 49.6,82.7 50.9,81.2 52.2,79.0 53.5,76.4 54.8,73.3 56.1,69.8 57.4,66.0 58.7,62.1 60.0,58.0 61.3,53.9 62.6,50.0 63.9,46.2 65.2,42.7 66.5,39.6 67.8,37.0 69.1,34.8 70.4,33.3 71.7,32.3 73.0,32.0 74.3,32.3 75.6,33.3 76.9,34.8 78.2,37.0 79.5,39.6 80.8,42.7 82.1,46.2 83.4,50.0 84.7,53.9 86.0,58.0 87.3,62.1 88.6,66.0 89.9,69.8 91.2,73.3 92.5,76.4 93.8,79.0 95.1,81.2 96.4,82.7 97.7,83.7 99.0,84.0 100.3,83.7 101.6,82.7 102.9,81.2 104.2,79.0 105.5,76.4 106.8,73.3 108.1,69.8 109.4,66.0 110.7,62.1 112.0,58.0"/><text class="sm" x="60" y="128" text-anchor="middle">図1（もとの音）</text><line class="grid" x1="122" y1="6" x2="122" y2="110"/><line class="grid" x1="122" y1="6" x2="226" y2="6"/><line class="grid" x1="135" y1="6" x2="135" y2="110"/><line class="grid" x1="122" y1="19" x2="226" y2="19"/><line class="grid" x1="148" y1="6" x2="148" y2="110"/><line class="grid" x1="122" y1="32" x2="226" y2="32"/><line class="grid" x1="161" y1="6" x2="161" y2="110"/><line class="grid" x1="122" y1="45" x2="226" y2="45"/><line class="grid" x1="174" y1="6" x2="174" y2="110"/><line class="grid" x1="122" y1="58" x2="226" y2="58"/><line class="grid" x1="187" y1="6" x2="187" y2="110"/><line class="grid" x1="122" y1="71" x2="226" y2="71"/><line class="grid" x1="200" y1="6" x2="200" y2="110"/><line class="grid" x1="122" y1="84" x2="226" y2="84"/><line class="grid" x1="213" y1="6" x2="213" y2="110"/><line class="grid" x1="122" y1="97" x2="226" y2="97"/><line class="grid" x1="226" y1="6" x2="226" y2="110"/><line class="grid" x1="122" y1="110" x2="226" y2="110"/><line class="s" x1="122" y1="58" x2="226" y2="58"/><polyline class="curve" points="122.0,58.0 123.3,51.9 124.6,45.9 125.9,40.3 127.2,35.1 128.5,30.4 129.8,26.4 131.1,23.3 132.4,20.9 133.7,19.5 135.0,19.0 136.3,19.5 137.6,20.9 138.9,23.3 140.2,26.4 141.5,30.4 142.8,35.1 144.1,40.3 145.4,45.9 146.7,51.9 148.0,58.0 149.3,64.1 150.6,70.1 151.9,75.7 153.2,80.9 154.5,85.6 155.8,89.6 157.1,92.7 158.4,95.1 159.7,96.5 161.0,97.0 162.3,96.5 163.6,95.1 164.9,92.7 166.2,89.6 167.5,85.6 168.8,80.9 170.1,75.7 171.4,70.1 172.7,64.1 174.0,58.0 175.3,51.9 176.6,45.9 177.9,40.3 179.2,35.1 180.5,30.4 181.8,26.4 183.1,23.3 184.4,20.9 185.7,19.5 187.0,19.0 188.3,19.5 189.6,20.9 190.9,23.3 192.2,26.4 193.5,30.4 194.8,35.1 196.1,40.3 197.4,45.9 198.7,51.9 200.0,58.0 201.3,64.1 202.6,70.1 203.9,75.7 205.2,80.9 206.5,85.6 207.8,89.6 209.1,92.7 210.4,95.1 211.7,96.5 213.0,97.0 214.3,96.5 215.6,95.1 216.9,92.7 218.2,89.6 219.5,85.6 220.8,80.9 222.1,75.7 223.4,70.1 224.7,64.1 226.0,58.0"/><text class="sm" x="174" y="128" text-anchor="middle">図2</text><line class="grid" x1="236" y1="6" x2="236" y2="110"/><line class="grid" x1="236" y1="6" x2="340" y2="6"/><line class="grid" x1="249" y1="6" x2="249" y2="110"/><line class="grid" x1="236" y1="19" x2="340" y2="19"/><line class="grid" x1="262" y1="6" x2="262" y2="110"/><line class="grid" x1="236" y1="32" x2="340" y2="32"/><line class="grid" x1="275" y1="6" x2="275" y2="110"/><line class="grid" x1="236" y1="45" x2="340" y2="45"/><line class="grid" x1="288" y1="6" x2="288" y2="110"/><line class="grid" x1="236" y1="58" x2="340" y2="58"/><line class="grid" x1="301" y1="6" x2="301" y2="110"/><line class="grid" x1="236" y1="71" x2="340" y2="71"/><line class="grid" x1="314" y1="6" x2="314" y2="110"/><line class="grid" x1="236" y1="84" x2="340" y2="84"/><line class="grid" x1="327" y1="6" x2="327" y2="110"/><line class="grid" x1="236" y1="97" x2="340" y2="97"/><line class="grid" x1="340" y1="6" x2="340" y2="110"/><line class="grid" x1="236" y1="110" x2="340" y2="110"/><line class="s" x1="236" y1="58" x2="340" y2="58"/><polyline class="curve" points="236.0,58.0 237.3,50.0 238.6,42.7 239.9,37.0 241.2,33.3 242.5,32.0 243.8,33.3 245.1,37.0 246.4,42.7 247.7,50.0 249.0,58.0 250.3,66.0 251.6,73.3 252.9,79.0 254.2,82.7 255.5,84.0 256.8,82.7 258.1,79.0 259.4,73.3 260.7,66.0 262.0,58.0 263.3,50.0 264.6,42.7 265.9,37.0 267.2,33.3 268.5,32.0 269.8,33.3 271.1,37.0 272.4,42.7 273.7,50.0 275.0,58.0 276.3,66.0 277.6,73.3 278.9,79.0 280.2,82.7 281.5,84.0 282.8,82.7 284.1,79.0 285.4,73.3 286.7,66.0 288.0,58.0 289.3,50.0 290.6,42.7 291.9,37.0 293.2,33.3 294.5,32.0 295.8,33.3 297.1,37.0 298.4,42.7 299.7,50.0 301.0,58.0 302.3,66.0 303.6,73.3 304.9,79.0 306.2,82.7 307.5,84.0 308.8,82.7 310.1,79.0 311.4,73.3 312.7,66.0 314.0,58.0 315.3,50.0 316.6,42.7 317.9,37.0 319.2,33.3 320.5,32.0 321.8,33.3 323.1,37.0 324.4,42.7 325.7,50.0 327.0,58.0 328.3,66.0 329.6,73.3 330.9,79.0 332.2,82.7 333.5,84.0 334.8,82.7 336.1,79.0 337.4,73.3 338.7,66.0 340.0,58.0"/><text class="sm" x="288" y="128" text-anchor="middle">図3</text></svg><figcaption>縦が振幅、横が時間。1 マスの大きさは 3 つとも同じ</figcaption></figure>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>波の<b>高さ（振幅）</b>は音の大きさを表します。図1は中央から 2 マス、図2は 3 マス。振幅が大きいので、図1より<b>強く</b>たたいた音です。「弱く」のウ・エは違います。</li><li>波の<b>こみ具合（振動数）</b>は音の高さを表します。図1は 1 回の振動が 4 マス、図3は 2 マス。同じ時間に 2 倍の回数振動しているので、高い音、つまり<b>おんさC</b>です。B は低い音なので波はまばらになり、ア・ウは違います。</li></ol>
+<p class="ans">答え　イ（① 強く　② おんさC）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>振幅が大きい → 大きい音（強くたたく）。</li><li>振動数が多い → 高い音（波の数が多い）。単位は Hz。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「大きい音」と「高い音」を混同しないこと。縦を見れば大きさ、横を見れば高さです。</p>
+</details></section>
+<section class="q" id="q14">
+<h3>問4　化学変化と熱<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">クエン酸の水溶液に炭酸水素ナトリウムを加えると気体が発生し、温度が変化した。熱を「放出する・吸収する」と温度が「上がる・下がる」の組み合わせを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>クエン酸と炭酸水素ナトリウムの反応は、代表的な<b>吸熱反応</b>です。発生する気体は二酸化炭素です。</li><li>吸熱反応は周囲から熱をうばうので、水溶液の温度は<b>下がります</b>。</li><li>イ（熱を出すのに下がる）とウ（熱を吸うのに上がる）は、理屈が合わないのですぐ消せます。残るアは発熱反応の説明です。</li></ol>
+<p class="ans">答え　エ（周囲から熱を吸収するので、温度が下がる）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th>発熱反応（温度が上がる）</th><th>吸熱反応（温度が下がる）</th></tr><tr><td>鉄の酸化（化学カイロ）、燃焼、酸とアルカリの中和、酸化カルシウム＋水</td><td>クエン酸＋炭酸水素ナトリウム、水酸化バリウム＋塩化アンモニウム</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　「化学変化はいつも熱が出る」と思いこまないこと。</p>
+</details></section>
+<section class="q" id="q15">
+<h3>問5　太陽の1日の動き<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">日本のある地点で、夏至・秋分・冬至の太陽の通り道を透明半球に記録した。B が秋分で、南寄りの A と北寄りの C が夏至か冬至。冬至はどちらか、また夏至の日の出は秋分より早いか遅いかの組み合わせを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>日本では、冬の太陽は<b>南寄りの低い</b>道を通ります。南に近い A が冬至、北寄りの C が夏至です。これでイ・エが消えます。</li><li>夏至は昼がいちばん長い日です。秋分より昼が長いので、日の出は<b>早く</b>、日の入りは遅くなります。ウは違います。</li></ol><figure><svg viewBox="0 0 340 212" role="img" aria-label="透明半球を東の真横から見た図。夏至の道がいちばん長い" style="max-width:340px"><path class="s" d="M40 170 A130 130 0 0 1 300 170"/><line class="s" x1="30" y1="170" x2="310" y2="170"/><line class="curve" x1="118" y1="170" x2="64.7" y2="93.8"/><text class="sm" x="118" y="188" text-anchor="middle">冬至</text><line class="curve" x1="170" y1="170" x2="95.4" y2="63.5"/><text class="sm" x="170" y="204" text-anchor="middle">春分・秋分</text><line class="hlline" x1="222" y1="170" x2="134.4" y2="45.0"/><text class="sm" x="222" y="188" text-anchor="middle">夏至</text><text class="" x="36" y="188" text-anchor="middle">南</text><text class="" x="304" y="188" text-anchor="middle">北</text></svg><figcaption>透明半球を東の真横から見た図。夏至の道がいちばん長い</figcaption></figure>
+<p class="ans">答え　ア（冬至は A。夏至の日の出は秋分より早い）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>夏至：真東より北寄りから出て北寄りに沈む。南中高度が高く、昼が長い。</li><li>春分・秋分：真東から出て真西に沈む。昼と夜がほぼ同じ。</li><li>冬至：真東より南寄りから出て南寄りに沈む。南中高度が低く、昼が短い。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　半球の図では、まず「南」の文字を探します。紙の上下左右で決めないこと。</p>
+</details></section>
+<section class="q" id="q16">
+<h3>問6　菌類と分解者<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">カビやキノコは「菌類・細菌類」のどちらか。シイタケは生態系で「分解者・生産者」のどちらか。組み合わせを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>カビやキノコは<b>菌類</b>です。<b>細菌類</b>は大腸菌や乳酸菌などの、とても小さい単細胞の生物です。ア・ウは違います。</li><li>シイタケは葉緑体がなく光合成をしません。枯れた木などの有機物を分解して養分にする<b>分解者</b>です。「生産者」のエは違います。</li></ol>
+<p class="ans">答え　イ（菌類であり、分解者として有機物を分解する）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>生産者：光合成で有機物をつくる植物など。</li><li>消費者：ほかの生物を食べる動物。</li><li>分解者：死がいやふんの有機物を無機物に分解する菌類・細菌類や、土の中の小動物。堆肥づくりも分解者の働きです。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　キノコは地面や木に生えますが、植物ではありません。「乳酸菌」は名前に「菌」があっても細菌類です。</p>
+</details></section>
+<h2 id="d2">大問2　水槽の自由研究（16点）</h2>
+<section class="q" id="q21">
+<h3>問1　質量パーセント濃度<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">濃度 5 ％の食塩水 A を 200 g つくる（水と塩化ナトリウムは何 g か）。次に A 200 g を水 19800 g に加えた食塩水 B の濃度は何％か。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>A の食塩の量は、200 g の 5 ％です。</li><li>水の量は、全体から食塩を引きます。</li><li>B では食塩の量は増えず、10 g のまま。全体は A と水の合計です。</li></ol><div class="m"><div>食塩 ＝ 200 × 0.05 ＝ 10（g）</div><div>水 ＝ 200 − 10 ＝ 190（g）</div><div>B の全体 ＝ 200 ＋ 19800 ＝ 20000（g）</div><div>B の濃度 ＝ 10 ÷ 20000 × 100 ＝ 0.05（％）</div></div><p>ア・イの「食塩 40 g」は 20 ％になってしまいます。エの 0.01 ％は食塩の量が合いません。</p>
+<p class="ans">答え　ウ（水 190 g と塩化ナトリウム 10 g、B は 0.05 ％）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>質量パーセント濃度（％）＝ 溶質の質量 ÷ 溶液の質量 × 100</div><div>溶液 ＝ 溶質 ＋ 溶媒（水）</div></div><p>100 倍にうすめると、濃度は 100 分の 1（5 ％→0.05 ％）。</p></div>
+<p class="care"><b>間違えやすい点</b>　分母は「水の質量」ではなく「溶液全体の質量」です。</p>
+</details></section>
+<section class="q" id="q22">
+<h3>問2　火成岩のつくり<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">斑状組織をもつ流紋岩をルーペで見ると、比較的大きな鉱物の部分 P と、形が分からないほど細かい部分 Q があった。P・Q の名前と、同じ斑状組織をもつ岩石の組み合わせを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>大きな結晶が<b>斑晶</b>、まわりの細かい部分が<b>石基</b>です。ウ・エは逆です。</li><li>斑状組織は<b>火山岩</b>の特徴です。安山岩は火山岩、花こう岩は深成岩（等粒状組織）なので、イは違います。</li></ol>
+<p class="ans">答え　ア（P は斑晶、Q は石基。同じ組織の岩石は安山岩）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th></th><th>火山岩（斑状組織）</th><th>深成岩（等粒状組織）</th></tr><tr><td>でき方</td><td>地表や地表近くで急に冷える</td><td>地下深くでゆっくり冷える</td></tr><tr><td>白っぽい→黒っぽい</td><td>流紋岩・安山岩・玄武岩</td><td>花こう岩・せん緑岩・斑れい岩</td></tr></table><p>語呂の例：「新幹線は、刈り上げ」。<b>しん</b>（深成岩）<b>かん</b>（花こう岩）<b>せん</b>（せん緑岩）<b>は</b>（斑れい岩）、<b>か</b>（火山岩）<b>り</b>（流紋岩）<b>あ</b>（安山岩）<b>げ</b>（玄武岩）。</p></div>
+<p class="care"><b>間違えやすい点</b>　「斑晶」の「斑」はまだら模様の点。大きくて目立つ方が斑晶です。</p>
+</details></section>
+<section class="q" id="q23">
+<h3>問3　回路・抵抗・電力量<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">1.5 V の電源に、豆電球と電熱線 X を並列につないだ。点 Z の電流は 0.3 A、豆電球は 0.15 A。① X の抵抗（0.1 か 10 Ω）、② 1 分間の X の電力量（13.5 か 27.0 J）、③ X を 3 Ω の電熱線 Y にかえた回路と比べて、点 Z の電流が大きいのはどちらか（X の図2、Y の図3）。</p><figure><svg viewBox="0 0 340 182" role="img" aria-label="豆電球と電熱線は並列。点 Z は分かれる前の道" style="max-width:340px"><path class="s" d="M40 30 H148 M162 30 H290 V115 H250 M90 115 H40 V30"/><line class="s" x1="148" y1="15" x2="148" y2="45"/><line class="thick" x1="162" y1="22" x2="162" y2="38"/><text class="sm" x="155" y="11" text-anchor="middle">電源 1.5 V</text><path class="s" d="M90 115 V82 H152 M188 82 H250 V115"/><circle class="s" cx="170" cy="82" r="18"/><line class="s" x1="157" y1="69" x2="183" y2="95"/><line class="s" x1="183" y1="69" x2="157" y2="95"/><path class="s" d="M90 115 V148 H135 M205 148 H250 V115"/><rect class="s" x="135" y="138" width="70" height="20" rx="0"/><circle class="d" cx="90" cy="115" r="3"/><circle class="d" cx="250" cy="115" r="3"/><circle class="d" cx="290" cy="72" r="3"/><text class="sm" x="300" y="77" text-anchor="start">点Z</text><text class="sm" x="170" y="60" text-anchor="middle">豆電球 0.15 A</text><text class="sm" x="170" y="176" text-anchor="middle">電熱線（X または Y）</text></svg><figcaption>豆電球と電熱線は並列。点 Z は分かれる前の道</figcaption></figure>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>並列回路では、全体の電流は各道の電流の和です。</li><li>並列回路では、どちらの道にも電源と同じ 1.5 V がかかります。</li></ol><div class="m"><div>X の電流 ＝ 0.3 − 0.15 ＝ 0.15（A）</div><div>① 抵抗 ＝ 1.5 ÷ 0.15 ＝ 10（Ω）</div><div>② 電力 ＝ 1.5 × 0.15 ＝ 0.225（W）</div><div>　 電力量 ＝ 0.225 × 60 秒 ＝ 13.5（J）</div><div>③ Y の電流 ＝ 1.5 ÷ 3 ＝ 0.5（A）</div><div>　 点Z ＝ 0.5 ＋ 0.15 ＝ 0.65（A）＞ 0.3（A）</div></div><p>① の 0.1 は、電流÷電圧を逆に計算した値です。② の 27.0 は、点 Z の 0.3 A を使ってしまった値（回路全体の電力量）です。</p>
+<p class="ans">答え　① イ（10）　② ア（13.5）　③ イ（図3）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>オームの法則：抵抗（Ω）＝ 電圧（V）÷ 電流（A）</div><div>電力（W）＝ 電圧（V）× 電流（A）</div><div>電力量（J）＝ 電力（W）× 時間（<b>秒</b>）</div></div><p>同じ電圧なら、抵抗が小さいほど大きな電流が流れます。</p></div>
+<p class="care"><b>間違えやすい点</b>　1 分は 60 秒に直します。この問は ①②③ が<b>全部合って 4 点</b>です。</p>
+</details></section>
+<section class="q" id="q24">
+<h3>問4　無脊椎動物の分類<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">ミナミヌマエビは節足動物（グループⅠ）、ヒメタニシは軟体動物（グループⅡ）。Ⅰの特徴（外とう膜か、外骨格か）と、Ⅱの仲間（ヒトデか、イカか）の組み合わせを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>エビは<b>節足動物</b>で、かたい<b>外骨格</b>と節のあるあしを持ちます。「外とう膜」は軟体動物の特徴なので、ア・ウは違います。</li><li>タニシと同じ軟体動物は<b>イカ</b>です。ヒトデは軟体動物ではないので、イは違います。</li></ol>
+<p class="ans">答え　エ（Ⅰは体が外骨格で覆われている。Ⅱの仲間はイカ）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>節足動物：外骨格、体とあしに節。昆虫類・甲殻類（エビ、カニ）・クモなど。</li><li>軟体動物：内臓が外とう膜に包まれ、あしに節がない。イカ、タコ、貝類（タニシ、アサリ、マイマイ）。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　イカには貝がらが見えませんが軟体動物です。「貝がらの有無」ではなく「外とう膜」で考えます。</p>
+</details></section>
+<h2 id="d3">大問3　天気（16点）</h2>
+<section class="q" id="q31">
+<h3>問1　湿度と露点<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">ある日の 7 時は気温 16 ℃・湿度 69 ％、20 時は気温 16 ℃・湿度 95 ％。空気 1 m³ 中の水蒸気の量と露点は、7 時と比べて 20 時はどうかを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>気温が同じ 16 ℃なので、飽和水蒸気量は同じ（グラフから約 13.6 g/m³）。</li><li>湿度が高い 20 時の方が、水蒸気の量は多くなります。</li><li>露点は、水蒸気の量が多いほど高くなります。</li></ol><div class="m"><div>7 時：13.6 × 0.69 ≒ 9.4（g/m³）→ 露点 約 10 ℃</div><div>20 時：13.6 × 0.95 ≒ 12.9（g/m³）→ 露点 約 15 ℃</div></div><p>実は計算しなくても「同じ気温で湿度が高い → 水蒸気が多い → 露点が高い」で解けます。ア・ウは露点が逆、ウ・エは水蒸気の量が逆です。</p><figure><svg viewBox="0 0 340 236" role="img" aria-label="飽和水蒸気量のグラフ（解説用の概略）" style="max-width:340px"><line class="grid" x1="50" y1="200" x2="314" y2="200"/><text class="sm" x="44" y="204" text-anchor="end">7</text><line class="grid" x1="50" y1="164" x2="314" y2="164"/><text class="sm" x="44" y="168" text-anchor="end">9</text><line class="grid" x1="50" y1="128" x2="314" y2="128"/><text class="sm" x="44" y="132" text-anchor="end">11</text><line class="grid" x1="50" y1="92" x2="314" y2="92"/><text class="sm" x="44" y="96" text-anchor="end">13</text><line class="grid" x1="50" y1="56" x2="314" y2="56"/><text class="sm" x="44" y="60" text-anchor="end">15</text><line class="grid" x1="50" y1="20" x2="314" y2="20"/><text class="sm" x="44" y="24" text-anchor="end">17</text><text class="sm" x="50" y="216" text-anchor="middle">7</text><text class="sm" x="122" y="216" text-anchor="middle">10</text><text class="sm" x="238" y="216" text-anchor="middle">15</text><text class="sm" x="270" y="216" text-anchor="middle">16</text><text class="sm" x="314" y="216" text-anchor="middle">18</text><polyline class="curve" points="50,185.6 74,176.6 98,167.6 122,156.8 146,146.0 170,133.4 194,120.8 218,108.2 242,95.6 266,81.2 290,65.0 314,48.8"/><line class="aux" x1="122" y1="156.8" x2="122" y2="200"/><circle class="hlfill" cx="122" cy="156.8" r="4"/><text class="sm" x="130" y="178.8" text-anchor="start">7時の露点 約10℃</text><line class="aux" x1="242" y1="93.8" x2="242" y2="200"/><circle class="hlfill" cx="242" cy="93.8" r="4"/><text class="sm" x="234" y="79.8" text-anchor="end">20時の露点 約15℃</text><text class="sm" x="44" y="10" text-anchor="middle">g/m³</text><text class="sm" x="314" y="232" text-anchor="end">気温（℃）</text></svg><figcaption>飽和水蒸気量のグラフ（解説用の概略）</figcaption></figure>
+<p class="ans">答え　イ（20 時の方が水蒸気が多く、露点が高い）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>湿度（％）＝ 1 m³ 中の水蒸気量 ÷ その気温の飽和水蒸気量 × 100</div></div><p>露点：空気を冷やして、水滴ができ始める温度（湿度 100 ％になる温度）。</p></div>
+<p class="care"><b>間違えやすい点</b>　気温が違うときは、湿度が高くても水蒸気が多いとは限りません。今回は気温が同じだから、すぐ比べられます。</p>
+</details></section>
+<section class="q" id="q32">
+<h3>問2　低気圧の風と上昇する空気<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">北半球の日本付近の低気圧で、地表の風の向きの図（反時計回りに吹き込む A、時計回りに吹き込む B）と、上昇した空気の変化（C：膨張して温度が下がる、D：圧縮されて温度が上がる）を組み合わせて選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>北半球の低気圧では、風は<b>反時計回り</b>に中心へ吹き込みます。B は時計回りなので違います。</li><li>上空ほど気圧が低いので、上昇した空気は<b>膨張</b>し、温度が<b>下がります</b>。「気圧が低くなるのに圧縮される」D はおかしいです。</li></ol><figure><svg viewBox="0 0 350 192" role="img" aria-label="北半球の低気圧" style="max-width:350px"><circle class="s" cx="90" cy="90" r="70"/><circle class="s" cx="90" cy="90" r="45"/><text class="hl" x="90" y="95" text-anchor="middle">低</text><path class="hlline" d="M157.5 51.0 Q125.2 61.9 97.6 65.1"/><polygon class="hlfill" points="97.6,65.1 105.0,59.9 106.0,68.5"/><path class="hlline" d="M51.0 22.5 Q61.9 54.8 65.1 82.4"/><polygon class="hlfill" points="65.1,82.4 59.9,75.0 68.5,74.0"/><path class="hlline" d="M22.5 129.0 Q54.8 118.1 82.4 114.9"/><polygon class="hlfill" points="82.4,114.9 75.0,120.1 74.0,111.5"/><path class="hlline" d="M129.0 157.5 Q118.1 125.2 114.9 97.6"/><polygon class="hlfill" points="114.9,97.6 120.1,105.0 111.5,106.0"/><text class="sm" x="90" y="184" text-anchor="middle">上から見る：反時計回りに吹き込む</text><line class="s" x1="195" y1="160" x2="335" y2="160"/><line class="hlline" x1="265" y1="155" x2="265" y2="70"/><polygon class="hlfill" points="265,70 268.8,77.0 261.2,77.0"/><line class="hlline" x1="205" y1="150" x2="245" y2="150"/><polygon class="hlfill" points="245,150 238.0,153.8 238.0,146.2"/><line class="hlline" x1="325" y1="150" x2="285" y2="150"/><polygon class="hlfill" points="285,150 292.0,146.2 292.0,153.8"/><path class="s" d="M232 55 q-4 -22 20 -20 q10 -20 30 -4 q26 -2 16 24 z"/><text class="sm" x="265" y="184" text-anchor="middle">横から見る：上昇して雲</text></svg><figcaption>北半球の低気圧</figcaption></figure>
+<p class="ans">答え　ア（A と C）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>低気圧：反時計回りに吹き込む → 上昇気流 → 膨張して冷える → 露点以下で雲 → 天気が悪い。</li><li>高気圧：時計回りに吹き出す → 下降気流 → 雲ができにくい → 天気が良い。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　高気圧と低気圧で回る向きが逆です。「低気圧は左回り（反時計）で吸いこむ」と覚えます。</p>
+</details></section>
+<section class="q" id="q33">
+<h3>問3　前線の通過<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">観測地点 P を、寒冷前線の記号をもつ前線 X が通過した。通過した時間帯（4 月 12 日の 8〜10 時か 14〜16 時）と、前線の説明（寒気が暖気を押し上げる か、暖気が寒気の上にはい上がる か）を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>寒冷前線が通ると、<b>気温が急に下がり、風が北寄りに変わり、雨</b>が降ります。</li><li>観測データから、そういう変化が起きた時間を探します。</li></ol><table><tr><th>12 日</th><th>14 時</th><th>16 時</th></tr><tr><td>気温</td><td>約 23 ℃</td><td>約 15 ℃（急降下）</td></tr><tr><td>湿度</td><td>約 38 ％</td><td>約 84 ％</td></tr><tr><td>風</td><td>南西の風</td><td>北北東の風</td></tr><tr><td>天気</td><td>くもり</td><td>雨</td></tr></table><p>8〜10 時は気温が上がっている時間なので、ア・イは違います。「暖気がはい上がる」は温暖前線の説明なので、エも違います。</p><figure><svg viewBox="0 0 350 180" role="img" aria-label="寒冷前線の断面。寒気が暖気の下にもぐりこみ、押し上げる" style="max-width:350px"><line class="s" x1="10" y1="150" x2="340" y2="150"/><path class="f1" d="M10 40 Q150 55 210 150 L10 150 Z"/><path class="s" d="M210 150 Q150 55 10 40"/><text class="" x="70" y="120" text-anchor="middle">寒気</text><text class="hl" x="280" y="120" text-anchor="middle">暖気</text><line class="s" x1="95" y1="135" x2="160" y2="135"/><polygon class="d" points="160,135 153.0,138.8 153.0,131.2"/><line class="hlline" x1="230" y1="140" x2="185" y2="55"/><polygon class="hlfill" points="185,55 191.7,59.4 184.9,63.0"/><path class="s" d="M140 45 q-8 -24 20 -22 q8 -22 32 -6 q28 -2 16 28 z"/><text class="sm" x="172" y="172" text-anchor="middle">進む向き →　　地上の前線の近くで強い雨</text></svg><figcaption>寒冷前線の断面。寒気が暖気の下にもぐりこみ、押し上げる</figcaption></figure>
+<p class="ans">答え　ウ（14〜16 時。寒気が暖気を押し上げる）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th></th><th>寒冷前線 ▼</th><th>温暖前線 ●（半円）</th></tr><tr><td>動き</td><td>寒気が暖気を押し上げる</td><td>暖気が寒気の上にはい上がる</td></tr><tr><td>雨</td><td>強い雨が短時間</td><td>弱い雨が長時間</td></tr><tr><td>通過後</td><td>気温が下がる・北寄りの風</td><td>気温が上がる・南寄りの風</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　気温の線（太線）と湿度の線（点線）を取り違えないこと。凡例を先に確かめます。</p>
+</details></section>
+<section class="q" id="q34">
+<h3>問4　高気圧の移動と天気<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">12 日 6 時と 13 日 6 時の天気図と観測データから、① 高気圧 Y の移動（東から西か、西から東か）、② 12 日 6 時と比べた 13 日 6 時の気圧（高いか低いか）、③ 13 日 6〜22 時のおおよその天気（晴れか雨か）を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>高気圧 Y は、12 日には P の西（大陸側）にあり、13 日には西日本まで来ています。<b>西から東</b>への移動です。</li><li>気圧の線（▲）を読むと、12 日 6 時は約 1011 hPa、13 日 6 時は約 1018 hPa。13 日の方が<b>高い</b>です。高気圧が近づいたこととも合います。</li><li>13 日 6〜22 時の天気図記号は、丸の中に縦線 1 本の<b>晴れ</b>が続き、黒丸（雨）はありません。</li></ol>
+<p class="ans">答え　① イ（西から東）　② ア（高い）　③ ア（晴れ）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>日本付近の天気は、偏西風の影響で西から東へ移り変わる。</li><li>天気記号：○ 快晴、丸に縦線 1 本 晴れ、◎ くもり、● 雨。</li><li>矢羽根の向きは、風が<b>吹いてくる</b>方角。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　右の目もりが気圧、左の目もりが気温と湿度です。この問は ①②③ が<b>全部合って 4 点</b>です。</p>
+</details></section>
+<h2 id="d4">大問4　消化と呼吸・血液（12点）</h2>
+<section class="q" id="q41">
+<h3>問1　だ液の実験<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">デンプン溶液に、試験管Ⅰはだ液、Ⅱは水を加えて約 40 ℃で 10 分おき、それぞれ 2 本に分けた。ヨウ素液：A（Ⅰ）変化なし、C（Ⅱ）青紫色。ベネジクト液で加熱：B（Ⅰ）赤褐色、D（Ⅱ）変化なし。① デンプンがなくなった試験管、②③ B・D で糖ができたかを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>結果を 1 つの表にします。</li></ol><table><tr><th></th><th>ヨウ素液</th><th>ベネジクト液（加熱）</th></tr><tr><td>Ⅰ（だ液）</td><td>A：変化なし → デンプンがない</td><td>B：赤褐色 → 糖がある</td></tr><tr><td>Ⅱ（水）</td><td>C：青紫 → デンプンがある</td><td>D：変化なし → 糖がない</td></tr></table><p>① C は青紫色でデンプンが残っているので、ウ・エは違います。②③ 赤褐色の B は糖が「できた」、変化なしの D は「できなかった」ので、イは違います。</p>
+<p class="ans">答え　ア（① 試験管A　② できた　③ できなかった）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>ヨウ素液：デンプンがあると青紫色。</li><li>ベネジクト液＋加熱：麦芽糖やブドウ糖などがあると赤褐色。</li><li>だ液の消化酵素アミラーゼは、デンプンを分解する。体温に近い温度でよく働く。</li><li>水だけのⅡは、比べるための実験（対照実験）。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　ヨウ素液の「変化なし」は、実験失敗ではなく「デンプンがなくなった」という意味です。</p>
+</details></section>
+<section class="q" id="q42">
+<h3>問2　ブドウ糖の吸収と貯蔵<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">小腸の柔毛で吸収されたブドウ糖が ① どこに入るか（リンパ管か毛細血管か）、肝臓などで ② 何に変えて蓄えるか（グリコーゲンか尿素か）。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>ブドウ糖とアミノ酸は、柔毛の<b>毛細血管</b>に入ります。リンパ管に入るのは脂肪です。</li><li>ブドウ糖は肝臓などで<b>グリコーゲン</b>にして蓄えます。尿素は、有害なアンモニアから肝臓でつくられる不要物で、蓄える養分ではありません。</li></ol>
+<p class="ans">答え　① イ（毛細血管）　② ア（グリコーゲン）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th>消化後の形</th><th>入る先</th></tr><tr><td>ブドウ糖（デンプンから）、アミノ酸（タンパク質から）</td><td>毛細血管 → 肝臓へ</td></tr><tr><td>脂肪酸とモノグリセリド（脂肪から）</td><td>柔毛で再び脂肪になり → リンパ管</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　この問は ①② が<b>両方合って 4 点</b>です。</p>
+</details></section>
+<section class="q" id="q43">
+<h3>問3　細胞の呼吸と心臓<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">細胞は物質 X と養分を取り入れてエネルギーを取り出し、物質 Y と水を出す（Y は肺から体外へ）。X・Y は何か。また心臓の 2 つの心室 E（向かって左）と F（向かって右）で、X を多く含む血液が流れるのはどちらか。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>細胞の呼吸は「養分＋酸素 → 二酸化炭素＋水＋エネルギー」。X は<b>酸素</b>、Y は<b>二酸化炭素</b>です。イ・エは逆です。</li><li>図は正面から見ているので、向かって左の E は<b>右心室</b>、右の F は<b>左心室</b>です。</li><li>左心室 F には、肺で酸素を受け取った血液が流れ、全身へ送り出されます。右心室 E の血液は、これから肺へ行く酸素の少ない血液なので、アは違います。</li></ol><figure><svg viewBox="0 0 340 198" role="img" aria-label="正面から見た図なので、向かって左側が体の右側" style="max-width:340px"><rect class="s" x="60" y="30" width="100" height="55" rx="10"/><rect class="s" x="180" y="30" width="100" height="55" rx="10"/><rect class="s" x="60" y="100" width="100" height="70" rx="10"/><rect class="f2s" x="180" y="100" width="100" height="70" rx="10"/><text class="" x="110" y="62" text-anchor="middle">右心房</text><text class="" x="230" y="62" text-anchor="middle">左心房</text><text class="" x="110" y="130" text-anchor="middle">心室E</text><text class="sm" x="110" y="150" text-anchor="middle">＝右心室</text><text class="" x="230" y="130" text-anchor="middle">心室F</text><text class="sm" x="230" y="150" text-anchor="middle">＝左心室</text><text class="sm" x="30" y="130" text-anchor="middle">→肺へ</text><text class="sm" x="314" y="130" text-anchor="middle">→全身へ</text><line class="hlline" x1="110" y1="87" x2="110" y2="98"/><polygon class="hlfill" points="110,98 106.2,91.0 113.8,91.0"/><line class="hlline" x1="230" y1="87" x2="230" y2="98"/><polygon class="hlfill" points="230,98 226.2,91.0 233.8,91.0"/><text class="sm" x="110" y="190" text-anchor="middle">酸素が少ない血液</text><text class="hl sm" x="230" y="190" text-anchor="middle">酸素が多い血液</text></svg><figcaption>正面から見た図なので、向かって左側が体の右側</figcaption></figure>
+<p class="ans">答え　ウ（X は酸素、Y は二酸化炭素。多く含むのは心室 F の血液）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>血液の道順：全身 → 右心房 → 右心室 → 肺 → 左心房 → 左心室 → 全身。</li><li>動脈血（酸素が多い）は左側、静脈血（酸素が少ない）は右側の部屋。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　心臓の図の左右は、見る人と逆です。図の「右心房」の文字を手がかりにします。</p>
+</details></section>
+<h2 id="d5">大問5　イオンと電池（16点）</h2>
+<section class="q" id="q51">
+<h3>問1　電流が流れる理由（記述）<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">塩化銅水溶液に電流が流れるのはなぜか。塩化銅が水に溶けるときの変化に注目し、「電解質」という語を使って書く。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>問われている「水に溶けるときの変化」は<b>電離</b>です。</li><li>書く要素は 2 つ：① 塩化銅が電解質であること、② 水に溶けると陽イオンと陰イオンに分かれること。都の採点のポイントもこの 2 つです。</li><li>「なぜか」と聞かれているので、文の終わりは「〜から。」にします。</li></ol><div class="m"><div>CuCl<sub>2</sub> → Cu<sup>2+</sup> ＋ 2Cl<sup>−</sup></div></div>
+<p class="ans">答え　（例）塩化銅は<b>電解質</b>なので、水に溶けると<b>陽イオンと陰イオンに電離する</b>から。</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>電解質：水に溶けると電流が流れる物質（塩化ナトリウム、塩化銅、塩化水素など）。</li><li>非電解質：水に溶けても電流が流れない物質（砂糖、エタノールなど）。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「電気を通すから」だけでは理由になりません。「イオンに分かれる」まで書きます。部分点の基準は学校ごとに決まるので、あきらめずに書きましょう。</p>
+</details></section>
+<section class="q" id="q52">
+<h3>問2　塩化銅の電気分解<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">電源の − 極につないだ電極 A に赤色の物質が付き、＋ 極側の電極 B の近くから刺激臭の気体が出た。A の方へ移動した粒子の電気（＋か−か）と、B の気体の化学式（O₂ か Cl₂ か）を選ぶ。</p><figure><svg viewBox="0 0 340 212" role="img" aria-label="A は電源の − 極、B は ＋ 極につながる" style="max-width:340px"><path class="s" d="M70 55 V185 H270 V55"/><line class="aux" x1="70" y1="77" x2="270" y2="77"/><rect class="d" x="105" y="45" width="14" height="120" rx="0"/><rect class="d" x="221" y="45" width="14" height="120" rx="0"/><path class="s" d="M112 45 V18 H155"/><path class="s" d="M228 45 V18 H185"/><rect class="s" x="155" y="6" width="30" height="24" rx="4"/><text class="" x="162" y="23" text-anchor="middle">−</text><text class="" x="178" y="23" text-anchor="middle">＋</text><text class="sm" x="86" y="50" text-anchor="middle">電極A</text><text class="sm" x="256" y="50" text-anchor="middle">電極B</text><text class="sm" x="170" y="205" text-anchor="middle">塩化銅水溶液</text></svg><figcaption>A は電源の − 極、B は ＋ 極につながる</figcaption></figure>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>A に付いた赤色で、こすると光る物質は<b>銅</b>です。銅は銅イオン Cu<sup>2+</sup> が移動してきたもので、<b>＋</b>の電気を帯びています。ウ・エは違います。</li><li>刺激臭があり、赤インクの色を消す（漂白する）気体は<b>塩素 Cl<sub>2</sub></b> です。酸素は無臭なので、ア・ウは違います。</li></ol><figure><svg viewBox="0 0 340 212" role="img" aria-label="A は電源の − 極、B は ＋ 極につながる。陽イオンは A へ、陰イオンは B へ" style="max-width:340px"><path class="s" d="M70 55 V185 H270 V55"/><line class="aux" x1="70" y1="77" x2="270" y2="77"/><rect class="d" x="105" y="45" width="14" height="120" rx="0"/><rect class="d" x="221" y="45" width="14" height="120" rx="0"/><path class="s" d="M112 45 V18 H155"/><path class="s" d="M228 45 V18 H185"/><rect class="s" x="155" y="6" width="30" height="24" rx="4"/><text class="" x="162" y="23" text-anchor="middle">−</text><text class="" x="178" y="23" text-anchor="middle">＋</text><text class="sm" x="86" y="50" text-anchor="middle">電極A</text><text class="sm" x="256" y="50" text-anchor="middle">電極B</text><text class="sm" x="170" y="205" text-anchor="middle">塩化銅水溶液</text><text class="hl" x="170" y="105" text-anchor="middle">Cu²⁺</text><line class="hlline" x1="150" y1="110" x2="123" y2="110"/><polygon class="hlfill" points="123,110 130.0,106.2 130.0,113.8"/><text class="" x="170" y="145" text-anchor="middle">Cl⁻</text><line class="s" x1="190" y1="150" x2="217" y2="150"/><polygon class="d" points="217,150 210.0,153.8 210.0,146.2"/><text class="sm" x="62" y="140" text-anchor="end">銅が付く</text><text class="sm" x="276" y="140" text-anchor="start">塩素</text></svg><figcaption>A は電源の − 極、B は ＋ 極につながる。陽イオンは A へ、陰イオンは B へ</figcaption></figure><div class="m"><div>CuCl<sub>2</sub> → Cu ＋ Cl<sub>2</sub></div></div>
+<p class="ans">答え　イ（＋の電気を帯びた粒子。気体は Cl₂）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>陰極（−）：陽イオンが引かれる → 銅が付く。</li><li>陽極（＋）：陰イオンが引かれる → 塩素が出る。</li><li>塩素の性質：刺激臭、漂白作用、水に溶けやすい。銅の性質：赤色、こすると金属光沢。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　＋と−は引き合います。− 極に向かうのは ＋ の粒子です。</p>
+</details></section>
+<section class="q" id="q53">
+<h3>問3　亜鉛板で起こる反応と電子の向き<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">硫酸亜鉛水溶液に亜鉛板 C、セロハンの袋の中の硫酸銅水溶液に銅板 D を入れてつなぐと、モーターが回り、C は溶け、D に赤色の物質が付いた。① 亜鉛が溶ける反応のモデル（○ 亜鉛原子、◎ 亜鉛イオン、● 電子）、② 電子の向きと D の極を選ぶ。</p><figure><svg viewBox="0 0 340 214" role="img" aria-label="セロハンの袋で 2 つの液を仕切り、亜鉛板と銅板をモーター（M）につなぐ" style="max-width:340px"><path class="s" d="M50 60 V190 H290 V60"/><line class="aux" x1="50" y1="82" x2="290" y2="82"/><path class="f1s" d="M190 75 V165 Q190 182 215 182 Q240 182 240 165 V75"/><rect class="s" x="95" y="45" width="14" height="120" rx="0"/><rect class="f2s" x="208" y="45" width="14" height="120" rx="0"/><path class="s" d="M102 45 V20 H140"/><path class="s" d="M215 45 V20 H180"/><circle class="s" cx="160" cy="20" r="18"/><text class="" x="160" y="25" text-anchor="middle">M</text><text class="sm" x="72" y="48" text-anchor="middle">亜鉛板C</text><text class="sm" x="258" y="48" text-anchor="middle">銅板D</text><text class="sm" x="115" y="208" text-anchor="middle">硫酸亜鉛水溶液</text><text class="sm" x="245" y="208" text-anchor="middle">硫酸銅水溶液（袋の中）</text></svg><figcaption>セロハンの袋で 2 つの液を仕切り、亜鉛板と銅板をモーター（M）につなぐ</figcaption></figure>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>「溶け出す」のは、亜鉛<b>原子</b>が<b>イオン</b>になること。左が ○、右が ◎ なので、ア・イ（逆向き）は違います。</li><li>亜鉛イオンは Zn<sup>2+</sup>。電子を <b>2 個</b>出すので、● が 1 個のウは違います。</li><li>電子は C（亜鉛）に残り、導線を通って D（銅）へ移動します。電子が流れこむ D は <b>＋ 極</b>、電子を送り出す C は − 極です。</li></ol><figure><svg viewBox="0 0 340 214" role="img" aria-label="セロハンの袋で 2 つの液を仕切り、亜鉛板と銅板をモーター（M）につなぐ" style="max-width:340px"><path class="s" d="M50 60 V190 H290 V60"/><line class="aux" x1="50" y1="82" x2="290" y2="82"/><path class="f1s" d="M190 75 V165 Q190 182 215 182 Q240 182 240 165 V75"/><rect class="s" x="95" y="45" width="14" height="120" rx="0"/><rect class="f2s" x="208" y="45" width="14" height="120" rx="0"/><path class="s" d="M102 45 V20 H140"/><path class="s" d="M215 45 V20 H180"/><circle class="s" cx="160" cy="20" r="18"/><text class="" x="160" y="25" text-anchor="middle">M</text><text class="sm" x="72" y="48" text-anchor="middle">亜鉛板C</text><text class="sm" x="258" y="48" text-anchor="middle">銅板D</text><text class="sm" x="115" y="208" text-anchor="middle">硫酸亜鉛水溶液</text><text class="sm" x="245" y="208" text-anchor="middle">硫酸銅水溶液（袋の中）</text><line class="hlline" x1="100" y1="8" x2="140" y2="8"/><polygon class="hlfill" points="140,8 133.0,11.8 133.0,4.2"/><text class="hl sm" x="92" y="12" text-anchor="end">電子</text><text class="sm" x="92" y="180" text-anchor="middle">−極</text><text class="sm" x="266" y="180" text-anchor="middle">＋極</text><text class="hl" x="150" y="110" text-anchor="middle">Zn²⁺</text><line class="hlline" x1="165" y1="115" x2="202" y2="115"/><polygon class="hlfill" points="202,115 195.0,118.8 195.0,111.2"/><text class="sm" x="208" y="150" text-anchor="middle"></text><text class="" x="168" y="150" text-anchor="middle">SO₄²⁻</text><line class="s" x1="200" y1="160" x2="145" y2="160"/><polygon class="d" points="145,160 152.0,156.2 152.0,163.8"/></svg><figcaption>セロハンの袋で 2 つの液を仕切り、亜鉛板と銅板をモーター（M）につなぐ</figcaption></figure><div class="m"><div>− 極：Zn → Zn<sup>2+</sup> ＋ 2e<sup>−</sup></div><div>＋ 極：Cu<sup>2+</sup> ＋ 2e<sup>−</sup> → Cu</div></div>
+<p class="ans">答え　① エ（○ → ◎ ＋ ●●）　② ア（電子は C から D へ。D は ＋ 極）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>イオンになりやすい金属（亜鉛）が − 極。</li><li>電子は「− 極 → 導線 → ＋ 極」。電流の向きはその逆。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「電流の向き」と「電子の向き」は逆です。この問は ①② が<b>両方合って 4 点</b>です。</p>
+</details></section>
+<section class="q" id="q54">
+<h3>問4　イオンの数の変化とセロハン<span class="tag">4点</span><span class="tag lvC">余裕があれば</span></h3>
+<p class="cond">モーターが回っている間、2 つの水溶液を合わせて ① 減るイオン、② 増えるイオン（亜鉛か銅）。セロハンの小さい穴を通って、③ 硫酸亜鉛側から硫酸銅側へ移るイオン（硫酸か亜鉛）、④ 逆向きに移るイオン（硫酸か銅）。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>銅板では Cu<sup>2+</sup> が銅になって出ていくので、<b>銅イオンが減ります</b>。</li><li>亜鉛板では亜鉛が溶けるので、<b>亜鉛イオンが増えます</b>。</li><li>左の亜鉛側は ＋ のイオンが増えすぎ、右の銅側は ＋ のイオンが足りなくなります。</li><li>偏りを直すように、<b>亜鉛イオン（＋）は左から右へ</b>、<b>硫酸イオン（−）は右から左へ</b>移ります。硫酸イオンは反応で増えも減りもしません。</li></ol>
+<p class="ans">答え　① イ（銅イオン）　② ア（亜鉛イオン）　③ イ（亜鉛イオン）　④ ア（硫酸イオン）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>セロハン（または素焼き板）の役目：2 つの液がすぐには混ざらないようにしつつ、イオンを少しずつ通して電気の偏りを防ぐ。</li><li>この電池はダニエル電池。硫酸亜鉛 ZnSO<sub>4</sub> → Zn<sup>2+</sup> ＋ SO<sub>4</sub><sup>2−</sup>、硫酸銅 CuSO<sub>4</sub> → Cu<sup>2+</sup> ＋ SO<sub>4</sub><sup>2−</sup>。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　①〜④ が<b>全部合って 4 点</b>。問3で反応の式を書いてから解くと、まちがえにくくなります。</p>
+</details></section>
+<h2 id="d6">大問6　力・仕事・浮力・水圧（16点）</h2>
+<div class="box note"><b>大問6は差し替え版で解説しています</b><br>東京都が 2026 年 2 月 25 日に差し替えた検査問題・正答表にもとづいています。差し替え版には、実験2のおもりの体積の設定に誤りがあり、その設定では結果2が得られないため、<b>問3は受検者全員に4点を加点する</b>と示されています。</div>
+<section class="q" id="q61">
+<h3>問1　おもり1個の質量<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">ばねにおもりを 2 個ずつ増やすと、引く力は 0・4・8・12 N、伸びは 0・2・4・6 cm。100 g にはたらく重力を 1 N として、おもり 1 個の質量を選ぶ（10・20・100・200 g）。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>表から、おもり 2 個で 4 N です。</li><li>1 個あたりの力を求め、100 g ＝ 1 N で質量に直します。</li></ol><div class="m"><div>1 個の重さ ＝ 4 ÷ 2 ＝ 2（N）</div><div>2 N → 200 g</div></div>
+<p class="ans">答え　エ（200 g）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>100 g の物体にはたらく重力 ≒ 1 N。</li><li>フックの法則：ばねの伸びは、引く力の大きさに比例する。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　表の「2」は伸びや力ではなく、おもりの<b>個数</b>にも出てきます。どの段の数字かを確かめます。</p>
+</details></section>
+<section class="q" id="q62">
+<h3>問2　ばねの伸びと仕事<span class="tag">4点</span><span class="tag lvC">余裕があれば</span></h3>
+<p class="cond">図の A は机上のおもりのフックの端、B は何もつるさないばねの下端で、高さの差は 30 cm。① おもりを 1 個つるしたときのばねの伸び、② おもり 1 個を A の高さから「1 個つるしたときの B の高さ」まで持ち上げる仕事を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>4 N で 2 cm 伸びるので、1 個（2 N）では 1 cm 伸びます。</li><li>1 個つるすと、B は 1 cm 下がります。持ち上げる高さは 30 cm ではなく <b>29 cm</b> です。</li><li>仕事の単位 J を使うときは、距離を m に直します。</li></ol><figure><svg viewBox="0 0 340 222" role="img" aria-label="A は机の上のおもりのフックの端。1 個つるすと B は 1 cm 下がる" style="max-width:340px"><line class="s" x1="20" y1="200" x2="320" y2="200"/><line class="aux" x1="40" y1="20" x2="320" y2="20"/><path class="s" d="M120 20 L132 24.3 L108 28.6 L132 32.9 L108 37.1 L132 41.4 L108 45.7 L132 50.0 L108 54.3 L132 58.6 L108 62.9 L132 67.1 L108 71.4 L132 75.7 L120 80"/><circle class="d" cx="120" cy="80" r="4"/><text class="" x="134" y="86" text-anchor="start">B</text><line class="aux" x1="75" y1="80" x2="75" y2="200"/><text class="sm" x="68" y="145" text-anchor="end">30 cm</text><text class="sm" x="120" y="215" text-anchor="middle">何もつるさないとき</text><path class="s" d="M230 20 L242 24.8 L218 29.6 L242 34.4 L218 39.1 L242 43.9 L218 48.7 L242 53.5 L218 58.3 L242 63.1 L218 67.9 L242 72.6 L218 77.4 L242 82.2 L230 87"/><circle class="hlfill" cx="230" cy="87" r="4"/><rect class="f2s" x="218" y="93" width="24" height="18" rx="4"/><line class="hlline" x1="262" y1="200" x2="262" y2="89"/><polygon class="hlfill" points="262,89 265.8,96.0 258.2,96.0"/><text class="hl" x="270" y="150" text-anchor="start">29 cm</text><text class="sm" x="230" y="215" text-anchor="middle">1個つるしたとき</text><rect class="f2s" x="150" y="182" width="24" height="18" rx="4"/><circle class="d" cx="162" cy="180" r="4"/><text class="" x="182" y="178" text-anchor="start">A</text></svg><figcaption>A は机の上のおもりのフックの端。1 個つるすと B は 1 cm 下がる</figcaption></figure><div class="m"><div>伸び ＝ 2 × (2 ÷ 4) ＝ 1（cm）</div><div>高さ ＝ 30 − 1 ＝ 29 cm ＝ 0.29 m</div><div>仕事 ＝ 2 N × 0.29 m ＝ 0.58（J）</div></div><p>② の 0.29 は力を 1 N にした値、29 と 58 は cm のまま計算した値です。</p>
+<p class="ans">答え　① ア（1 cm）　② イ（0.58 J）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>仕事（J）＝ 力（N）× 力の向きに動いた距離（<b>m</b>）</div></div></div>
+<p class="care"><b>間違えやすい点</b>　「ばねが伸びた分だけ、ばねの下端が下がる」ことに気づくかが分かれ目です。この問は ①② が<b>両方合って 4 点</b>です。</p>
+</details></section>
+<section class="q" id="q63">
+<h3>問3　浮力（全員に4点）<span class="tag">4点</span><span class="tag lvZ">全員に加点</span></h3>
+<p class="cond">おもり C・D・E を、ばねばかりにつるして空気中（P）、一部が水中（Q）、全部が水中（浅い R・深い S）で値を読んだ。① C の R での浮力（0.16 か 0.32 N）、② C と浮力が同じおもり（D か E）、③ 浮力は（位置が深い・体積が大きい）ほど大きい。<br><b>この問は設定の誤りのため、受検者全員に 4 点が加点されます。</b>ここでは浮力の考え方の練習として、結果2の表の値を使って解きます。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>浮力は「空気中での値 − 水中での値」です。</li></ol><table><tr><th>ばねばかり（N）</th><th>C</th><th>D</th><th>E</th></tr><tr><td>空気中 P</td><td>2.00</td><td>1.00</td><td>1.00</td></tr><tr><td>浅い R</td><td>1.68</td><td>0.68</td><td>0.84</td></tr><tr><td>深い S</td><td>1.68</td><td>0.68</td><td>0.84</td></tr><tr><td>浮力（P−R）</td><td><b>0.32</b></td><td><b>0.32</b></td><td><b>0.16</b></td></tr></table><p>R と S で値が同じなので、全体が水中なら<b>深さは関係ありません</b>。D と E は重さが同じなのに浮力が違うので、重さではなく<b>体積</b>で決まります。① の 0.16 は E の浮力です。</p><p>正答表では、この問の記号には取り消し線が引かれています。上の記号はこのページで表の値から考えたものです。</p>
+<p class="ans">答え　正答表：全員に 4 点を加点（表の値で考えると ① イ 0.32　② ア おもりD　③ イ 体積が大きい）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>浮力 ＝ 空気中のばねばかりの値 − 水中の値。</li><li>浮力は、水中にある部分の体積が大きいほど大きい。全部しずんだ後は、深くしても変わらない。</li><li>水圧の差（下の面の方が大きい）が浮力になる。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「深いほど水圧が大きい」のは正しいですが、「深いほど浮力が大きい」は誤りです。</p>
+</details></section>
+<section class="q" id="q64">
+<h3>問4　水圧の大きさ（記述）<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">ゴム膜を張った筒を水に入れる。横向きでは左右の膜が同じくらいへこんだ。縦向きでは、下の面の中心 Y が上の面の中心 X より大きくへこんだ。X と Y にはたらく水圧の大きさについて、膜の変化に注目して書く。</p><figure><svg viewBox="0 0 350 198" role="img" aria-label="ゴム膜を張った筒を水に入れたようす" style="max-width:350px"><line class="s" x1="10" y1="30" x2="340" y2="30"/><text class="sm" x="30" y="22" text-anchor="middle">水面</text><path class="s" d="M45 75 H145 M45 135 H145"/><path class="s" d="M45 75 Q75 105 45 135"/><path class="s" d="M145 75 Q115 105 145 135"/><line class="s" x1="95" y1="75" x2="95" y2="10"/><text class="sm" x="95" y="160" text-anchor="middle">横向き：左右同じ</text><path class="s" d="M215 60 V170 M285 60 V170"/><path class="s" d="M215 60 Q250 78 285 60"/><path class="hlline" d="M215 170 Q250 122 285 170"/><line class="s" x1="285" y1="115" x2="305" y2="115"/><line class="s" x1="305" y1="115" x2="305" y2="10"/><circle class="d" cx="250" cy="69" r="3"/><circle class="hlfill" cx="250" cy="146" r="3"/><text class="sm" x="250" y="92" text-anchor="middle">X（浅い）</text><text class="hl sm" x="250" y="134" text-anchor="middle">Y（深い）</text><text class="sm" x="250" y="192" text-anchor="middle">縦向き：下が大きくへこむ</text></svg><figcaption>ゴム膜を張った筒を水に入れたようす</figcaption></figure>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>問題文に左右の例が書かれているので、同じ形の文にします。</li><li>書く要素は 2 つ：① X と Y のへこみ方を比べる、② 水圧の大きさを比べる。都の採点のポイントもこの 2 つです。</li></ol>
+<p class="ans">答え　（例）中心 X より中心 Y の方が<b>大きくへこんだ</b>ので、中心 Y にはたらく<b>水圧の方が大きい</b>ことが分かる。</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>水圧は、深いところほど大きい。</li><li>水圧は、あらゆる向きの面に垂直にはたらく。同じ深さなら同じ大きさ。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「下の方が水圧が大きい」だけでは、膜の変化が抜けます。「X・Y」の両方の名前を使って比べます。</p>
+</details></section>
+<p><a href="index.html">← 教科書一覧</a></p>
+</div></body></html>
