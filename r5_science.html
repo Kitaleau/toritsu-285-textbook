@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>令和5年度 都立高校入試 理科 解説</title>
+<style>
+:root{--bg:#f6f3ec;--surface:#fff;--ink:#26323f;--soft:#5b6472;--line:#e2ddd0;--navy:#1f3a5f;--accent:#c0553b;--f1:rgba(70,140,210,.22);--f2:rgba(225,140,60,.3)}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1f27;--surface:#242a34;--ink:#eceef2;--soft:#a7afbd;--line:#3a4150;--navy:#9dbde6;--accent:#e18a6f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;line-height:1.85;padding-bottom:60px;overflow-wrap:anywhere}
+.wrap{max-width:660px;margin:0 auto;padding:16px}
+a{color:var(--navy)}
+h1{font-size:22px;line-height:1.45;margin:8px 0} h2{font-size:19px;color:var(--navy);border-bottom:2px solid var(--line);margin:32px 0 12px;padding-bottom:4px}
+h3{font-size:16.5px;margin:0 0 6px} h4{font-size:14px;margin:6px 0 0;color:var(--navy)}
+.box,.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.note{border-color:var(--accent);font-size:14.5px}
+.tag{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:10px;padding:0 8px;margin-left:8px;color:var(--soft);vertical-align:middle;font-weight:400}
+.lvA{color:var(--accent);border-color:var(--accent);font-weight:700}
+.cond{margin:4px 0;font-size:14.5px}
+summary{cursor:pointer;color:var(--accent);font-weight:700;padding:8px 0}
+ol,ul{padding-left:22px;margin:8px 0}
+.m{background:var(--bg);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:15px}
+.m div{padding-left:1em;text-indent:-1em}
+.ans{font-weight:700;border:2px solid var(--accent);border-radius:10px;padding:8px 12px}
+.learn{border-left:4px solid var(--navy);padding:2px 0 2px 12px;margin:12px 0;font-size:14.5px}
+.learn p{margin:6px 0}
+.care{font-size:14px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0;line-height:1.6} td,th{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+figure{margin:10px 0;text-align:center} figcaption{font-size:12.5px;color:var(--soft)}
+svg{width:100%;height:auto;overflow:visible}
+.s{stroke:var(--ink);stroke-width:1.6;fill:none} .aux{stroke:var(--soft);stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+.grid{stroke:var(--line);stroke-width:1;fill:none} .thick{stroke:var(--ink);stroke-width:4;fill:none}
+.curve{stroke:var(--navy);stroke-width:1.8;fill:none} .hlline{stroke:var(--accent);stroke-width:2.6;fill:none}
+.d{fill:var(--ink)} .hlfill{fill:var(--accent)} text{fill:var(--ink);font-size:14px} text.sm{font-size:12px} text.hl{fill:var(--accent);font-weight:700}
+.f1{fill:var(--f1)} .f1s{fill:var(--f1);stroke:var(--ink);stroke-width:1.6} .f2s{fill:var(--f2);stroke:var(--ink);stroke-width:1.6}
+</style></head><body><div class="wrap">
+<p><a href="r5.html">← 教科書一覧</a></p>
+<h1>令和5年度 都立高校入試<br>理科 全問解説</h1>
+<div class="box">
+<p>第一次募集の理科（共通問題）の全 25 問を「考え方 → 答え → まとめて覚えること → 間違えやすい点」で解説します。問題文と図は東京都の著作物のため、ここには解くのに必要な条件だけをまとめ、図は描き直しています。<b>問題は<a href="https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/ability_test/problem_and_answer/">東京都教育委員会の公開ページ</a>で見てください。</b></p>
+<p>答えは都の正答表（第一次募集・分割前期）と照らし合わせています。解説は家庭学習用に独自に書いたもので、都の公式の解説ではありません。</p>
+<table><tr><th>大問</th><th>内容</th><th>配点</th></tr><tr><td><a href="#d1">1</a></td><td>小問集合（生物の役割・岩石・バーナー・レンズ・物質・花）</td><td>24</td></tr><tr><td><a href="#d2">2</a></td><td>南極と北極の自由研究（速さ・濃度と密度・染色体・太陽）</td><td>16</td></tr><tr><td><a href="#d3">3</a></td><td>露点と雲（湿度・前線）</td><td>16</td></tr><tr><td><a href="#d4">4</a></td><td>消化・吸収・血液の循環</td><td>12</td></tr><tr><td><a href="#d5">5</a></td><td>水溶液と電流（電離・電気分解）</td><td>16</td></tr><tr><td><a href="#d6">6</a></td><td>電流と回路（抵抗・電力・電力量）</td><td>16</td></tr></table>
+</div>
+<div class="box"><b>点の取り方の目安</b>
+<p>「最優先」の印の問題だけで <b>76点</b> あります。覚えた知識か、短い計算・記述で解ける問題です。次に「次に取りたい」（20点）、最後に「余裕があれば」（4点）の順で取り組みます。印と点数の合計はこの解説の作り手の目安で、都が示したものではありません。</p>
+<p>配点はどの問も 4 点、合計 100 点です。大問2の問2、大問3の問2と問3、大問5の問4は、組になった答えが<b>全部正しいときだけ 4 点</b>です（正答表の注記。全員に加点という意味ではありません）。</p></div>
+<h2 id="d1">大問1　小問集合（24点）</h2>
+<section class="q" id="q11">
+<h3>問1　生産者と消費者<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">エンドウ、サツマイモ、タカ、ツツジ、バッタ、ミミズの 6 種類を、生産者と消費者に分ける。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li><b>生産者</b>は、光合成で無機物から有機物をつくる生物です。エンドウ、サツマイモ、ツツジは植物なので生産者です。</li><li>タカ、バッタ、ミミズは、ほかの生物がつくった有機物を食べて取り入れる<b>消費者</b>です。</li><li>イ・ウ・エは、どれも植物が消費者に入っていたり、動物が生産者に入っていたりします。</li></ol>
+<p class="ans">答え　ア（生産者：エンドウ・サツマイモ・ツツジ／消費者：タカ・バッタ・ミミズ）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>生産者：植物、植物プランクトン。消費者：草食動物・肉食動物。</li><li>分解者：菌類・細菌類や、ミミズなど死がいやふんを食べる土の中の生物。分解者は消費者にふくまれます。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　ミミズは「分解者」と覚えていても、生産者と消費者の 2 つに分けるときは<b>消費者</b>です。</p>
+</details></section>
+<section class="q" id="q12">
+<h3>問2　玄武岩の色とでき方<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">白っぽい岩石 A と黒っぽい岩石 B は、一方が玄武岩、もう一方が花こう岩。玄武岩はどちらで、どのようにできたかを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>玄武岩は<b>黒っぽい</b>、花こう岩は<b>白っぽい</b>岩石です。玄武岩は B なので、ア・イは違います。</li><li>玄武岩は<b>火山岩</b>です。火山岩は地表や地表近くで<b>急に冷えて</b>できます。「ゆっくり冷える」は深成岩の説明なので、ウは違います。</li></ol>
+<p class="ans">答え　エ（玄武岩は岩石 B。マグマが急に冷えて固まった）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th></th><th>火山岩（斑状組織）</th><th>深成岩（等粒状組織）</th></tr><tr><td>でき方</td><td>地表や地表近くで急に冷える</td><td>地下深くでゆっくり冷える</td></tr><tr><td>白っぽい→黒っぽい</td><td>流紋岩・安山岩・玄武岩</td><td>花こう岩・せん緑岩・斑れい岩</td></tr></table><p>語呂の例：「新幹線は、刈り上げ」。<b>しん</b>（深成岩）<b>かん</b>（花こう岩）<b>せん</b>（せん緑岩）<b>は</b>（斑れい岩）、<b>か</b>（火山岩）<b>り</b>（流紋岩）<b>あ</b>（安山岩）<b>げ</b>（玄武岩）。</p></div>
+<p class="care"><b>間違えやすい点</b>　図を見ると、A は大きな結晶がそろった等粒状、B は細かい地に結晶が散らばる斑状です。色だけでなく組織でも確かめられます。</p>
+</details></section>
+<section class="q" id="q13">
+<h3>問3　ガスバーナーの空気調節<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">点火して炎の大きさは合わせたが、空気が足りない。上のねじ A と下のねじ B の、どちらを押さえ、どちらをどの向き（C か D）に回すか。図では C が「開く」向き（上から見て反時計回り）の矢印。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>上のねじ A は<b>空気調節ねじ</b>、下のねじ B は<b>ガス調節ねじ</b>です。</li><li>足りないのは空気だけなので、ガスの量が変わらないように <b>B を押さえて</b>、A を回します。ア・イは押さえる側が逆です。</li><li>ねじは、上から見て<b>反時計回りに回すと開き</b>ます。図では手前の面が右へ動く C の向きです。エの D は閉じる向きです。</li></ol>
+<p class="ans">答え　ウ（B のねじを押さえながら、A のねじを C の向きに回す）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>火をつける順：2 つのねじが閉まっているか確認 → 元栓 → コック → マッチに火 → ガス調節ねじを開く → 空気調節ねじを開く。</li><li>消すときは逆で、空気 → ガス → コック → 元栓。</li><li>オレンジ色の炎は空気不足、青い炎が適正。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　A と B の名前を「<b>上が空気、下がガス</b>」と覚えます。向きは、実際の試験では図の矢印の形を必ず確かめます。</p>
+</details></section>
+<section class="q" id="q14">
+<h3>問4　凸レンズの像<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">物体は、焦点距離の 2 倍の位置より遠くにある。反対側から近づけたスクリーンに像がはっきり映る位置（焦点と 2 倍の位置の間の A 点か、2 倍より外の B 点か）と、像の大きさを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>物体の位置が、焦点距離の 2 倍より<b>外側</b>にあることを図で確かめます。</li><li>このとき実像は、反対側の<b>焦点と 2 倍の位置の間</b>にできるので、A 点です。</li><li>レンズから像までの距離が物体までの距離より短いので、像は物体より<b>小さく</b>なります。</li></ol><figure><svg viewBox="0 0 360 180" role="img" aria-label="物体が 2 倍の位置より遠いと、像は焦点と 2 倍の位置の間にできる" style="max-width:360px"><line class="s" x1="10" y1="100" x2="350" y2="100"/><path class="s" d="M180 30 Q204 100 180 170 Q156 100 180 30"/><circle class="d" cx="60" cy="100" r="3"/><text class="sm" x="60" y="118" text-anchor="middle">2倍の位置</text><circle class="d" cx="120" cy="100" r="3"/><text class="sm" x="120" y="118" text-anchor="middle">焦点</text><circle class="d" cx="240" cy="100" r="3"/><text class="sm" x="254" y="92" text-anchor="middle">焦点</text><circle class="d" cx="300" cy="100" r="3"/><text class="sm" x="314" y="92" text-anchor="middle">2倍の位置</text><line class="s" x1="30" y1="100" x2="30" y2="55"/><polygon class="d" points="30,55 33.8,62.0 26.2,62.0"/><text class="sm" x="30" y="46" text-anchor="middle">物体</text><path class="curve" d="M30 55 H180 L280 130"/><path class="curve" d="M30 55 L280 130"/><line class="hlline" x1="280" y1="100" x2="280" y2="130"/><polygon class="hlfill" points="280,130 276.2,123.0 283.8,123.0"/><text class="hl sm" x="280" y="148" text-anchor="middle">像（小さい・逆さ）</text></svg><figcaption>物体が 2 倍の位置より遠いと、像は焦点と 2 倍の位置の間にできる</figcaption></figure>
+<p class="ans">答え　イ（A 点。像は物体より小さい）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th>物体の位置</th><th>像の位置</th><th>像の大きさ</th></tr><tr><td>2 倍より遠い</td><td>焦点と 2 倍の間</td><td>小さい</td></tr><tr><td>2 倍の位置</td><td>2 倍の位置</td><td>同じ</td></tr><tr><td>2 倍と焦点の間</td><td>2 倍より遠い</td><td>大きい</td></tr><tr><td>焦点より内側</td><td>映らない（虚像が見える）</td><td>大きい</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　物体と像の位置は「片方が遠ければ、もう片方は近い」の関係です。</p>
+</details></section>
+<section class="q" id="q15">
+<h3>問5　化合物と単体<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">二酸化炭素、水、アンモニア、酸素の 4 つを、化合物と単体に分ける。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>化学式を書くと分かります。2 種類以上の元素でできていれば<b>化合物</b>、1 種類だけなら<b>単体</b>です。</li></ol><div class="m"><div>二酸化炭素 CO<sub>2</sub>（炭素と酸素）→ 化合物</div><div>水 H<sub>2</sub>O（水素と酸素）→ 化合物</div><div>アンモニア NH<sub>3</sub>（窒素と水素）→ 化合物</div><div>酸素 O<sub>2</sub>（酸素だけ）→ 単体</div></div>
+<p class="ans">答え　ア（化合物：二酸化炭素・水・アンモニア／単体：酸素）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>単体の例：H<sub>2</sub>、O<sub>2</sub>、N<sub>2</sub>、Cu、Fe。</li><li>化合物の例：H<sub>2</sub>O、CO<sub>2</sub>、NH<sub>3</sub>、NaCl、CuO。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　O<sub>2</sub> は原子が 2 個ありますが、元素は 1 種類なので単体です。原子の<b>数</b>でなく<b>種類</b>を数えます。</p>
+</details></section>
+<section class="q" id="q16">
+<h3>問6　アブラナの花のつくり<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">アブラナの花を外側から順にはずして並べた A（4 枚の細長いもの）、B（4 枚の広いもの）、C（6 本）、D（1 本）の名前を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>花は外側から<b>がく → 花弁 → おしべ → めしべ</b>の順です。はずした順に A、B、C、D なので、そのまま当てはめます。</li><li>ウ・エはがくと花弁が逆、アはおしべとめしべが逆です。</li></ol><figure><svg viewBox="0 0 340 70" role="img" aria-label="アブラナの花のつくり（外側から順）" style="max-width:340px"><rect class="s" x="10" y="20" width="70" height="44" rx="10"/><text class="" x="45" y="40" text-anchor="middle">がく</text><text class="sm" x="45" y="57" text-anchor="middle">4枚</text><line class="s" x1="82" y1="42" x2="93" y2="42"/><polygon class="d" points="93,42 87.7,44.9 87.7,39.1"/><rect class="s" x="95" y="20" width="70" height="44" rx="10"/><text class="" x="130" y="40" text-anchor="middle">花弁</text><text class="sm" x="130" y="57" text-anchor="middle">4枚</text><line class="s" x1="167" y1="42" x2="178" y2="42"/><polygon class="d" points="178,42 172.7,44.9 172.7,39.1"/><rect class="s" x="180" y="20" width="70" height="44" rx="10"/><text class="" x="215" y="40" text-anchor="middle">おしべ</text><text class="sm" x="215" y="57" text-anchor="middle">6本</text><line class="s" x1="252" y1="42" x2="263" y2="42"/><polygon class="d" points="263,42 257.7,44.9 257.7,39.1"/><rect class="hlline" x="265" y="20" width="70" height="44" rx="10"/><text class="" x="300" y="40" text-anchor="middle">めしべ</text><text class="sm" x="300" y="57" text-anchor="middle">1本</text><text class="sm" x="45" y="14" text-anchor="middle">外側</text><text class="sm" x="300" y="14" text-anchor="middle">中心</text></svg><figcaption>アブラナの花のつくり（外側から順）</figcaption></figure>
+<p class="ans">答え　イ（A がく、B 花弁、C おしべ、D めしべ）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>アブラナ：がく 4、花弁 4、おしべ 6、めしべ 1。</li><li>めしべは中心に 1 本。根もとの子房の中に胚珠があります。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　本数も手がかりです。1 本だけのものはめしべです。</p>
+</details></section>
+<h2 id="d2">大問2　南極と北極の自由研究（16点）</h2>
+<section class="q" id="q21">
+<h3>問1　平均の速さ<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">雪上車の模型が 2 m を通過した時刻は 40.4 秒、6 m を通過した時刻は 122.2 秒。この区間の平均の速さを、小数第三位を四捨五入して選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>区間の距離と、区間にかかった時間を<b>引き算</b>で出します。</li></ol><div class="m"><div>距離 ＝ 6 − 2 ＝ 4（m）</div><div>時間 ＝ 122.2 − 40.4 ＝ 81.8（秒）</div><div>速さ ＝ 4 ÷ 81.8 ＝ 0.0488…（m/s）</div><div>小数第三位を四捨五入 → 0.05 m/s</div></div><p>1 m に約 20 秒かかっているので、1 ÷ 20 ＝ 0.05 と見当をつけても確かめられます。</p>
+<p class="ans">答え　イ（0.05 m/s）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>速さ（m/s）＝ 移動した距離（m）÷ かかった時間（s）</div></div></div>
+<p class="care"><b>間違えやすい点</b>　表の時間は「スタートからの時間」です。122.2 秒だけで割らないこと。小数第三位は 0.048… の「8」です。</p>
+</details></section>
+<section class="q" id="q22">
+<h3>問2　海氷のモデル実験<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">3 % の食塩水を上から冷やして凍らせ、表面を除いた氷の濃度は 0.84 % で、この氷は 3 % の食塩水に浮いた。① 100 g あたりの食塩の量は、もとの食塩水の約何 % か（13 % か 28 %）。② 密度が大きいのは食塩水と氷のどちらか。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>100 g にふくまれる食塩の量は、濃度 3 % なら 3 g、0.84 % なら 0.84 g です。</li><li>① は「3 g に対する 0.84 g の割合」です。</li></ol><div class="m"><div>① 0.84 ÷ 3 × 100 ＝ 28（%）</div></div><p>② 液体に<b>浮く</b>ものは、その液体より<b>密度が小さい</b>ものです。氷が浮いたので、密度が大きいのは食塩水の方です。</p>
+<p class="ans">答え　① イ（約28%）　② ア（3 % の食塩水）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>水溶液を凍らせると、先に水が多く凍るので、氷の濃度は低くなる。</li><li>密度（g/cm³）＝ 質量 ÷ 体積。液体より密度が小さい物体は浮き、大きい物体は沈む。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　①② の<b>両方が正しいときだけ 4 点</b>です。「対する」の後ろではなく前にある「3 % の食塩水の食塩の量」が割る数（もと）です。</p>
+</details></section>
+<section class="q" id="q23">
+<h3>問3　細胞分裂と染色体の数<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">カエルの受精卵の染色体を 24 本とする。2 細胞の胚と 4 細胞の胚で、全部の細胞の染色体を合わせた数を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>受精卵が育つときの分裂は<b>体細胞分裂</b>です。分裂の前に染色体が 2 倍に複製されるので、<b>1 個の細胞の染色体の数は 24 本のまま</b>です。</li><li>胚全体では「24 本 × 細胞の数」になります。</li></ol><div class="m"><div>2 細胞：24 × 2 ＝ 48（本）</div><div>4 細胞：24 × 4 ＝ 96（本）</div></div><p>ア・イは分裂で半分になると考えた数、ウは 4 細胞でも増えないと考えた数です。</p>
+<p class="ans">答え　エ（2 細胞で 48 本、4 細胞で 96 本）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>体細胞分裂：分裂の前後で、1 個の細胞の染色体の数は同じ。</li><li>減数分裂：生殖細胞をつくる分裂。染色体の数が半分になる。</li><li>受精卵から細胞分裂をくり返して体ができる過程を発生という。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　聞かれているのは「1 個の細胞」ではなく「<b>胚全体の合計</b>」です。</p>
+</details></section>
+<section class="q" id="q24">
+<h3>問4　白夜の太陽の動きと夏至の位置<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">太陽が一日中沈まない日に、北極付近で北の空の連続写真を撮った。太陽は左向き X か右向き Y のどちらに動いたか。また公転の図の A・B のうち、日本が夏至になる地球の位置はどちらか（写真は A の位置で撮影）。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>北の空の天体は、天の北極を中心に<b>反時計回り</b>に動いて見えます。</li><li>地平線に近い低いところを通るときは、<b>左（西）から右（東）</b>へ動くので、Y です。</li></ol><figure><svg viewBox="0 0 350 176" role="img" aria-label="北の空を向いて見たようす。星や太陽は反時計回りに動く" style="max-width:350px"><line class="s" x1="10" y1="150" x2="340" y2="150"/><text class="hl" x="175" y="170" text-anchor="middle">北</text><text class="sm" x="40" y="170" text-anchor="middle">西（左）</text><text class="sm" x="310" y="170" text-anchor="middle">東（右）</text><circle class="d" cx="175" cy="40" r="4"/><text class="sm" x="184" y="36" text-anchor="start">天の北極（北極星の近く）</text><path class="aux" d="M75 40 A100 100 0 0 0 275 40"/><line class="hlline" x1="140" y1="134" x2="215" y2="134"/><polygon class="hlfill" points="215,134 208.0,137.8 208.0,130.2"/><text class="sm" x="175" y="122" text-anchor="middle">低いところでは西→東</text><circle class="hlfill" cx="175" cy="140" r="7"/></svg><figcaption>北の空を向いて見たようす。星や太陽は反時計回りに動く</figcaption></figure><p>太陽が一日中沈まないのは、北極が太陽の方へ傾いているとき、つまり北半球の夏です。問題文のとおり、その位置は A です。日本も北半球なので、A が夏至です。</p><figure><svg viewBox="0 0 350 164" role="img" aria-label="地軸の傾く向きは同じ。A では北極側が太陽の方へ傾く" style="max-width:350px"><circle class="hlfill" cx="175" cy="90" r="18"/><text class="sm" x="175" y="126" text-anchor="middle">太陽</text><circle class="s" cx="55" cy="90" r="30"/><line class="curve" x1="35" y1="132" x2="75" y2="48"/><text class="sm" x="79" y="44" text-anchor="middle">北極</text><text class="sm" x="55" y="156" text-anchor="middle">A：日本は夏至</text><circle class="s" cx="295" cy="90" r="30"/><line class="curve" x1="275" y1="132" x2="315" y2="48"/><text class="sm" x="319" y="44" text-anchor="middle">北極</text><text class="sm" x="295" y="156" text-anchor="middle">B：日本は冬至</text></svg><figcaption>地軸の傾く向きは同じ。A では北極側が太陽の方へ傾く</figcaption></figure>
+<p class="ans">答え　ウ（太陽は Y の向き。日本の夏至は A の位置）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>北の空：反時計回り。南の空：東→南→西（時計回り）。</li><li>地軸を傾けたまま公転するので、季節ができる。北極側が太陽に傾く位置が、北半球の夏至。</li><li>北極付近で夏に太陽が沈まない現象を白夜という。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「太陽は東から西」は<b>南の空</b>で覚えた動きです。北の空の下の方では、左から右（西から東）になります。</p>
+</details></section>
+<h2 id="d3">大問3　露点と雲（16点）</h2>
+<section class="q" id="q31">
+<h3>問1　少しずつ冷やす理由（記述）<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">金属製のコップの水に氷水を少しずつ加えて、表面の温度をゆっくり下げるのはなぜか、簡単に書く。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>この実験で知りたいのは<b>露点</b>、つまり水滴が付き始める温度です。</li><li>急に冷やすと、水滴に気づいたときには温度が露点より下がりすぎてしまいます。</li><li>都の採点のポイントは「水滴が付き始める瞬間の温度を読み取る」ことと「正確に読み取る」ことの 2 つです。</li></ol>
+<p class="ans">答え　（例）水滴が付き始めるときの水温を正確に測るため。</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>露点：空気を冷やしたとき、水蒸気が水滴に変わり始める温度。</li><li>金属のコップを使うのは、熱を伝えやすく、水温と表面の温度がほぼ同じになるから。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「水滴が付くようにするため」では理由になりません。「<b>付き始める温度</b>」と「<b>正確に</b>」を入れます。部分点の基準は学校ごとに決まります。</p>
+</details></section>
+<section class="q" id="q32">
+<h3>問2　湿度と水蒸気の量<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">室温は午前10時も午後6時も 17.0 ℃。露点は午前10時が 16.2 ℃、午後6時が 12.8 ℃。① 午前10時の湿度（約76 % か約95 %）、② 1 m³ の水蒸気が多いのはどちらの時刻か。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>グラフから、露点 16.2 ℃の飽和水蒸気量（＝実際の水蒸気量）は約 13.8 g/m³ です。</li><li>室温 17.0 ℃の飽和水蒸気量は約 14.5 g/m³ です。</li></ol><div class="m"><div>湿度 ＝ 13.8 ÷ 14.5 × 100 ≒ 95（%）</div></div><p>約 76 % は、午後6時の値（約 11.1〜11.2 ÷ 14.5）にあたります。② 露点が高いほど水蒸気が多いので、露点 16.2 ℃の<b>午前10時</b>です。</p><figure><svg viewBox="0 0 340 236" role="img" aria-label="飽和水蒸気量のグラフ（解説用の概略）" style="max-width:340px"><line class="grid" x1="50" y1="200" x2="322" y2="200"/><text class="sm" x="44" y="204" text-anchor="end">9</text><line class="grid" x1="50" y1="174" x2="322" y2="174"/><text class="sm" x="44" y="178" text-anchor="end">10</text><line class="grid" x1="50" y1="148" x2="322" y2="148"/><text class="sm" x="44" y="152" text-anchor="end">11</text><line class="grid" x1="50" y1="122" x2="322" y2="122"/><text class="sm" x="44" y="126" text-anchor="end">12</text><line class="grid" x1="50" y1="96" x2="322" y2="96"/><text class="sm" x="44" y="100" text-anchor="end">13</text><line class="grid" x1="50" y1="70" x2="322" y2="70"/><text class="sm" x="44" y="74" text-anchor="end">14</text><line class="grid" x1="50" y1="44" x2="322" y2="44"/><text class="sm" x="44" y="48" text-anchor="end">15</text><line class="grid" x1="50" y1="28.400000000000006" x2="50" y2="200"/><text class="sm" x="50" y="216" text-anchor="middle">10</text><line class="grid" x1="84" y1="28.400000000000006" x2="84" y2="200"/><text class="sm" x="84" y="216" text-anchor="middle">11</text><line class="grid" x1="118" y1="28.400000000000006" x2="118" y2="200"/><text class="sm" x="118" y="216" text-anchor="middle">12</text><line class="grid" x1="152" y1="28.400000000000006" x2="152" y2="200"/><text class="sm" x="152" y="216" text-anchor="middle">13</text><line class="grid" x1="186" y1="28.400000000000006" x2="186" y2="200"/><text class="sm" x="186" y="216" text-anchor="middle">14</text><line class="grid" x1="220" y1="28.400000000000006" x2="220" y2="200"/><text class="sm" x="220" y="216" text-anchor="middle">15</text><line class="grid" x1="254" y1="28.400000000000006" x2="254" y2="200"/><text class="sm" x="254" y="216" text-anchor="middle">16</text><line class="grid" x1="288" y1="28.400000000000006" x2="288" y2="200"/><text class="sm" x="288" y="216" text-anchor="middle">17</text><line class="grid" x1="322" y1="28.400000000000006" x2="322" y2="200"/><text class="sm" x="322" y="216" text-anchor="middle">18</text><polyline class="curve" points="50,189.6 84,174.0 118,155.8 152,137.6 186,119.4 220,101.2 254,80.4 288,57.0 322,33.6"/><line class="aux" x1="145.20000000000002" y1="141.5" x2="145.20000000000002" y2="200"/><circle class="hlfill" cx="145.2" cy="141.5" r="4"/><line class="aux" x1="260.79999999999995" y1="75.19999999999999" x2="260.79999999999995" y2="200"/><circle class="hlfill" cx="260.8" cy="75.2" r="4"/><line class="aux" x1="288" y1="57.0" x2="288" y2="200"/><circle class="hlfill" cx="288" cy="57.0" r="4"/><text class="sm" x="153.20000000000002" y="155.5" text-anchor="start">約11.2（午後6時）</text><text class="sm" x="252.79999999999995" y="69.19999999999999" text-anchor="end">約13.8（午前10時）</text><text class="sm" x="280" y="45.0" text-anchor="end">約14.5（17℃の飽和）</text><text class="sm" x="30" y="28" text-anchor="middle">g/m³</text><text class="sm" x="322" y="232" text-anchor="end">気温（℃）</text></svg><figcaption>飽和水蒸気量のグラフ（解説用の概略）</figcaption></figure>
+<p class="ans">答え　① イ（約95%）　② ア（午前10時の空気）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>湿度（%）＝ 1 m³ 中の水蒸気量 ÷ その気温の飽和水蒸気量 × 100</div><div>水蒸気量 ＝ 露点での飽和水蒸気量</div></div></div>
+<p class="care"><b>間違えやすい点</b>　割られる数は<b>露点</b>のところ、割る数は<b>室温</b>のところで読みます。①② の<b>両方が正しいときだけ 4 点</b>です。</p>
+</details></section>
+<section class="q" id="q33">
+<h3>問3　注射器で雲をつくる実験<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">丸底フラスコにつないだ注射器のピストンをすばやく引くと、中がくもり、温度が 26.9 ℃から 26.7 ℃になった。空気の変化（膨張・収縮）、気圧（上がる・下がる）、温度（上がる・下がる）、水の変化を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>ピストンを引くと、空気が入れる体積が増えるので、空気は<b>膨張</b>します。</li><li>同じ量の空気が広い場所に広がるので、<b>気圧は下がり</b>ます。</li><li>膨張した空気は<b>温度が下がり</b>ます（結果でも 26.9 → 26.7 ℃）。</li><li>露点より低くなると、<b>水蒸気が水滴</b>になってくもります。線香のけむりは、水滴ができるときの芯になります。</li></ol>
+<p class="ans">答え　① ア（膨張）　② イ（下がる）　③ イ（下がり）　④ ア（水蒸気が水滴）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>雲のでき方：空気が上昇 → まわりの気圧が低い → 膨張 → 温度が下がる → 露点以下 → 水滴や氷の粒。</li><li>ピストンを押すと逆になり、温度が上がってくもりが消える。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　①〜④ が<b>全部正しいときだけ 4 点</b>です。ぬるま湯でぬらすのは水蒸気を増やすため、けむりは水滴の芯にするためです。</p>
+</details></section>
+<section class="q" id="q34">
+<h3>問4　寒冷前線の通過<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">朝の 3 時間で雨が降り始め、気温が急に下がり、風が南寄りから北寄りに変わった（寒冷前線の通過）。前線のしくみと、発達した雲による雨の降り方を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>寒冷前線では、<b>寒気が暖気の下にもぐりこみ、押し上げます</b>。「暖気が寒気の上にはい上がる」は温暖前線なので、ア・イは違います。</li><li>押し上げられた暖気は急に上昇するので、<b>積乱雲</b>が発達し、せまい範囲に<b>短時間の強い雨</b>が降ります。ウは雨の降り方が違います。</li></ol><figure><svg viewBox="0 0 350 180" role="img" aria-label="寒冷前線の断面。寒気が暖気の下にもぐりこみ、押し上げる" style="max-width:350px"><line class="s" x1="10" y1="150" x2="340" y2="150"/><path class="f1" d="M10 40 Q150 55 210 150 L10 150 Z"/><path class="s" d="M210 150 Q150 55 10 40"/><text class="" x="70" y="120" text-anchor="middle">寒気</text><text class="hl" x="280" y="120" text-anchor="middle">暖気</text><line class="s" x1="95" y1="135" x2="160" y2="135"/><polygon class="d" points="160,135 153.0,138.8 153.0,131.2"/><line class="hlline" x1="230" y1="140" x2="185" y2="55"/><polygon class="hlfill" points="185,55 191.7,59.4 184.9,63.0"/><path class="s" d="M140 45 q-8 -24 20 -22 q8 -22 32 -6 q28 -2 16 28 z"/><text class="sm" x="172" y="172" text-anchor="middle">進む向き →　　せまい範囲に強い雨</text></svg><figcaption>寒冷前線の断面。寒気が暖気の下にもぐりこみ、押し上げる</figcaption></figure>
+<p class="ans">答え　エ（寒気が暖気を押し上げる。短時間に強い雨を降らせる雲）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th></th><th>寒冷前線</th><th>温暖前線</th></tr><tr><td>動き</td><td>寒気が暖気を押し上げる</td><td>暖気が寒気の上にはい上がる</td></tr><tr><td>雲と雨</td><td>積乱雲、強い雨が短時間</td><td>乱層雲、おだやかな雨が長時間</td></tr><tr><td>通過後</td><td>気温が下がる・北寄りの風</td><td>気温が上がる・南寄りの風</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　前線の名前は問題文に書いてあります。気温の下がり方と風向きが寒冷前線の特徴と合うことも確かめましょう。</p>
+</details></section>
+<h2 id="d4">大問4　消化と吸収（12点）</h2>
+<section class="q" id="q41">
+<h3>問1　だ液の実験<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">デンプン溶液に、A・C はだ液、B・D は水を加えて約 40 ℃で 10 分。ヨウ素液：A は変化なし、B は青紫色。ベネジクト液で加熱：C は赤褐色、D は変化なし。だ液のはたらきを、正しい比較と結論の組で選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>比べるときは、<b>調べる液（試薬）が同じで、だ液の有無だけが違う</b>組を選びます。ヨウ素液は A と B、ベネジクト液は C と D です。イ・エの「A と D」「B と C」は比べられません。</li><li>A と B：だ液を入れた方だけデンプンがなくなった → デンプンを<b>デンプンではないもの</b>にする。</li><li>C と D：だ液を入れた方だけ糖があった → デンプンを<b>ブドウ糖がいくつか結合した糖</b>にする。アミノ酸はタンパク質が分解されたものなので、アは違います。</li></ol><table><tr><th></th><th>だ液あり</th><th>水</th></tr><tr><td>ヨウ素液</td><td>A：変化なし（デンプンがない）</td><td>B：青紫色（デンプンがある）</td></tr><tr><td>ベネジクト液（加熱）</td><td>C：赤褐色（糖がある）</td><td>D：変化なし（糖がない）</td></tr></table>
+<p class="ans">答え　ウ（AとBの比較でデンプンがなくなること、CとDの比較でブドウ糖がいくつか結合した糖ができることが分かる）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>だ液の消化酵素はアミラーゼ。デンプンを分解する。</li><li>ヨウ素液はデンプンで青紫色。ベネジクト液は、加熱すると麦芽糖やブドウ糖などで赤褐色。</li><li>水を入れた試験管は対照実験。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　沸騰石は、急に沸き立つのを防ぐために入れます。試験管の記号は、表に整理してから比べると取り違えません。</p>
+</details></section>
+<section class="q" id="q42">
+<h3>問2　柔毛での吸収<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">ブドウ糖、アミノ酸、脂肪酸、モノグリセリドのうち、柔毛から毛細血管に入るものと、吸収後に再び結合してリンパ管に入るものの組を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>水に溶けやすい<b>ブドウ糖とアミノ酸</b>は、<b>毛細血管</b>に入ります。</li><li><b>脂肪酸とモノグリセリド</b>は、柔毛の中で再び脂肪になり、<b>リンパ管</b>に入ります。</li><li>ア・イ・ウは、この 2 組が混ざっています。</li></ol>
+<p class="ans">答え　エ（ブドウ糖とアミノ酸は毛細血管へ。脂肪酸とモノグリセリドは結合してリンパ管へ）</p>
+<div class="learn"><b>まとめて覚えること</b><table><tr><th>食べた養分</th><th>消化後の形</th><th>入る先</th></tr><tr><td>デンプン</td><td>ブドウ糖</td><td>毛細血管 → 肝臓</td></tr><tr><td>タンパク質</td><td>アミノ酸</td><td>毛細血管 → 肝臓</td></tr><tr><td>脂肪</td><td>脂肪酸とモノグリセリド</td><td>再び脂肪になり → リンパ管</td></tr></table></div>
+<p class="care"><b>間違えやすい点</b>　「脂肪の仲間だけがリンパ管」と覚えます。</p>
+</details></section>
+<section class="q" id="q43">
+<h3>問3　血液の循環と細胞の呼吸<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">血液の循環の図で、A は小腸と肝臓をつなぐ血管、B は小腸をはさんで反対側の血管。吸収した養分の濃度が高いのはどちらか。また、細胞が養分からエネルギーを取り出すときに使う物質は酸素か二酸化炭素か。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>小腸の毛細血管で吸収した養分は、血液にのって<b>肝臓へ</b>向かいます。小腸から肝臓へ向かう血管 <b>A</b> が濃度の高い場所です。B は養分を吸収する前の血液が小腸へ入る側です。</li><li>細胞は、養分と<b>酸素</b>からエネルギーを取り出し、二酸化炭素と水を出します。二酸化炭素は使う物質ではなく、できる物質です。</li></ol><figure><svg viewBox="0 0 370 184" role="img" aria-label="小腸で吸収した養分は、まず肝臓へ運ばれる（模式図）" style="max-width:370px"><rect class="s" x="30" y="20" width="110" height="34" rx="8"/><text class="" x="85" y="42" text-anchor="middle">心臓</text><rect class="s" x="210" y="20" width="110" height="34" rx="8"/><text class="" x="265" y="42" text-anchor="middle">全身へ</text><rect class="s" x="30" y="120" width="110" height="34" rx="8"/><text class="" x="85" y="142" text-anchor="middle">肝臓</text><rect class="f2s" x="210" y="120" width="110" height="34" rx="8"/><text class="" x="265" y="142" text-anchor="middle">小腸</text><line class="s" x1="140" y1="37" x2="208" y2="37"/><polygon class="d" points="208,37 201.0,40.8 201.0,33.2"/><line class="s" x1="265" y1="56" x2="265" y2="118"/><polygon class="d" points="265,118 261.2,111.0 268.8,111.0"/><text class="sm" x="273" y="92" text-anchor="start">B（小腸へ入る）</text><line class="hlline" x1="208" y1="137" x2="142" y2="137"/><polygon class="hlfill" points="142,137 149.0,133.2 149.0,140.8"/><text class="hl" x="175" y="128" text-anchor="middle">A</text><text class="sm" x="175" y="176" text-anchor="middle">A：小腸から肝臓へ向かう血管</text><line class="s" x1="85" y1="118" x2="85" y2="56"/><polygon class="d" points="85,56 88.8,63.0 81.2,63.0"/></svg><figcaption>小腸で吸収した養分は、まず肝臓へ運ばれる（模式図）</figcaption></figure><div class="m"><div>養分 ＋ 酸素 → 二酸化炭素 ＋ 水 ＋ エネルギー</div></div>
+<p class="ans">答え　ア（A。使う物質は酸素）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>小腸から肝臓へ向かう血管を門脈という。食後にブドウ糖が最も多い血液が流れる。</li><li>このはたらきを細胞の呼吸（細胞呼吸）という。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　図の矢印（血液の流れ）の向きをたどって、A が「小腸を通った<b>後</b>」であることを確かめます。</p>
+</details></section>
+<h2 id="d5">大問5　水溶液と電流（16点）</h2>
+<section class="q" id="q51">
+<h3>問1　塩化銅の電離のモデル<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">黒丸を陽イオン 1 個、白丸を陰イオン 1 個とする。塩化銅が水に溶けて分かれたようすを表すモデルを、5 つの図から選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>塩化銅は次のように電離します。陽イオンと陰イオンの数の比は <b>1：2</b> です。</li></ol><div class="m"><div>CuCl<sub>2</sub> → Cu<sup>2+</sup> ＋ 2Cl<sup>−</sup></div></div><p>イオンは<b>ばらばらに</b>散らばるので、丸がくっついているイ・エは違います。残りのうち、黒：白が 1：1 のウ、2：1 のオも違い、1：2 のアが正解です。</p>
+<p class="ans">答え　ア（黒 2 個と白 4 個が、ばらばらに散らばっている）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>電離：電解質が水に溶けて陽イオンと陰イオンに分かれること。</li><li>NaCl → Na<sup>+</sup> ＋ Cl<sup>−</sup>、NaOH → Na<sup>+</sup> ＋ OH<sup>−</sup>、HCl → H<sup>+</sup> ＋ Cl<sup>−</sup>。</li><li>水溶液全体では、＋ の電気の合計と − の電気の合計が等しい。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　化学式 CuCl<sub>2</sub> の小さい 2 は、塩素が 2 個ということです。</p>
+</details></section>
+<section class="q" id="q52">
+<h3>問2　電極と電流の向き<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">塩化銅水溶液に電流を流すと、電極 A に赤い金属が付いた。A は陽極か陰極か。また導線に示した矢印 C（B から電源の方へ）と D（電源から B の方へ）の、どちらが電流の向きか。</p><figure><svg viewBox="0 0 340 222" role="img" aria-label="A は電源の − 極、B は ＋ 極につながる" style="max-width:340px"><path class="s" d="M70 75 V195 H270 V75"/><line class="aux" x1="70" y1="97" x2="270" y2="97"/><rect class="d" x="105" y="65" width="14" height="110" rx="0"/><rect class="d" x="221" y="65" width="14" height="110" rx="0"/><path class="s" d="M112 65 V20 H150"/><path class="s" d="M228 65 V20 H190"/><rect class="s" x="150" y="8" width="40" height="24" rx="4"/><text class="" x="160" y="25" text-anchor="middle">−</text><text class="" x="180" y="25" text-anchor="middle">＋</text><text class="" x="96" y="62" text-anchor="end">A</text><text class="" x="244" y="62" text-anchor="start">B</text><text class="sm" x="170" y="214" text-anchor="middle">塩化銅水溶液</text></svg><figcaption>A は電源の − 極、B は ＋ 極につながる</figcaption></figure>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>A に付いた赤い物質は<b>銅</b>です。銅イオン Cu<sup>2+</sup> は ＋ の電気を帯びているので、引き寄せる A は<b>陰極</b>（電源の − 極側）です。</li><li>電流は電源の <b>＋ 極から出て</b>、導線を通り、陽極 B へ向かいます。下の導線は ＋ 極と B をつないでいるので、向きは <b>D</b> です。</li></ol><figure><svg viewBox="0 0 340 222" role="img" aria-label="A は電源の − 極、B は ＋ 極につながる。電流は ＋ 極から B へ向かう" style="max-width:340px"><path class="s" d="M70 75 V195 H270 V75"/><line class="aux" x1="70" y1="97" x2="270" y2="97"/><rect class="d" x="105" y="65" width="14" height="110" rx="0"/><rect class="d" x="221" y="65" width="14" height="110" rx="0"/><path class="s" d="M112 65 V20 H150"/><path class="s" d="M228 65 V20 H190"/><rect class="s" x="150" y="8" width="40" height="24" rx="4"/><text class="" x="160" y="25" text-anchor="middle">−</text><text class="" x="180" y="25" text-anchor="middle">＋</text><text class="" x="96" y="62" text-anchor="end">A</text><text class="" x="244" y="62" text-anchor="start">B</text><text class="sm" x="170" y="214" text-anchor="middle">塩化銅水溶液</text><line class="hlline" x1="196" y1="20" x2="222" y2="20"/><polygon class="hlfill" points="222,20 215.0,23.8 215.0,16.2"/><text class="hl sm" x="212" y="12" text-anchor="middle">電流</text><text class="hl" x="166" y="120" text-anchor="middle">Cu²⁺</text><line class="hlline" x1="148" y1="125" x2="123" y2="125"/><polygon class="hlfill" points="123,125 130.0,121.2 130.0,128.8"/><text class="" x="170" y="158" text-anchor="middle">Cl⁻</text><line class="s" x1="190" y1="163" x2="217" y2="163"/><polygon class="d" points="217,163 210.0,166.8 210.0,159.2"/><text class="sm" x="62" y="150" text-anchor="end">銅が付く</text><text class="sm" x="278" y="150" text-anchor="start">塩素</text></svg><figcaption>A は電源の − 極、B は ＋ 極につながる。電流は ＋ 極から B へ向かう</figcaption></figure>
+<p class="ans">答え　エ（A は陰極。電流の向きは D）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>陰極（−極につないだ方）：陽イオンが集まる。陽極（＋極につないだ方）：陰イオンが集まる。</li><li>電流の向きは ＋ 極 → 導線 → − 極。電子の移動はその逆。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　導線がどの端子につながっているかを、指でたどって確かめます。矢印の左右だけで決めないこと。</p>
+</details></section>
+<section class="q" id="q53">
+<h3>問3　塩素が発生するしくみ<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">電極 B の近くで刺激臭の気体が出るしくみ。塩化物イオンは電子を「放出する・受け取る」のどちらで、塩素原子は「1 個のまま・2 個結び付いて分子」のどちらで出るかを選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>塩化物イオン Cl<sup>−</sup> は、原子が電子を 1 個<b>受け取った</b>状態です。原子にもどるには、電子を<b>放出</b>します。</li><li>塩素の気体は、原子 2 個が結び付いた<b>分子 Cl<sub>2</sub></b> です。</li></ol><div class="m"><div>陽極：2Cl<sup>−</sup> → Cl<sub>2</sub> ＋ 2e<sup>−</sup></div><div>陰極：Cu<sup>2+</sup> ＋ 2e<sup>−</sup> → Cu</div></div>
+<p class="ans">答え　イ（電子を放出し（失い）、2 個結び付いて分子になる）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>陽イオンは電子を失ってできる。陰イオンは電子を受け取ってできる。</li><li>塩素の性質：刺激臭、漂白作用、水に溶けやすい、空気より重い。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　「− のイオンが原子にもどる」には、余分な − （電子）を手放すと考えます。</p>
+</details></section>
+<section class="q" id="q54">
+<h3>問4　イオンの数の変化<span class="tag">4点</span><span class="tag lvB">次に取りたい</span></h3>
+<p class="cond">電流を流した時間と、① 塩化銅水溶液の銅イオンの数、② 水酸化ナトリウム水溶液のナトリウムイオンの数の変化を、「増える・減る・変わらない」の棒グラフから選ぶ。水酸化ナトリウム水溶液では、両方の電極から気体が出て、電極には何も付かなかった。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>① 銅イオンは陰極で銅になって電極に付くので、水溶液の中では<b>減っていきます</b>。</li><li>② 水酸化ナトリウム水溶液で出る気体は水素と酸素で、分解されているのは<b>水</b>です。ナトリウムイオンは電極に付きも変化もしないので、数は<b>変わりません</b>。</li></ol><figure><svg viewBox="0 0 350 130" role="img" aria-label="縦はイオンの数、横は電流を流した時間" style="max-width:350px"><line class="s" x1="15" y1="15" x2="15" y2="90"/><line class="s" x1="15" y1="90" x2="165" y2="90"/><rect class="d" x="40" y="30" width="16" height="60" rx="0"/><text class="sm" x="48" y="105" text-anchor="middle">1分</text><rect class="d" x="82" y="50" width="16" height="40" rx="0"/><text class="sm" x="90" y="105" text-anchor="middle">2分</text><rect class="d" x="124" y="70" width="16" height="20" rx="0"/><text class="sm" x="132" y="105" text-anchor="middle">3分</text><text class="sm" x="90" y="124" text-anchor="middle">銅イオン：減る</text><line class="s" x1="190" y1="15" x2="190" y2="90"/><line class="s" x1="190" y1="90" x2="340" y2="90"/><rect class="d" x="215" y="50" width="16" height="40" rx="0"/><text class="sm" x="223" y="105" text-anchor="middle">1分</text><rect class="d" x="257" y="50" width="16" height="40" rx="0"/><text class="sm" x="265" y="105" text-anchor="middle">2分</text><rect class="d" x="299" y="50" width="16" height="40" rx="0"/><text class="sm" x="307" y="105" text-anchor="middle">3分</text><text class="sm" x="265" y="124" text-anchor="middle">ナトリウムイオン：変わらない</text></svg><figcaption>縦はイオンの数、横は電流を流した時間</figcaption></figure><div class="m"><div>2H<sub>2</sub>O → 2H<sub>2</sub> ＋ O<sub>2</sub></div></div>
+<p class="ans">答え　① イ（減る）　② ウ（変わらない）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>水の電気分解：陰極に水素、陽極に酸素が、体積 2：1 で出る。</li><li>水酸化ナトリウムを加えるのは、電流を流れやすくするため。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　①② の<b>両方が正しいときだけ 4 点</b>です。「電流を流すとどのイオンも減る」と思いこまないこと。</p>
+</details></section>
+<h2 id="d6">大問6　電流と回路（16点）</h2>
+<div class="box"><b>実験の条件</b><p>抵抗器 X は 5 Ω、Y は 20 Ω。図1は X と Y の並列回路、図2は直列回路。電源の電圧を 1.0〜5.0 V に変えて電流を測った。結果のグラフは、5.0 V のとき並列で 1.25 A、直列で 0.20 A。</p><figure><svg viewBox="0 0 350 172" role="img" aria-label="実験の 2 つの回路（電流計・電圧計・スイッチは省略）" style="max-width:350px"><path class="s" d="M55 100 H15 V30 H75 M91 30 H155 V100 H115 M55 75 V130 M115 75 V130 M55 75 H115 M55 130 H115"/><line class="s" x1="75" y1="17" x2="75" y2="43"/><line class="thick" x1="91" y1="23" x2="91" y2="37"/><rect class="s" style="fill:var(--surface)" x="55" y="63" width="60" height="24" rx="4"/><text class="sm" x="85" y="79" text-anchor="middle">X 5Ω</text><rect class="s" style="fill:var(--surface)" x="55" y="118" width="60" height="24" rx="4"/><text class="sm" x="85" y="134" text-anchor="middle">Y 20Ω</text><circle class="d" cx="55" cy="100" r="3"/><circle class="d" cx="115" cy="100" r="3"/><text class="sm" x="85" y="165" text-anchor="middle">図1：並列（全体 4Ω）</text><path class="s" d="M205 100 H195 V30 H255 M271 30 H335 V100 H325"/><line class="s" x1="255" y1="17" x2="255" y2="43"/><line class="thick" x1="271" y1="23" x2="271" y2="37"/><rect class="s" style="fill:var(--surface)" x="205" y="88" width="60" height="24" rx="4"/><text class="sm" x="235" y="104" text-anchor="middle">X 5Ω</text><rect class="s" style="fill:var(--surface)" x="265" y="88" width="60" height="24" rx="4"/><text class="sm" x="295" y="104" text-anchor="middle">Y 20Ω</text><text class="sm" x="265" y="165" text-anchor="middle">図2：直列（全体 25Ω）</text></svg><figcaption>実験の 2 つの回路（電流計・電圧計・スイッチは省略）</figcaption></figure><figure><svg viewBox="0 0 340 236" role="img" aria-label="傾きが急なほど電流が流れやすい（抵抗が小さい）" style="max-width:340px"><line class="grid" x1="50" y1="200" x2="310" y2="200"/><text class="sm" x="44" y="204" text-anchor="end">0</text><line class="grid" x1="50" y1="168.75" x2="310" y2="168.75"/><text class="sm" x="44" y="172.75" text-anchor="end">0.25</text><line class="grid" x1="50" y1="137.5" x2="310" y2="137.5"/><text class="sm" x="44" y="141.5" text-anchor="end">0.5</text><line class="grid" x1="50" y1="106.25" x2="310" y2="106.25"/><text class="sm" x="44" y="110.25" text-anchor="end">0.75</text><line class="grid" x1="50" y1="75.0" x2="310" y2="75.0"/><text class="sm" x="44" y="79.0" text-anchor="end">1</text><line class="grid" x1="50" y1="43.75" x2="310" y2="43.75"/><text class="sm" x="44" y="47.75" text-anchor="end">1.25</text><line class="grid" x1="50" y1="25.0" x2="50" y2="200"/><text class="sm" x="50" y="216" text-anchor="middle">0</text><line class="grid" x1="102" y1="25.0" x2="102" y2="200"/><text class="sm" x="102" y="216" text-anchor="middle">1</text><line class="grid" x1="154" y1="25.0" x2="154" y2="200"/><text class="sm" x="154" y="216" text-anchor="middle">2</text><line class="grid" x1="206" y1="25.0" x2="206" y2="200"/><text class="sm" x="206" y="216" text-anchor="middle">3</text><line class="grid" x1="258" y1="25.0" x2="258" y2="200"/><text class="sm" x="258" y="216" text-anchor="middle">4</text><line class="grid" x1="310" y1="25.0" x2="310" y2="200"/><text class="sm" x="310" y="216" text-anchor="middle">5</text><line class="curve" x1="50" y1="200" x2="310" y2="43.75"/><line class="hlline" x1="50" y1="200" x2="310" y2="175.0"/><text class="sm" x="226.79999999999998" y="68.75" text-anchor="middle">並列</text><text class="hl sm" x="268.4" y="162.5" text-anchor="middle">直列</text><text class="sm" x="30" y="17.0" text-anchor="middle">電流（A）</text><text class="sm" x="310" y="232" text-anchor="end">電圧（V）</text></svg><figcaption>傾きが急なほど電流が流れやすい（抵抗が小さい）</figcaption></figure></div>
+<section class="q" id="q61">
+<h3>問1　電流が大きい抵抗器と回路<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">同じ電圧のとき電流が大きいのは、並列回路の中の X と Y のどちらか。また図1（並列）と図2（直列）の回路のどちらか。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>同じ電圧なら、<b>抵抗が小さい</b>ほど電流が大きくなります。5 Ω の X の方が、20 Ω の Y より大きい電流が流れます。</li><li>グラフで傾きが急な方は実験の (2)、つまり図1の並列回路です。直列の図2は電流がずっと小さいです。</li></ol>
+<p class="ans">答え　ア（抵抗器 X、図1の回路）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>オームの法則：電流（A）＝ 電圧（V）÷ 抵抗（Ω）</div></div></div>
+<p class="care"><b>間違えやすい点</b>　抵抗の数値が大きい方が「電流が大きい」と勘違いしないこと。抵抗は電流の<b>流れにくさ</b>です。</p>
+</details></section>
+<section class="q" id="q62">
+<h3>問2　抵抗の大小<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">A：抵抗器 X の抵抗。B：X と Y を並列にした全体の抵抗。C：直列にした全体の抵抗。大小の関係を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>数値で確かめます。並列はグラフの 5.0 V・1.25 A、直列は 5.0 V・0.20 A を使います。</li></ol><div class="m"><div>A ＝ 5（Ω）</div><div>B ＝ 5.0 ÷ 1.25 ＝ 4（Ω）</div><div>C ＝ 5.0 ÷ 0.20 ＝ 25（Ω）</div></div>
+<p class="ans">答え　ウ（B ＜ A ＜ C）</p>
+<div class="learn"><b>まとめて覚えること</b><ul><li>直列の全体の抵抗＝各抵抗の和（5 ＋ 20 ＝ 25 Ω）。</li><li>並列の全体の抵抗は、<b>どの抵抗よりも小さい</b>。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　並列は「道が増える」ので流れやすくなります。計算しなくても B ＜ A ＜ C と分かります。</p>
+</details></section>
+<section class="q" id="q63">
+<h3>問3　電力が等しいときの X の電圧の比<span class="tag">4点</span><span class="tag lvC">余裕があれば</span></h3>
+<p class="cond">並列回路の X と Y が消費する電力の合計と、直列回路の X と Y が消費する電力の合計が等しい。並列回路の X にかかる電圧を S、直列回路の X にかかる電圧を T とするとき、S：T を選ぶ。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>並列では、X にも Y にも同じ電圧 S がかかります。</li><li>直列では電流が同じなので、電圧は抵抗の比になります。X が T なら、Y は 4T で、全体は 5T、電流は T ÷ 5 です。</li></ol><div class="m"><div>並列の電力 ＝ S × (S ÷ 4) ＝ S² ÷ 4（全体の抵抗 4 Ω）</div><div>直列の電力 ＝ 5T × (T ÷ 5) ＝ T²</div><div>S² ÷ 4 ＝ T² → S ＝ 2T</div><div>S：T ＝ 2：1</div></div><p>確かめ：S＝2 V なら並列は 2 V × 0.5 A ＝ 1 W。T＝1 V なら直列は全体 5 V × 0.2 A ＝ 1 W で、等しくなります。</p>
+<p class="ans">答え　ウ（2：1）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>電力（W）＝ 電圧（V）× 電流（A）</div></div><ul><li>直列：電流が共通、電圧は抵抗の比に分かれる。</li><li>並列：電圧が共通、電流は抵抗の逆の比に分かれる。</li></ul></div>
+<p class="care"><b>間違えやすい点</b>　T は直列回路の<b>X だけ</b>の電圧で、全体の電圧ではありません。</p>
+</details></section>
+<section class="q" id="q64">
+<h3>問4　電力量と時間<span class="tag">4点</span><span class="tag lvA">最優先</span></h3>
+<p class="cond">9 W で 2 分間電流を流したときの電力量と等しくなるのは、4 W で何分何秒流したときか。</p>
+<details><summary>解説を見る（先に自分で解いてから）</summary>
+<h4>考え方</h4>
+<ol><li>電力量は「電力 × 時間」です。時間は秒にします。</li></ol><div class="m"><div>9 W × 120 秒 ＝ 1080（J）</div><div>1080 J ÷ 4 W ＝ 270（秒）</div><div>270 秒 ＝ 4 分 30 秒</div></div>
+<p class="ans">答え　イ（4分30秒）</p>
+<div class="learn"><b>まとめて覚えること</b><div class="m"><div>電力量（J）＝ 電力（W）× 時間（<b>秒</b>）</div></div></div>
+<p class="care"><b>間違えやすい点</b>　270 秒は「2 分 70 秒」ではありません。60 秒で 1 分に直します。また 4.5 分は 4 分 50 秒ではなく 4 分 30 秒です。</p>
+</details></section>
+<p><a href="r5.html">← 教科書一覧</a></p>
+</div></body></html>
